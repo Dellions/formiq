@@ -1,115 +1,17 @@
 {
-  "generatedAt": "2026-11-28T15:47:28.913Z",
-  "observedAt": "2026-11-28T15:42:43.154115Z",
+  "generatedAt": "2026-11-28T23:48:09.133Z",
+  "observedAt": "2026-11-28T23:48:04.314637Z",
   "status": "research_only",
   "publicationEligible": false,
   "fixtureCount": 6,
   "exactCandidates": 0,
-  "aliasCandidates": 1,
-  "unmatched": 5,
+  "aliasCandidates": 0,
+  "unmatched": 6,
   "rows": [
-    {
-      "bookmakerEventId": "display:30085",
-      "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-11-28T15:42:47.131307Z",
-      "home": "Ipswich Town",
-      "away": "Aston Villa",
-      "start": "2026-11-28T17:30:00Z",
-      "sportPath": "football",
-      "competitionSourceLabel": "England Premier League",
-      "mappingVerified": false,
-      "quotes": [
-        {
-          "type": "win",
-          "side": "home",
-          "odds": 3.49,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED",
-          "gaps": [
-            "Exact settlement rules unverified",
-            "Independent price and identity verification required",
-            "Calibrated model required"
-          ],
-          "usableForBetting": false,
-          "probability": null,
-          "estimatedEV": null
-        },
-        {
-          "type": "win",
-          "side": "draw",
-          "odds": 3.85,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED",
-          "gaps": [
-            "Unsupported market or line",
-            "Exact settlement rules unverified",
-            "Independent price and identity verification required",
-            "Calibrated model required"
-          ],
-          "usableForBetting": false,
-          "probability": null,
-          "estimatedEV": null
-        },
-        {
-          "type": "win",
-          "side": "away",
-          "odds": 2.11,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED",
-          "gaps": [
-            "Exact settlement rules unverified",
-            "Independent price and identity verification required",
-            "Calibrated model required"
-          ],
-          "usableForBetting": false,
-          "probability": null,
-          "estimatedEV": null
-        }
-      ],
-      "classification": "RESEARCH_ONLY",
-      "calibrated": false,
-      "displayedTimezoneMinutes": 0,
-      "eventId": "ol-86644",
-      "mappingStatus": "alias_candidate",
-      "candidateCount": 1,
-      "aliasRegistryVersion": "scoped-sports-v2",
-      "researchFixture": {
-        "eventId": "ol-86644",
-        "home": "Ipswich Town",
-        "away": "Aston Villa",
-        "league": "Premier League 2026/2027",
-        "start": "2026-11-28T17:30:00Z",
-        "sources": [
-          {
-            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-            "retrievedAt": "2026-11-28T15:31:22.932Z",
-            "classification": "SOURCE_REPORTED",
-            "cacheMaxAgeMinutes": 15
-          },
-          {
-            "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-            "retrievedAt": "2026-11-28T15:31:22.998Z",
-            "classification": "SOURCE_REPORTED",
-            "cacheMaxAgeMinutes": 15
-          }
-        ]
-      },
-      "reasons": [],
-      "publicationEligible": false
-    },
     {
       "bookmakerEventId": "display:30117",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-11-28T15:42:47.131307Z",
+      "observedAt": "2026-11-28T23:48:08.731528Z",
       "home": "Everton",
       "away": "Liverpool",
       "start": "2026-11-29T12:00:00Z",
@@ -120,7 +22,7 @@
         {
           "type": "win",
           "side": "home",
-          "odds": 4.51,
+          "odds": 4.47,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -139,7 +41,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 4.04,
+          "odds": 4.15,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -159,7 +61,7 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 1.82,
+          "odds": 1.8,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -192,7 +94,7 @@
     {
       "bookmakerEventId": "display:31852",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-11-28T15:42:47.131307Z",
+      "observedAt": "2026-11-28T23:48:08.731528Z",
       "home": "Brighton",
       "away": "Newcastle",
       "start": "2026-11-29T14:05:00Z",
@@ -203,7 +105,7 @@
         {
           "type": "win",
           "side": "home",
-          "odds": 1.6,
+          "odds": 1.61,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -222,7 +124,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 4.69,
+          "odds": 4.65,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -242,7 +144,7 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 5.55,
+          "odds": 5.44,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -275,7 +177,7 @@
     {
       "bookmakerEventId": "display:32066",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-11-28T15:42:47.131307Z",
+      "observedAt": "2026-11-28T23:48:08.731528Z",
       "home": "Crystal Palace",
       "away": "Hull City",
       "start": "2026-11-29T14:05:00Z",
@@ -286,7 +188,7 @@
         {
           "type": "win",
           "side": "home",
-          "odds": 1.98,
+          "odds": 1.99,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -305,7 +207,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 3.83,
+          "odds": 3.79,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -325,7 +227,7 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 3.94,
+          "odds": 3.95,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -345,7 +247,7 @@
           "type": "total",
           "side": "over",
           "line": 2.5,
-          "odds": 1.74,
+          "odds": 1.78,
           "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
@@ -365,7 +267,7 @@
           "type": "total",
           "side": "under",
           "line": 2.5,
-          "odds": 2.15,
+          "odds": 2.1,
           "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
@@ -398,7 +300,7 @@
     {
       "bookmakerEventId": "display:33309",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-11-28T15:42:47.131307Z",
+      "observedAt": "2026-11-28T23:48:08.731528Z",
       "home": "Fulham",
       "away": "Bournemouth",
       "start": "2026-11-29T14:05:00Z",
@@ -428,7 +330,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 3.53,
+          "odds": 3.5,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -448,7 +350,7 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 2.55,
+          "odds": 2.56,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -521,7 +423,7 @@
     {
       "bookmakerEventId": "display:35920",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-11-28T15:42:47.131307Z",
+      "observedAt": "2026-11-28T23:48:08.731528Z",
       "home": "Sunderland AFC",
       "away": "Tottenham",
       "start": "2026-11-29T14:05:00Z",
@@ -532,7 +434,7 @@
         {
           "type": "win",
           "side": "home",
-          "odds": 3.98,
+          "odds": 4.13,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -551,7 +453,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 3.57,
+          "odds": 3.62,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -571,7 +473,7 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 2.05,
+          "odds": 1.99,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -591,7 +493,7 @@
           "type": "total",
           "side": "over",
           "line": 2.5,
-          "odds": 1.98,
+          "odds": 1.97,
           "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
@@ -611,8 +513,91 @@
           "type": "total",
           "side": "under",
           "line": 2.5,
-          "odds": 1.87,
+          "odds": 1.88,
           "marketLabel": "Over/Under",
+          "period": "full_match",
+          "settlement": "unverified",
+          "rulesVerified": false,
+          "classification": "SOURCE_OBSERVED",
+          "gaps": [
+            "No exact team, competition and kickoff match; review required",
+            "Exact settlement rules unverified",
+            "Independent price and identity verification required",
+            "Calibrated model required"
+          ],
+          "usableForBetting": false,
+          "probability": null,
+          "estimatedEV": null
+        }
+      ],
+      "classification": "RESEARCH_ONLY",
+      "calibrated": false,
+      "displayedTimezoneMinutes": 0,
+      "eventId": null,
+      "mappingStatus": "unmatched",
+      "candidateCount": 0,
+      "aliasRegistryVersion": "scoped-sports-v2",
+      "researchFixture": null,
+      "reasons": [
+        "No exact team, competition and kickoff match; review required"
+      ],
+      "publicationEligible": false
+    },
+    {
+      "bookmakerEventId": "display:35931",
+      "sourceURL": "https://www.sportybet.com/ng/sport/football/",
+      "observedAt": "2026-11-28T23:48:08.731528Z",
+      "home": "Arsenal",
+      "away": "Man City",
+      "start": "2026-11-29T16:30:00Z",
+      "sportPath": "football",
+      "competitionSourceLabel": "England Premier League",
+      "mappingVerified": false,
+      "quotes": [
+        {
+          "type": "win",
+          "side": "home",
+          "odds": 2.05,
+          "marketLabel": "1X2",
+          "period": "full_match",
+          "settlement": "unverified",
+          "rulesVerified": false,
+          "classification": "SOURCE_OBSERVED",
+          "gaps": [
+            "No exact team, competition and kickoff match; review required",
+            "Exact settlement rules unverified",
+            "Independent price and identity verification required",
+            "Calibrated model required"
+          ],
+          "usableForBetting": false,
+          "probability": null,
+          "estimatedEV": null
+        },
+        {
+          "type": "win",
+          "side": "draw",
+          "odds": 3.84,
+          "marketLabel": "1X2",
+          "period": "full_match",
+          "settlement": "unverified",
+          "rulesVerified": false,
+          "classification": "SOURCE_OBSERVED",
+          "gaps": [
+            "No exact team, competition and kickoff match; review required",
+            "Unsupported market or line",
+            "Exact settlement rules unverified",
+            "Independent price and identity verification required",
+            "Calibrated model required"
+          ],
+          "usableForBetting": false,
+          "probability": null,
+          "estimatedEV": null
+        },
+        {
+          "type": "win",
+          "side": "away",
+          "odds": 3.69,
+          "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
           "rulesVerified": false,
