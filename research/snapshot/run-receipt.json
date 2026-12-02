@@ -1,42 +1,42 @@
 {
-  "startedAt": "2026-11-30T19:12:02.328Z",
+  "startedAt": "2026-12-02T02:28:06.069Z",
   "status": "catalogue_processed",
   "core": [
     {
-      "date": "2026-11-30",
-      "screened": 0,
+      "date": "2026-12-02",
+      "screened": 8,
       "status": "partial"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "screened": 1,
       "status": "partial"
     },
     {
-      "date": "2026-12-02",
-      "screened": 8,
+      "date": "2026-12-04",
+      "screened": 4,
       "status": "partial"
     }
   ],
   "batches": [
     {
-      "date": "2026-11-30",
-      "cursor": 0,
-      "nextCursor": null,
-      "records": 0,
-      "rateLimited": false,
-      "sourceFailures": false
-    },
-    {
-      "date": "2026-12-01",
-      "cursor": 0,
-      "nextCursor": null,
-      "records": 0,
-      "rateLimited": false,
-      "sourceFailures": false
-    },
-    {
       "date": "2026-12-02",
+      "cursor": 0,
+      "nextCursor": null,
+      "records": 0,
+      "rateLimited": false,
+      "sourceFailures": false
+    },
+    {
+      "date": "2026-12-03",
+      "cursor": 0,
+      "nextCursor": null,
+      "records": 0,
+      "rateLimited": false,
+      "sourceFailures": false
+    },
+    {
+      "date": "2026-12-04",
       "cursor": 0,
       "nextCursor": null,
       "records": 0,
@@ -46,5 +46,5 @@
   ],
   "unfinished": [],
   "stopReason": null,
-  "finishedAt": "2026-11-30T19:12:07.006Z"
+  "finishedAt": "2026-12-02T02:28:14.086Z"
 }
