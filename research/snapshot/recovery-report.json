@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T15:53:55.247068Z",
+  "at": "2026-12-06T00:29:00.965364Z",
   "status": "partial",
   "networkRequests": 0,
   "requestBudget": 8,
@@ -3723,6 +3723,88 @@
         {
           "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
           "retrievedAt": "2026-11-23T18:07:55.759Z",
+          "cached": true
+        }
+      ]
+    },
+    {
+      "taskId": "ol-87478:history.away",
+      "eventId": "ol-87478",
+      "side": "away",
+      "adapter": "cached-domestic-history",
+      "attemptedAt": "2026-12-06T00:29:00.987Z",
+      "status": "no_cached_alternative",
+      "usableResults": 0,
+      "sources": []
+    },
+    {
+      "taskId": "ol-87479:history.home",
+      "eventId": "ol-87479",
+      "side": "home",
+      "adapter": "cached-domestic-history",
+      "attemptedAt": "2026-12-06T00:29:00.987Z",
+      "status": "no_cached_alternative",
+      "usableResults": 0,
+      "sources": []
+    },
+    {
+      "taskId": "ol-87481:history.away",
+      "eventId": "ol-87481",
+      "side": "away",
+      "adapter": "cached-domestic-history",
+      "attemptedAt": "2026-12-06T00:29:00.988Z",
+      "status": "no_cached_alternative",
+      "usableResults": 0,
+      "sources": [
+        {
+          "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+          "retrievedAt": "2026-12-02T02:28:08.258Z",
+          "cached": true
+        }
+      ]
+    },
+    {
+      "taskId": "ol-87483:history.home",
+      "eventId": "ol-87483",
+      "side": "home",
+      "adapter": "cached-domestic-history",
+      "attemptedAt": "2026-12-06T00:29:00.988Z",
+      "status": "no_cached_alternative",
+      "usableResults": 0,
+      "sources": []
+    },
+    {
+      "taskId": "ol-87484:history.home",
+      "eventId": "ol-87484",
+      "side": "home",
+      "adapter": "cached-domestic-history",
+      "attemptedAt": "2026-12-06T00:29:00.988Z",
+      "status": "no_cached_alternative",
+      "usableResults": 0,
+      "sources": []
+    },
+    {
+      "taskId": "ol-87486:history.home",
+      "eventId": "ol-87486",
+      "side": "home",
+      "adapter": "cached-domestic-history",
+      "attemptedAt": "2026-12-06T00:29:00.988Z",
+      "status": "no_cached_alternative",
+      "usableResults": 0,
+      "sources": []
+    },
+    {
+      "taskId": "ol-87482:history.away",
+      "eventId": "ol-87482",
+      "side": "away",
+      "adapter": "cached-domestic-history",
+      "attemptedAt": "2026-12-06T00:29:00.988Z",
+      "status": "no_cached_alternative",
+      "usableResults": 0,
+      "sources": [
+        {
+          "url": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
+          "retrievedAt": "2026-12-02T02:28:08.839Z",
           "cached": true
         }
       ]
