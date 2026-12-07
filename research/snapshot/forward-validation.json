@@ -1,18 +1,18 @@
 {
   "type": "PROSPECTIVE_EXPERIMENTAL_AUDIT",
-  "recorded": 341,
-  "resolved": 257,
+  "recorded": 347,
+  "resolved": 260,
   "calibrated": false,
   "publicationEligible": false,
   "groups": [
     {
       "key": "Football|1. Fußball-Bundesliga 2026/2027|research-v5-horizon|total|over|full_match|regulation",
       "recorded": 50,
-      "resolved": 44,
-      "pending": 6,
-      "hitRate": 0.7727272727272727,
-      "brier": 0.17511976093225884,
-      "logLoss": 0.5292989225800632,
+      "resolved": 45,
+      "pending": 5,
+      "hitRate": 0.7777777777777778,
+      "brier": 0.171960009185044,
+      "logLoss": 0.5219865862500469,
       "bins": [
         {
           "range": [
@@ -55,9 +55,9 @@
             0.8,
             1
           ],
-          "n": 40,
-          "predicted": 0.870465516862289,
-          "observed": 0.8
+          "n": 41,
+          "predicted": 0.8691988257411203,
+          "observed": 0.8048780487804879
         }
       ],
       "reviewThresholdReached": false,
@@ -124,11 +124,11 @@
     {
       "key": "Football|1. Fußball-Bundesliga 2026/2027|research-v5-horizon|total|under|full_match|regulation",
       "recorded": 3,
-      "resolved": 2,
-      "pending": 1,
-      "hitRate": 0.5,
-      "brier": 0.356446192228243,
-      "logLoss": 0.9699909607776382,
+      "resolved": 3,
+      "pending": 0,
+      "hitRate": 0.6666666666666666,
+      "brier": 0.2418485224351863,
+      "logLoss": 0.6864377728736238,
       "bins": [
         {
           "range": [
@@ -171,9 +171,9 @@
             0.8,
             1
           ],
-          "n": 2,
-          "predicted": 0.8392768995318789,
-          "observed": 0.5
+          "n": 3,
+          "predicted": 0.8553558105572155,
+          "observed": 0.6666666666666666
         }
       ],
       "reviewThresholdReached": false,
@@ -1283,12 +1283,12 @@
     },
     {
       "key": "Football|Champions League 2026/2027|research-v5-horizon|total|over|full_match|regulation",
-      "recorded": 23,
-      "resolved": 18,
-      "pending": 5,
-      "hitRate": 0.7777777777777778,
-      "brier": 0.17417825183453392,
-      "logLoss": 0.5393779494191292,
+      "recorded": 28,
+      "resolved": 19,
+      "pending": 9,
+      "hitRate": 0.7894736842105263,
+      "brier": 0.16525587894069482,
+      "logLoss": 0.5147081751635452,
       "bins": [
         {
           "range": [
@@ -1331,9 +1331,9 @@
             0.8,
             1
           ],
-          "n": 13,
-          "predicted": 0.8885977757971447,
-          "observed": 0.8461538461538461
+          "n": 14,
+          "predicted": 0.8916826400248333,
+          "observed": 0.8571428571428571
         }
       ],
       "reviewThresholdReached": false,
@@ -1457,9 +1457,9 @@
     },
     {
       "key": "Football|Champions League 2026/2027|research-v5-horizon|total|under|full_match|regulation",
-      "recorded": 1,
+      "recorded": 2,
       "resolved": 1,
-      "pending": 0,
+      "pending": 1,
       "hitRate": 1,
       "brier": 0.02698813108916238,
       "logLoss": 0.17946242481327504,
@@ -1810,7 +1810,7 @@
     "No ROI or accumulator performance without historical verified prices",
     "First forecast per fixture is frozen; later revisions do not replace it"
   ],
-  "generatedAt": "2026-12-06T15:55:00.513Z",
+  "generatedAt": "2026-12-07T00:13:16.757Z",
   "forecasts": [
     {
       "id": "ol-83210",
@@ -17641,6 +17641,336 @@
       "odds": null,
       "estimatedEV": null,
       "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-87487",
+      "eventId": "ol-87487",
+      "match": "Real Betis — Como 1907",
+      "sport": "Football",
+      "league": "Champions League 2026/2027",
+      "start": "2026-12-09T17:45:00Z",
+      "home": {
+        "id": 1804,
+        "name": "Real Betis"
+      },
+      "away": {
+        "id": 8787,
+        "name": "Como 1907"
+      },
+      "recordedAt": "2026-12-07T00:13:16.671Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.776886889305132,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+          "retrievedAt": "2026-12-07T00:13:10.409Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2025",
+          "retrievedAt": "2026-12-07T00:13:11.499Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 1440
+        },
+        {
+          "url": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
+          "retrievedAt": "2026-12-06T15:39:29.833Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 5760
+        },
+        {
+          "url": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
+          "retrievedAt": "2026-12-06T15:39:30.470Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 5760
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-87489",
+      "eventId": "ol-87489",
+      "match": "FC Arsenal — Real Madrid",
+      "sport": "Football",
+      "league": "Champions League 2026/2027",
+      "start": "2026-12-09T20:00:00Z",
+      "home": {
+        "id": 2617,
+        "name": "FC Arsenal"
+      },
+      "away": {
+        "id": 1133,
+        "name": "Real Madrid"
+      },
+      "recordedAt": "2026-12-07T00:13:16.672Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8741878644758974,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+          "retrievedAt": "2026-12-07T00:13:10.409Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-07T00:13:10.234Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2025",
+          "retrievedAt": "2026-12-07T00:13:11.499Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 1440
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-87490",
+      "eventId": "ol-87490",
+      "match": "Borussia Dortmund — Inter Mailand",
+      "sport": "Football",
+      "league": "Champions League 2026/2027",
+      "start": "2026-12-09T20:00:00Z",
+      "home": {
+        "id": 7,
+        "name": "Borussia Dortmund"
+      },
+      "away": {
+        "id": 733,
+        "name": "Inter Mailand"
+      },
+      "recordedAt": "2026-12-07T00:13:16.672Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.7364536365646832,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+          "retrievedAt": "2026-12-07T00:13:10.409Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+          "retrievedAt": "2026-12-07T00:13:09.952Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2025",
+          "retrievedAt": "2026-12-07T00:13:11.499Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 1440
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-87492",
+      "eventId": "ol-87492",
+      "match": "FC Liverpool — FC Porto",
+      "sport": "Football",
+      "league": "Champions League 2026/2027",
+      "start": "2026-12-09T20:00:00Z",
+      "home": {
+        "id": 370,
+        "name": "FC Liverpool"
+      },
+      "away": {
+        "id": 375,
+        "name": "FC Porto"
+      },
+      "recordedAt": "2026-12-07T00:13:16.672Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8287987432908619,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+          "retrievedAt": "2026-12-07T00:13:10.409Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-07T00:13:10.234Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2025",
+          "retrievedAt": "2026-12-07T00:13:11.499Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 1440
+        },
+        {
+          "url": "https://www.football-data.co.uk/mmz4281/2627/P1.csv",
+          "retrievedAt": "2026-12-06T15:39:31.366Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 5760
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-87493",
+      "eventId": "ol-87493",
+      "match": "RC Lens — FK Bodö/Glimt",
+      "sport": "Football",
+      "league": "Champions League 2026/2027",
+      "start": "2026-12-09T20:00:00Z",
+      "home": {
+        "id": 5962,
+        "name": "RC Lens"
+      },
+      "away": {
+        "id": 5707,
+        "name": "FK Bodö/Glimt"
+      },
+      "recordedAt": "2026-12-07T00:13:16.673Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8204691571401141,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+          "retrievedAt": "2026-12-07T00:13:10.409Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2025",
+          "retrievedAt": "2026-12-07T00:13:11.499Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 1440
+        },
+        {
+          "url": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+          "retrievedAt": "2026-12-06T15:39:30.767Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 5760
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-87495",
+      "eventId": "ol-87495",
+      "match": "VfB Stuttgart — Lille OSC",
+      "sport": "Football",
+      "league": "Champions League 2026/2027",
+      "start": "2026-12-09T20:00:00Z",
+      "home": {
+        "id": 16,
+        "name": "VfB Stuttgart"
+      },
+      "away": {
+        "id": 1204,
+        "name": "Lille OSC"
+      },
+      "recordedAt": "2026-12-07T00:13:16.673Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "under",
+      "line": 3.5,
+      "probability": 0.7495307843363754,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+          "retrievedAt": "2026-12-07T00:13:10.409Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+          "retrievedAt": "2026-12-07T00:13:09.952Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2025",
+          "retrievedAt": "2026-12-07T00:13:11.499Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 1440
+        },
+        {
+          "url": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+          "retrievedAt": "2026-12-06T15:39:30.767Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 5760
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
     }
   ],
   "outcomes": [
@@ -20724,6 +21054,42 @@
       "scoredAt": "2026-11-27T01:43:33.937Z",
       "sources": [
         "https://api.openligadb.de/getmatchdata/uecl2026/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-83262",
+      "home": 0,
+      "away": 1,
+      "outcome": 1,
+      "scoredAt": "2026-12-07T00:13:16.684Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl1/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-83263",
+      "home": 5,
+      "away": 2,
+      "outcome": 1,
+      "scoredAt": "2026-12-07T00:13:16.685Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl1/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-87462",
+      "home": 5,
+      "away": 1,
+      "outcome": 1,
+      "scoredAt": "2026-12-07T00:13:16.732Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/ucl/2026"
       ],
       "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
       "bettingSettlement": false
