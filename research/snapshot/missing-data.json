@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T18:58:29.278Z",
+  "generatedAt": "2026-12-09T21:35:40.623Z",
   "status": "partial",
   "records": [
     {
-      "eventId": "ol-87480",
-      "match": "FC Barcelona — Manchester City",
+      "eventId": "ol-83269",
+      "match": "Hamburger SV — FC Schalke 04",
       "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-08T20:00:00Z",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "start": "2026-12-11T19:30:00Z",
       "minimumHistoryReady": true,
       "preferredHistoryReady": true,
       "gaps": [
@@ -16,7 +16,7 @@
           "severity": "blocking",
           "reason": "No fresh fixture-linked price",
           "adapter": null,
-          "taskId": "ol-87480:freshPrices",
+          "taskId": "ol-83269:freshPrices",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -25,7 +25,7 @@
           "severity": "blocking",
           "reason": "Independent exact market/rule verification missing",
           "adapter": null,
-          "taskId": "ol-87480:exactRules",
+          "taskId": "ol-83269:exactRules",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -34,7 +34,7 @@
           "severity": "blocking",
           "reason": "Independent fixture confirmation missing",
           "adapter": null,
-          "taskId": "ol-87480:fixtureConfirmation",
+          "taskId": "ol-83269:fixtureConfirmation",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -43,7 +43,7 @@
           "severity": "research",
           "reason": "Verified sport-specific input missing",
           "adapter": null,
-          "taskId": "ol-87480:advanced.opponentStrength",
+          "taskId": "ol-83269:advanced.opponentStrength",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -52,462 +52,18 @@
           "severity": "research",
           "reason": "Verified sport-specific input missing",
           "adapter": null,
-          "taskId": "ol-87480:advanced.playerAvailability",
+          "taskId": "ol-83269:advanced.playerAvailability",
           "status": "no_supported_adapter",
           "lastAttempt": null
         }
       ]
     },
     {
-      "eventId": "ol-87481",
-      "match": "Aston Villa — Paris St. Germain",
+      "eventId": "ol-83747",
+      "match": "DSC Arminia Bielefeld — 1. FC Kaiserslautern",
       "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-08T20:00:00Z",
-      "minimumHistoryReady": false,
-      "preferredHistoryReady": false,
-      "gaps": [
-        {
-          "field": "history.away",
-          "actual": 5,
-          "target": 10,
-          "minimum": 6,
-          "severity": "blocking",
-          "reason": "Fewer than six valid completed results",
-          "adapter": "cached-domestic-history",
-          "taskId": "ol-87481:history.away",
-          "status": "no_cached_alternative",
-          "lastAttempt": {
-            "taskId": "ol-87481:history.away",
-            "eventId": "ol-87481",
-            "side": "away",
-            "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.259Z",
-            "status": "no_cached_alternative",
-            "usableResults": 0,
-            "sources": [
-              {
-                "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
-                "retrievedAt": "2026-12-06T15:39:29.494Z",
-                "cached": true
-              }
-            ]
-          }
-        },
-        {
-          "field": "freshPrices",
-          "severity": "blocking",
-          "reason": "No fresh fixture-linked price",
-          "adapter": null,
-          "taskId": "ol-87481:freshPrices",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "exactRules",
-          "severity": "blocking",
-          "reason": "Independent exact market/rule verification missing",
-          "adapter": null,
-          "taskId": "ol-87481:exactRules",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "fixtureConfirmation",
-          "severity": "blocking",
-          "reason": "Independent fixture confirmation missing",
-          "adapter": null,
-          "taskId": "ol-87481:fixtureConfirmation",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.opponentStrength",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87481:advanced.opponentStrength",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.playerAvailability",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87481:advanced.playerAvailability",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        }
-      ]
-    },
-    {
-      "eventId": "ol-87482",
-      "match": "FC Bayern München — Slavia Prag",
-      "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-08T20:00:00Z",
-      "minimumHistoryReady": true,
-      "preferredHistoryReady": false,
-      "gaps": [
-        {
-          "field": "history.away",
-          "actual": 8,
-          "target": 10,
-          "minimum": 6,
-          "severity": "preferred",
-          "reason": "Preferred last-ten history incomplete",
-          "adapter": "cached-domestic-history",
-          "taskId": "ol-87482:history.away",
-          "status": "no_cached_alternative",
-          "lastAttempt": {
-            "taskId": "ol-87482:history.away",
-            "eventId": "ol-87482",
-            "side": "away",
-            "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.259Z",
-            "status": "no_cached_alternative",
-            "usableResults": 0,
-            "sources": [
-              {
-                "url": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
-                "retrievedAt": "2026-12-06T15:39:30.136Z",
-                "cached": true
-              }
-            ]
-          }
-        },
-        {
-          "field": "freshPrices",
-          "severity": "blocking",
-          "reason": "No fresh fixture-linked price",
-          "adapter": null,
-          "taskId": "ol-87482:freshPrices",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "exactRules",
-          "severity": "blocking",
-          "reason": "Independent exact market/rule verification missing",
-          "adapter": null,
-          "taskId": "ol-87482:exactRules",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "fixtureConfirmation",
-          "severity": "blocking",
-          "reason": "Independent fixture confirmation missing",
-          "adapter": null,
-          "taskId": "ol-87482:fixtureConfirmation",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.opponentStrength",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87482:advanced.opponentStrength",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.playerAvailability",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87482:advanced.playerAvailability",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        }
-      ]
-    },
-    {
-      "eventId": "ol-87483",
-      "match": "SSC Napoli  — FC Brügge",
-      "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-08T20:00:00Z",
-      "minimumHistoryReady": false,
-      "preferredHistoryReady": false,
-      "gaps": [
-        {
-          "field": "history.home",
-          "actual": 5,
-          "target": 10,
-          "minimum": 6,
-          "severity": "blocking",
-          "reason": "Fewer than six valid completed results",
-          "adapter": "cached-domestic-history",
-          "taskId": "ol-87483:history.home",
-          "status": "no_cached_alternative",
-          "lastAttempt": {
-            "taskId": "ol-87483:history.home",
-            "eventId": "ol-87483",
-            "side": "home",
-            "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.259Z",
-            "status": "no_cached_alternative",
-            "usableResults": 0,
-            "sources": []
-          }
-        },
-        {
-          "field": "freshPrices",
-          "severity": "blocking",
-          "reason": "No fresh fixture-linked price",
-          "adapter": null,
-          "taskId": "ol-87483:freshPrices",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "exactRules",
-          "severity": "blocking",
-          "reason": "Independent exact market/rule verification missing",
-          "adapter": null,
-          "taskId": "ol-87483:exactRules",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "fixtureConfirmation",
-          "severity": "blocking",
-          "reason": "Independent fixture confirmation missing",
-          "adapter": null,
-          "taskId": "ol-87483:fixtureConfirmation",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.opponentStrength",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87483:advanced.opponentStrength",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.playerAvailability",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87483:advanced.playerAvailability",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        }
-      ]
-    },
-    {
-      "eventId": "ol-87484",
-      "match": "AS Rom — Sporting CP",
-      "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-08T20:00:00Z",
-      "minimumHistoryReady": false,
-      "preferredHistoryReady": false,
-      "gaps": [
-        {
-          "field": "history.home",
-          "actual": 5,
-          "target": 10,
-          "minimum": 6,
-          "severity": "blocking",
-          "reason": "Fewer than six valid completed results",
-          "adapter": "cached-domestic-history",
-          "taskId": "ol-87484:history.home",
-          "status": "no_cached_alternative",
-          "lastAttempt": {
-            "taskId": "ol-87484:history.home",
-            "eventId": "ol-87484",
-            "side": "home",
-            "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.259Z",
-            "status": "no_cached_alternative",
-            "usableResults": 0,
-            "sources": []
-          }
-        },
-        {
-          "field": "freshPrices",
-          "severity": "blocking",
-          "reason": "No fresh fixture-linked price",
-          "adapter": null,
-          "taskId": "ol-87484:freshPrices",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "exactRules",
-          "severity": "blocking",
-          "reason": "Independent exact market/rule verification missing",
-          "adapter": null,
-          "taskId": "ol-87484:exactRules",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "fixtureConfirmation",
-          "severity": "blocking",
-          "reason": "Independent fixture confirmation missing",
-          "adapter": null,
-          "taskId": "ol-87484:fixtureConfirmation",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.opponentStrength",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87484:advanced.opponentStrength",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.playerAvailability",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87484:advanced.playerAvailability",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        }
-      ]
-    },
-    {
-      "eventId": "ol-87485",
-      "match": "Manchester United FC — RB Leipzig",
-      "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-08T20:00:00Z",
-      "minimumHistoryReady": true,
-      "preferredHistoryReady": true,
-      "gaps": [
-        {
-          "field": "exactRules",
-          "severity": "blocking",
-          "reason": "Independent exact market/rule verification missing",
-          "adapter": null,
-          "taskId": "ol-87485:exactRules",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "fixtureConfirmation",
-          "severity": "blocking",
-          "reason": "Independent fixture confirmation missing",
-          "adapter": null,
-          "taskId": "ol-87485:fixtureConfirmation",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.opponentStrength",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87485:advanced.opponentStrength",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.playerAvailability",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87485:advanced.playerAvailability",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        }
-      ]
-    },
-    {
-      "eventId": "ol-87486",
-      "match": "AEK Athen — Galatasaray Istanbul",
-      "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-08T20:00:00Z",
-      "minimumHistoryReady": false,
-      "preferredHistoryReady": false,
-      "gaps": [
-        {
-          "field": "history.home",
-          "actual": 5,
-          "target": 10,
-          "minimum": 6,
-          "severity": "blocking",
-          "reason": "Fewer than six valid completed results",
-          "adapter": "cached-domestic-history",
-          "taskId": "ol-87486:history.home",
-          "status": "no_cached_alternative",
-          "lastAttempt": {
-            "taskId": "ol-87486:history.home",
-            "eventId": "ol-87486",
-            "side": "home",
-            "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.259Z",
-            "status": "no_cached_alternative",
-            "usableResults": 0,
-            "sources": []
-          }
-        },
-        {
-          "field": "freshPrices",
-          "severity": "blocking",
-          "reason": "No fresh fixture-linked price",
-          "adapter": null,
-          "taskId": "ol-87486:freshPrices",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "exactRules",
-          "severity": "blocking",
-          "reason": "Independent exact market/rule verification missing",
-          "adapter": null,
-          "taskId": "ol-87486:exactRules",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "fixtureConfirmation",
-          "severity": "blocking",
-          "reason": "Independent fixture confirmation missing",
-          "adapter": null,
-          "taskId": "ol-87486:fixtureConfirmation",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.opponentStrength",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87486:advanced.opponentStrength",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.playerAvailability",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87486:advanced.playerAvailability",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        }
-      ]
-    },
-    {
-      "eventId": "ol-87487",
-      "match": "Real Betis — Como 1907",
-      "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-09T17:45:00Z",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "start": "2026-12-11T17:30:00Z",
       "minimumHistoryReady": true,
       "preferredHistoryReady": true,
       "gaps": [
@@ -516,7 +72,7 @@
           "severity": "blocking",
           "reason": "No fresh fixture-linked price",
           "adapter": null,
-          "taskId": "ol-87487:freshPrices",
+          "taskId": "ol-83747:freshPrices",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -525,7 +81,7 @@
           "severity": "blocking",
           "reason": "Independent exact market/rule verification missing",
           "adapter": null,
-          "taskId": "ol-87487:exactRules",
+          "taskId": "ol-83747:exactRules",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -534,7 +90,7 @@
           "severity": "blocking",
           "reason": "Independent fixture confirmation missing",
           "adapter": null,
-          "taskId": "ol-87487:fixtureConfirmation",
+          "taskId": "ol-83747:fixtureConfirmation",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -543,7 +99,7 @@
           "severity": "research",
           "reason": "Verified sport-specific input missing",
           "adapter": null,
-          "taskId": "ol-87487:advanced.opponentStrength",
+          "taskId": "ol-83747:advanced.opponentStrength",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -552,116 +108,18 @@
           "severity": "research",
           "reason": "Verified sport-specific input missing",
           "adapter": null,
-          "taskId": "ol-87487:advanced.playerAvailability",
+          "taskId": "ol-83747:advanced.playerAvailability",
           "status": "no_supported_adapter",
           "lastAttempt": null
         }
       ]
     },
     {
-      "eventId": "ol-87488",
-      "match": "Slovan Bratislava — Shakhtar Donetsk",
+      "eventId": "ol-83748",
+      "match": "1. FC Magdeburg — 1. FC Nürnberg",
       "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-09T17:45:00Z",
-      "minimumHistoryReady": false,
-      "preferredHistoryReady": false,
-      "gaps": [
-        {
-          "field": "history.home",
-          "actual": 5,
-          "target": 10,
-          "minimum": 6,
-          "severity": "blocking",
-          "reason": "Fewer than six valid completed results",
-          "adapter": "cached-domestic-history",
-          "taskId": "ol-87488:history.home",
-          "status": "no_cached_alternative",
-          "lastAttempt": {
-            "taskId": "ol-87488:history.home",
-            "eventId": "ol-87488",
-            "side": "home",
-            "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
-            "status": "no_cached_alternative",
-            "usableResults": 0,
-            "sources": []
-          }
-        },
-        {
-          "field": "history.away",
-          "actual": 5,
-          "target": 10,
-          "minimum": 6,
-          "severity": "blocking",
-          "reason": "Fewer than six valid completed results",
-          "adapter": "cached-domestic-history",
-          "taskId": "ol-87488:history.away",
-          "status": "no_cached_alternative",
-          "lastAttempt": {
-            "taskId": "ol-87488:history.away",
-            "eventId": "ol-87488",
-            "side": "away",
-            "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
-            "status": "no_cached_alternative",
-            "usableResults": 0,
-            "sources": []
-          }
-        },
-        {
-          "field": "freshPrices",
-          "severity": "blocking",
-          "reason": "No fresh fixture-linked price",
-          "adapter": null,
-          "taskId": "ol-87488:freshPrices",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "exactRules",
-          "severity": "blocking",
-          "reason": "Independent exact market/rule verification missing",
-          "adapter": null,
-          "taskId": "ol-87488:exactRules",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "fixtureConfirmation",
-          "severity": "blocking",
-          "reason": "Independent fixture confirmation missing",
-          "adapter": null,
-          "taskId": "ol-87488:fixtureConfirmation",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.opponentStrength",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87488:advanced.opponentStrength",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.playerAvailability",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87488:advanced.playerAvailability",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        }
-      ]
-    },
-    {
-      "eventId": "ol-87489",
-      "match": "FC Arsenal — Real Madrid",
-      "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-09T20:00:00Z",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "start": "2026-12-11T17:30:00Z",
       "minimumHistoryReady": true,
       "preferredHistoryReady": true,
       "gaps": [
@@ -670,7 +128,7 @@
           "severity": "blocking",
           "reason": "No fresh fixture-linked price",
           "adapter": null,
-          "taskId": "ol-87489:freshPrices",
+          "taskId": "ol-83748:freshPrices",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -679,7 +137,7 @@
           "severity": "blocking",
           "reason": "Independent exact market/rule verification missing",
           "adapter": null,
-          "taskId": "ol-87489:exactRules",
+          "taskId": "ol-83748:exactRules",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -688,7 +146,7 @@
           "severity": "blocking",
           "reason": "Independent fixture confirmation missing",
           "adapter": null,
-          "taskId": "ol-87489:fixtureConfirmation",
+          "taskId": "ol-83748:fixtureConfirmation",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -697,7 +155,7 @@
           "severity": "research",
           "reason": "Verified sport-specific input missing",
           "adapter": null,
-          "taskId": "ol-87489:advanced.opponentStrength",
+          "taskId": "ol-83748:advanced.opponentStrength",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -706,18 +164,18 @@
           "severity": "research",
           "reason": "Verified sport-specific input missing",
           "adapter": null,
-          "taskId": "ol-87489:advanced.playerAvailability",
+          "taskId": "ol-83748:advanced.playerAvailability",
           "status": "no_supported_adapter",
           "lastAttempt": null
         }
       ]
     },
     {
-      "eventId": "ol-87490",
-      "match": "Borussia Dortmund — Inter Mailand",
+      "eventId": "ol-84910",
+      "match": "Viktoria Köln — Fortuna Düsseldorf",
       "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-09T20:00:00Z",
+      "league": "3. Liga 2026/2027",
+      "start": "2026-12-11T18:00:00Z",
       "minimumHistoryReady": true,
       "preferredHistoryReady": true,
       "gaps": [
@@ -726,7 +184,7 @@
           "severity": "blocking",
           "reason": "No fresh fixture-linked price",
           "adapter": null,
-          "taskId": "ol-87490:freshPrices",
+          "taskId": "ol-84910:freshPrices",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -735,7 +193,7 @@
           "severity": "blocking",
           "reason": "Independent exact market/rule verification missing",
           "adapter": null,
-          "taskId": "ol-87490:exactRules",
+          "taskId": "ol-84910:exactRules",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -744,7 +202,7 @@
           "severity": "blocking",
           "reason": "Independent fixture confirmation missing",
           "adapter": null,
-          "taskId": "ol-87490:fixtureConfirmation",
+          "taskId": "ol-84910:fixtureConfirmation",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -753,7 +211,7 @@
           "severity": "research",
           "reason": "Verified sport-specific input missing",
           "adapter": null,
-          "taskId": "ol-87490:advanced.opponentStrength",
+          "taskId": "ol-84910:advanced.opponentStrength",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -762,350 +220,7 @@
           "severity": "research",
           "reason": "Verified sport-specific input missing",
           "adapter": null,
-          "taskId": "ol-87490:advanced.playerAvailability",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        }
-      ]
-    },
-    {
-      "eventId": "ol-87491",
-      "match": "PSV Eindhoven — Atletico Madrid",
-      "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-09T20:00:00Z",
-      "minimumHistoryReady": false,
-      "preferredHistoryReady": false,
-      "gaps": [
-        {
-          "field": "history.away",
-          "actual": 5,
-          "target": 10,
-          "minimum": 6,
-          "severity": "blocking",
-          "reason": "Fewer than six valid completed results",
-          "adapter": "cached-domestic-history",
-          "taskId": "ol-87491:history.away",
-          "status": "no_cached_alternative",
-          "lastAttempt": {
-            "taskId": "ol-87491:history.away",
-            "eventId": "ol-87491",
-            "side": "away",
-            "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
-            "status": "no_cached_alternative",
-            "usableResults": 0,
-            "sources": []
-          }
-        },
-        {
-          "field": "freshPrices",
-          "severity": "blocking",
-          "reason": "No fresh fixture-linked price",
-          "adapter": null,
-          "taskId": "ol-87491:freshPrices",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "exactRules",
-          "severity": "blocking",
-          "reason": "Independent exact market/rule verification missing",
-          "adapter": null,
-          "taskId": "ol-87491:exactRules",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "fixtureConfirmation",
-          "severity": "blocking",
-          "reason": "Independent fixture confirmation missing",
-          "adapter": null,
-          "taskId": "ol-87491:fixtureConfirmation",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.opponentStrength",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87491:advanced.opponentStrength",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.playerAvailability",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87491:advanced.playerAvailability",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        }
-      ]
-    },
-    {
-      "eventId": "ol-87492",
-      "match": "FC Liverpool — FC Porto",
-      "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-09T20:00:00Z",
-      "minimumHistoryReady": true,
-      "preferredHistoryReady": true,
-      "gaps": [
-        {
-          "field": "freshPrices",
-          "severity": "blocking",
-          "reason": "No fresh fixture-linked price",
-          "adapter": null,
-          "taskId": "ol-87492:freshPrices",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "exactRules",
-          "severity": "blocking",
-          "reason": "Independent exact market/rule verification missing",
-          "adapter": null,
-          "taskId": "ol-87492:exactRules",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "fixtureConfirmation",
-          "severity": "blocking",
-          "reason": "Independent fixture confirmation missing",
-          "adapter": null,
-          "taskId": "ol-87492:fixtureConfirmation",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.opponentStrength",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87492:advanced.opponentStrength",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.playerAvailability",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87492:advanced.playerAvailability",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        }
-      ]
-    },
-    {
-      "eventId": "ol-87493",
-      "match": "RC Lens — FK Bodö/Glimt",
-      "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-09T20:00:00Z",
-      "minimumHistoryReady": true,
-      "preferredHistoryReady": true,
-      "gaps": [
-        {
-          "field": "freshPrices",
-          "severity": "blocking",
-          "reason": "No fresh fixture-linked price",
-          "adapter": null,
-          "taskId": "ol-87493:freshPrices",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "exactRules",
-          "severity": "blocking",
-          "reason": "Independent exact market/rule verification missing",
-          "adapter": null,
-          "taskId": "ol-87493:exactRules",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "fixtureConfirmation",
-          "severity": "blocking",
-          "reason": "Independent fixture confirmation missing",
-          "adapter": null,
-          "taskId": "ol-87493:fixtureConfirmation",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.opponentStrength",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87493:advanced.opponentStrength",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.playerAvailability",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87493:advanced.playerAvailability",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        }
-      ]
-    },
-    {
-      "eventId": "ol-87494",
-      "match": "LASK — Fenerbahçe SK",
-      "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-09T20:00:00Z",
-      "minimumHistoryReady": false,
-      "preferredHistoryReady": false,
-      "gaps": [
-        {
-          "field": "history.home",
-          "actual": 5,
-          "target": 10,
-          "minimum": 6,
-          "severity": "blocking",
-          "reason": "Fewer than six valid completed results",
-          "adapter": "cached-domestic-history",
-          "taskId": "ol-87494:history.home",
-          "status": "no_cached_alternative",
-          "lastAttempt": {
-            "taskId": "ol-87494:history.home",
-            "eventId": "ol-87494",
-            "side": "home",
-            "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.259Z",
-            "status": "no_cached_alternative",
-            "usableResults": 0,
-            "sources": []
-          }
-        },
-        {
-          "field": "history.away",
-          "actual": 5,
-          "target": 10,
-          "minimum": 6,
-          "severity": "blocking",
-          "reason": "Fewer than six valid completed results",
-          "adapter": "cached-domestic-history",
-          "taskId": "ol-87494:history.away",
-          "status": "no_cached_alternative",
-          "lastAttempt": {
-            "taskId": "ol-87494:history.away",
-            "eventId": "ol-87494",
-            "side": "away",
-            "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.259Z",
-            "status": "no_cached_alternative",
-            "usableResults": 0,
-            "sources": []
-          }
-        },
-        {
-          "field": "freshPrices",
-          "severity": "blocking",
-          "reason": "No fresh fixture-linked price",
-          "adapter": null,
-          "taskId": "ol-87494:freshPrices",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "exactRules",
-          "severity": "blocking",
-          "reason": "Independent exact market/rule verification missing",
-          "adapter": null,
-          "taskId": "ol-87494:exactRules",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "fixtureConfirmation",
-          "severity": "blocking",
-          "reason": "Independent fixture confirmation missing",
-          "adapter": null,
-          "taskId": "ol-87494:fixtureConfirmation",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.opponentStrength",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87494:advanced.opponentStrength",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.playerAvailability",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87494:advanced.playerAvailability",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        }
-      ]
-    },
-    {
-      "eventId": "ol-87495",
-      "match": "VfB Stuttgart — Lille OSC",
-      "sport": "Football",
-      "league": "Champions League 2026/2027",
-      "start": "2026-12-09T20:00:00Z",
-      "minimumHistoryReady": true,
-      "preferredHistoryReady": true,
-      "gaps": [
-        {
-          "field": "freshPrices",
-          "severity": "blocking",
-          "reason": "No fresh fixture-linked price",
-          "adapter": null,
-          "taskId": "ol-87495:freshPrices",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "exactRules",
-          "severity": "blocking",
-          "reason": "Independent exact market/rule verification missing",
-          "adapter": null,
-          "taskId": "ol-87495:exactRules",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "fixtureConfirmation",
-          "severity": "blocking",
-          "reason": "Independent fixture confirmation missing",
-          "adapter": null,
-          "taskId": "ol-87495:fixtureConfirmation",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.opponentStrength",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87495:advanced.opponentStrength",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.playerAvailability",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-87495:advanced.playerAvailability",
+          "taskId": "ol-84910:advanced.playerAvailability",
           "status": "no_supported_adapter",
           "lastAttempt": null
         }
@@ -1247,7 +362,7 @@
             "eventId": "ol-87854",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.256Z",
+            "attemptedAt": "2026-12-09T21:35:40.609Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -1324,7 +439,7 @@
             "eventId": "ol-87855",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.256Z",
+            "attemptedAt": "2026-12-09T21:35:40.609Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -1401,7 +516,7 @@
             "eventId": "ol-87856",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.256Z",
+            "attemptedAt": "2026-12-09T21:35:40.609Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -1478,7 +593,7 @@
             "eventId": "ol-87857",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.257Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": [
@@ -1617,7 +732,7 @@
             "eventId": "ol-87859",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.257Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -1694,7 +809,7 @@
             "eventId": "ol-87860",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.257Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -1827,7 +942,7 @@
             "eventId": "ol-87862",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.257Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": [
@@ -1910,7 +1025,7 @@
             "eventId": "ol-87863",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -1931,7 +1046,7 @@
             "eventId": "ol-87863",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2008,7 +1123,7 @@
             "eventId": "ol-87864",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2029,7 +1144,7 @@
             "eventId": "ol-87864",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2106,7 +1221,7 @@
             "eventId": "ol-87865",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2127,7 +1242,7 @@
             "eventId": "ol-87865",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2204,7 +1319,7 @@
             "eventId": "ol-87866",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2281,7 +1396,7 @@
             "eventId": "ol-87867",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2302,7 +1417,7 @@
             "eventId": "ol-87867",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2379,7 +1494,7 @@
             "eventId": "ol-87868",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2400,7 +1515,7 @@
             "eventId": "ol-87868",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2533,7 +1648,7 @@
             "eventId": "ol-88351",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2554,7 +1669,7 @@
             "eventId": "ol-88351",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2631,7 +1746,7 @@
             "eventId": "ol-88352",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2652,7 +1767,7 @@
             "eventId": "ol-88352",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2729,7 +1844,7 @@
             "eventId": "ol-88353",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2750,7 +1865,7 @@
             "eventId": "ol-88353",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2827,7 +1942,7 @@
             "eventId": "ol-88354",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2904,7 +2019,7 @@
             "eventId": "ol-88355",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -2925,7 +2040,7 @@
             "eventId": "ol-88355",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -3002,7 +2117,7 @@
             "eventId": "ol-88356",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -3023,7 +2138,7 @@
             "eventId": "ol-88356",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.610Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -3100,7 +2215,7 @@
             "eventId": "ol-88357",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.611Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -3233,7 +2348,7 @@
             "eventId": "ol-88359",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.611Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -3310,7 +2425,7 @@
             "eventId": "ol-88360",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.611Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -3387,7 +2502,7 @@
             "eventId": "ol-88361",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.611Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -3520,7 +2635,7 @@
             "eventId": "ol-88363",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.611Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -3597,7 +2712,7 @@
             "eventId": "ol-88364",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.611Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -3674,7 +2789,7 @@
             "eventId": "ol-88365",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.611Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -3695,7 +2810,7 @@
             "eventId": "ol-88365",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.611Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -3828,7 +2943,7 @@
             "eventId": "ol-88367",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.611Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -3849,7 +2964,7 @@
             "eventId": "ol-88367",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.611Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -3926,7 +3041,7 @@
             "eventId": "ol-88368",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.611Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -3947,7 +3062,7 @@
             "eventId": "ol-88368",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-08T18:58:29.258Z",
+            "attemptedAt": "2026-12-09T21:35:40.611Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -4001,11 +3116,11 @@
       ]
     }
   ],
-  "fixtures": 52,
-  "withGaps": 52,
-  "historyBlocking": 35,
-  "historyPreferredIncomplete": 36,
-  "automaticHistoryTasks": 51,
+  "fixtures": 40,
+  "withGaps": 40,
+  "historyBlocking": 28,
+  "historyPreferredIncomplete": 28,
+  "automaticHistoryTasks": 41,
   "publicationEligible": false,
   "note": "Successful collection is not data completeness. Unsupported adapters remain explicit gaps; cached or failed attempts are never reported as recovered data."
 }
