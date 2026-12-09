@@ -1,23 +1,23 @@
 {
-  "startedAt": "2026-12-08T18:52:10.730084Z",
+  "startedAt": "2026-12-09T21:26:47.300101Z",
   "bookmaker": "SportyBet Nigeria",
   "status": "sample_collected",
   "observations": [
     {
-      "bookmakerEventId": "display:44920",
+      "bookmakerEventId": "display:42452",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-12-08T18:52:14.741113Z",
-      "home": "AEK Athens",
-      "away": "Galatasaray Istanbul",
-      "start": "2026-12-08T20:00:00Z",
+      "observedAt": "2026-12-09T21:26:51.406677Z",
+      "home": "Elche CF",
+      "away": "Sevilla",
+      "start": "2026-12-11T20:00:00Z",
       "sportPath": "football",
-      "competitionSourceLabel": "International Clubs UEFA Champions League",
+      "competitionSourceLabel": "Spain LaLiga",
       "mappingVerified": false,
       "quotes": [
         {
           "type": "win",
           "side": "home",
-          "odds": 2.5,
+          "odds": 3.93,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -27,7 +27,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 3.55,
+          "odds": 3.65,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -37,53 +37,7 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 2.79,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        }
-      ],
-      "classification": "RESEARCH_ONLY",
-      "calibrated": false,
-      "displayedTimezoneMinutes": 0
-    },
-    {
-      "bookmakerEventId": "display:49430",
-      "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-12-08T18:52:14.741113Z",
-      "home": "Aston Villa",
-      "away": "PSG",
-      "start": "2026-12-08T20:00:00Z",
-      "sportPath": "football",
-      "competitionSourceLabel": "International Clubs UEFA Champions League",
-      "mappingVerified": false,
-      "quotes": [
-        {
-          "type": "win",
-          "side": "home",
-          "odds": 3.82,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        },
-        {
-          "type": "win",
-          "side": "draw",
-          "odds": 4.03,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        },
-        {
-          "type": "win",
-          "side": "away",
-          "odds": 1.96,
+          "odds": 2.03,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -93,8 +47,8 @@
         {
           "type": "total",
           "side": "over",
-          "line": 3.5,
-          "odds": 2.1,
+          "line": 2.5,
+          "odds": 1.94,
           "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
@@ -104,8 +58,8 @@
         {
           "type": "total",
           "side": "under",
-          "line": 3.5,
-          "odds": 1.77,
+          "line": 2.5,
+          "odds": 1.91,
           "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
@@ -118,20 +72,20 @@
       "displayedTimezoneMinutes": 0
     },
     {
-      "bookmakerEventId": "display:50178",
+      "bookmakerEventId": "display:12744",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-12-08T18:52:14.741113Z",
-      "home": "Barcelona",
-      "away": "Man City",
-      "start": "2026-12-08T20:00:00Z",
+      "observedAt": "2026-12-09T21:26:51.406677Z",
+      "home": "Hamburger SV",
+      "away": "Schalke",
+      "start": "2026-12-11T19:30:00Z",
       "sportPath": "football",
-      "competitionSourceLabel": "International Clubs UEFA Champions League",
+      "competitionSourceLabel": "Germany Bundesliga",
       "mappingVerified": false,
       "quotes": [
         {
           "type": "win",
           "side": "home",
-          "odds": 2.07,
+          "odds": 2.4,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -141,7 +95,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 4.25,
+          "odds": 3.63,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -151,7 +105,7 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 3.33,
+          "odds": 3.05,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -161,8 +115,8 @@
         {
           "type": "total",
           "side": "over",
-          "line": 3.5,
-          "odds": 1.8,
+          "line": 2.5,
+          "odds": 1.73,
           "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
@@ -172,8 +126,8 @@
         {
           "type": "total",
           "side": "under",
-          "line": 3.5,
-          "odds": 2.05,
+          "line": 2.5,
+          "odds": 2.15,
           "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
@@ -186,20 +140,20 @@
       "displayedTimezoneMinutes": 0
     },
     {
-      "bookmakerEventId": "display:47977",
+      "bookmakerEventId": "display:23585",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-12-08T18:52:14.741113Z",
-      "home": "Bayern Munich",
-      "away": "Slavia Prague",
-      "start": "2026-12-08T20:00:00Z",
+      "observedAt": "2026-12-09T21:26:51.406677Z",
+      "home": "Udinese",
+      "away": "Frosinone",
+      "start": "2026-12-11T19:45:00Z",
       "sportPath": "football",
-      "competitionSourceLabel": "International Clubs UEFA Champions League",
+      "competitionSourceLabel": "Italy Serie A",
       "mappingVerified": false,
       "quotes": [
         {
           "type": "win",
           "side": "home",
-          "odds": 1.19,
+          "odds": 3.25,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -209,7 +163,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 8.92,
+          "odds": 3.9,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -219,122 +173,8 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 14.26,
+          "odds": 2.19,
           "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        }
-      ],
-      "classification": "RESEARCH_ONLY",
-      "calibrated": false,
-      "displayedTimezoneMinutes": 0
-    },
-    {
-      "bookmakerEventId": "display:50185",
-      "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-12-08T18:52:14.741113Z",
-      "home": "Man Utd",
-      "away": "RB Leipzig",
-      "start": "2026-12-08T20:00:00Z",
-      "sportPath": "football",
-      "competitionSourceLabel": "International Clubs UEFA Champions League",
-      "mappingVerified": false,
-      "quotes": [
-        {
-          "type": "win",
-          "side": "home",
-          "odds": 2.1,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        },
-        {
-          "type": "win",
-          "side": "draw",
-          "odds": 4.27,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        },
-        {
-          "type": "win",
-          "side": "away",
-          "odds": 3.24,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        }
-      ],
-      "classification": "RESEARCH_ONLY",
-      "calibrated": false,
-      "displayedTimezoneMinutes": 0
-    },
-    {
-      "bookmakerEventId": "display:50205",
-      "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-12-08T18:52:14.741113Z",
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "start": "2026-12-08T20:00:00Z",
-      "sportPath": "football",
-      "competitionSourceLabel": "International Clubs UEFA Champions League",
-      "mappingVerified": false,
-      "quotes": [
-        {
-          "type": "win",
-          "side": "home",
-          "odds": 1.96,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        },
-        {
-          "type": "win",
-          "side": "draw",
-          "odds": 4.32,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        },
-        {
-          "type": "win",
-          "side": "away",
-          "odds": 3.61,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        },
-        {
-          "type": "total",
-          "side": "over",
-          "line": 3.5,
-          "odds": 1.79,
-          "marketLabel": "Over/Under",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        },
-        {
-          "type": "total",
-          "side": "under",
-          "line": 3.5,
-          "odds": 2.05,
-          "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
           "rulesVerified": false,
@@ -349,7 +189,7 @@
   "pages": [
     {
       "url": "https://www.sportybet.com/ng/sport/football/",
-      "retrievedAt": "2026-12-08T18:52:14.239965Z"
+      "retrievedAt": "2026-12-09T21:26:51.100720Z"
     }
   ],
   "fallback": {
@@ -358,9 +198,9 @@
   },
   "publicationEligible": false,
   "sportCoverage": {
-    "football": 6
+    "football": 3
   },
-  "finishedAt": "2026-12-08T18:52:14.743761Z",
+  "finishedAt": "2026-12-09T21:26:51.419084Z",
   "limitations": [
     "Small visible-page sample; no complete fixture coverage",
     "No independent price corroboration or exact rules verification",
