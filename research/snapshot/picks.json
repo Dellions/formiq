@@ -1,11 +1,11 @@
 {
   "version": "research-v5-horizon",
   "status": "partial",
-  "date": "2026-12-14",
-  "updated": "2026-12-12T22:10:37.411Z",
-  "startedAt": "2026-12-12T22:10:33.814Z",
-  "screened": 1,
-  "discovered": 1,
+  "date": "2026-12-15",
+  "updated": "2026-12-13T21:35:43.972Z",
+  "startedAt": "2026-12-13T21:35:41.341Z",
+  "screened": 0,
+  "discovered": 0,
   "records": [
     {
       "eventId": "ol-83210",
@@ -478646,7 +478646,7 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-12T22:10:32.155Z",
+          "retrievedAt": "2026-12-13T21:35:39.805Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -479026,14 +479026,14 @@
         }
       },
       "leagueEnvironment": {
-        "matches": 143,
-        "meanTotal": 2.7202797202797204,
+        "matches": 148,
+        "meanTotal": 2.7905405405405403,
         "scope": "Current season same competition; source-reported completed scores"
       },
       "id": "ol-86674",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-12T22:10:33.932Z",
+      "completedAt": "2026-12-13T21:35:40.894Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -479764,8 +479764,8 @@
             }
           ],
           "leagueEnvironment": {
-            "matches": 143,
-            "meanTotal": 2.7202797202797204,
+            "matches": 148,
+            "meanTotal": 2.7905405405405403,
             "scope": "Current season same competition; source-reported completed scores"
           },
           "missing": []
@@ -480110,7 +480110,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-12T22:10:33.932Z"
+        "createdAt": "2026-12-13T21:35:40.894Z"
       },
       "generatedByScan": true
     },
@@ -699074,264 +699074,6 @@
   ],
   "forecasts": [
     {
-      "eventId": "ol-83266",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.7955627394431222,
-      "fairOdds": 1.2569718897342776,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Over 1.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-12T22:10:33.197Z"
-    },
-    {
-      "eventId": "ol-83267",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.8488457911265412,
-      "fairOdds": 1.178070281379207,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Over 1.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-12T22:10:33.194Z"
-    },
-    {
-      "eventId": "ol-83271",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.8531576121745653,
-      "fairOdds": 1.1721163659914566,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Over 1.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-12T22:10:33.197Z"
-    },
-    {
-      "eventId": "ol-83744",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.7752302843925987,
-      "fairOdds": 1.289939286599866,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Over 1.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-12T22:10:33.188Z"
-    },
-    {
-      "eventId": "ol-83750",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.7446864259055135,
-      "fairOdds": 1.3428470900138052,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Over 1.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-12T22:10:33.189Z"
-    },
-    {
-      "eventId": "ol-83751",
-      "type": "total",
-      "side": "under",
-      "line": 3.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.8059213381234199,
-      "fairOdds": 1.2408158869803476,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Under 3.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-12T22:10:33.189Z"
-    },
-    {
-      "eventId": "ol-84907",
-      "type": "double_chance",
-      "side": "1X",
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.7592369658633709,
-      "fairOdds": 1.3171118438139324,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Double chance 1X",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": false,
-      "createdAt": "2026-12-12T22:10:33.201Z"
-    },
-    {
-      "eventId": "ol-84911",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.8015972889145823,
-      "fairOdds": 1.2475092092116087,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Over 1.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-12T22:10:33.197Z"
-    },
-    {
-      "eventId": "ol-84914",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.8430679554458981,
-      "fairOdds": 1.1861440036243587,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Over 1.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-12T22:10:33.189Z"
-    },
-    {
-      "eventId": "ol-86669",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.7756454426963169,
-      "fairOdds": 1.2892488564411293,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Over 1.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-12T22:10:33.193Z"
-    },
-    {
-      "eventId": "ol-86670",
-      "type": "double_chance",
-      "side": "1X",
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.8521059515728127,
-      "fairOdds": 1.173562980230575,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Double chance 1X",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": false,
-      "createdAt": "2026-12-12T22:10:33.193Z"
-    },
-    {
-      "eventId": "ol-86671",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.8540063811462486,
-      "fairOdds": 1.1709514379246189,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Over 1.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-12T22:10:33.197Z"
-    },
-    {
-      "eventId": "ol-86672",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.8709503030161588,
-      "fairOdds": 1.148171137362182,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Over 1.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-12T22:10:33.201Z"
-    },
-    {
       "eventId": "ol-86674",
       "type": "total",
       "side": "under",
@@ -699349,27 +699091,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-12T22:10:33.932Z"
-    },
-    {
-      "eventId": "ol-86678",
-      "type": "total",
-      "side": "under",
-      "line": 3.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.8322181788835118,
-      "fairOdds": 1.201607974175211,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Under 3.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-12T22:10:33.193Z"
+      "createdAt": "2026-12-13T21:35:40.894Z"
     }
   ],
   "picks": [],
@@ -699403,7 +699125,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/la1/2026",
-      "retrievedAt": "2026-12-12T22:10:31.589Z"
+      "retrievedAt": "2026-12-13T21:35:39.252Z"
     },
     {
       "sport": "Football",
@@ -699411,7 +699133,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "retrievedAt": "2026-12-12T22:10:31.709Z"
+      "retrievedAt": "2026-12-13T21:35:39.510Z"
     },
     {
       "sport": "Football",
@@ -699419,15 +699141,15 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-      "retrievedAt": "2026-12-12T22:10:31.778Z"
+      "retrievedAt": "2026-12-13T21:35:39.456Z"
     },
     {
       "sport": "Football",
       "league": "Premier League 2026/2027",
       "status": "connected",
-      "fixtures": 1,
+      "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-      "retrievedAt": "2026-12-12T22:10:32.155Z"
+      "retrievedAt": "2026-12-13T21:35:39.805Z"
     },
     {
       "sport": "Football",
@@ -699435,7 +699157,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
-      "retrievedAt": "2026-12-12T22:10:32.044Z"
+      "retrievedAt": "2026-12-13T21:35:39.931Z"
     },
     {
       "sport": "Football",
@@ -699443,7 +699165,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
-      "retrievedAt": "2026-12-12T22:10:31.979Z"
+      "retrievedAt": "2026-12-13T21:35:39.858Z"
     },
     {
       "sport": "Football",
@@ -699451,7 +699173,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-      "retrievedAt": "2026-12-12T22:10:32.314Z"
+      "retrievedAt": "2026-12-13T21:35:40.301Z"
     },
     {
       "sport": "Football",
@@ -699459,7 +699181,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl3/2026",
-      "retrievedAt": "2026-12-12T22:10:32.125Z"
+      "retrievedAt": "2026-12-13T21:35:40.021Z"
     }
   ],
   "sourceAudit": [
@@ -699508,7 +699230,7 @@
     }
   ],
   "frameworkExecution": "Partial deterministic implementation. No hosted AI engine; advanced research not executed.",
-  "message": "15 upcoming saved fixtures · 15 experimental forecasts · no guaranteed outcomes.",
+  "message": "1 upcoming saved fixtures · 1 experimental forecasts · no guaranteed outcomes.",
   "activeSports": [
     "Football"
   ],
