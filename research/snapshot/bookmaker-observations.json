@@ -1,23 +1,23 @@
 {
-  "startedAt": "2026-12-13T21:59:31.248604Z",
+  "startedAt": "2026-12-15T02:19:35.145304Z",
   "bookmaker": "SportyBet Nigeria",
   "status": "sample_collected",
   "observations": [
     {
-      "bookmakerEventId": "display:13661",
+      "bookmakerEventId": "display:26619",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-12-13T21:59:34.508099Z",
-      "home": "Hull City",
-      "away": "Tottenham",
-      "start": "2026-12-14T20:00:00Z",
+      "observedAt": "2026-12-15T02:19:38.650582Z",
+      "home": "Man City",
+      "away": "Bradford City FC",
+      "start": "2026-12-15T20:00:00Z",
       "sportPath": "football",
-      "competitionSourceLabel": "England Premier League",
+      "competitionSourceLabel": "England EFL Cup",
       "mappingVerified": false,
       "quotes": [
         {
           "type": "win",
           "side": "home",
-          "odds": 4.55,
+          "odds": 1.13,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -27,7 +27,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 3.75,
+          "odds": 11.15,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -37,7 +37,53 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 1.87,
+          "odds": 20.88,
+          "marketLabel": "1X2",
+          "period": "full_match",
+          "settlement": "unverified",
+          "rulesVerified": false,
+          "classification": "SOURCE_OBSERVED"
+        }
+      ],
+      "classification": "RESEARCH_ONLY",
+      "calibrated": false,
+      "displayedTimezoneMinutes": 0
+    },
+    {
+      "bookmakerEventId": "display:21637",
+      "sourceURL": "https://www.sportybet.com/ng/sport/football/",
+      "observedAt": "2026-12-15T02:19:38.650582Z",
+      "home": "Crystal Palace",
+      "away": "Sunderland AFC",
+      "start": "2026-12-16T19:30:00Z",
+      "sportPath": "football",
+      "competitionSourceLabel": "England EFL Cup",
+      "mappingVerified": false,
+      "quotes": [
+        {
+          "type": "win",
+          "side": "home",
+          "odds": 2.12,
+          "marketLabel": "1X2",
+          "period": "full_match",
+          "settlement": "unverified",
+          "rulesVerified": false,
+          "classification": "SOURCE_OBSERVED"
+        },
+        {
+          "type": "win",
+          "side": "draw",
+          "odds": 3.62,
+          "marketLabel": "1X2",
+          "period": "full_match",
+          "settlement": "unverified",
+          "rulesVerified": false,
+          "classification": "SOURCE_OBSERVED"
+        },
+        {
+          "type": "win",
+          "side": "away",
+          "odds": 3.67,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -48,7 +94,7 @@
           "type": "total",
           "side": "over",
           "line": 2.5,
-          "odds": 1.93,
+          "odds": 1.92,
           "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
@@ -72,14 +118,106 @@
       "displayedTimezoneMinutes": 0
     },
     {
-      "bookmakerEventId": "display:26619",
+      "bookmakerEventId": "display:25059",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-12-13T21:59:34.508099Z",
-      "home": "Man City",
-      "away": "Bradford City FC",
-      "start": "2026-12-15T20:00:00Z",
+      "observedAt": "2026-12-15T02:19:38.650582Z",
+      "home": "Liverpool",
+      "away": "Bournemouth",
+      "start": "2026-12-16T20:00:00Z",
       "sportPath": "football",
       "competitionSourceLabel": "England EFL Cup",
+      "mappingVerified": false,
+      "quotes": [
+        {
+          "type": "win",
+          "side": "home",
+          "odds": 1.95,
+          "marketLabel": "1X2",
+          "period": "full_match",
+          "settlement": "unverified",
+          "rulesVerified": false,
+          "classification": "SOURCE_OBSERVED"
+        },
+        {
+          "type": "win",
+          "side": "draw",
+          "odds": 4.0,
+          "marketLabel": "1X2",
+          "period": "full_match",
+          "settlement": "unverified",
+          "rulesVerified": false,
+          "classification": "SOURCE_OBSERVED"
+        },
+        {
+          "type": "win",
+          "side": "away",
+          "odds": 3.89,
+          "marketLabel": "1X2",
+          "period": "full_match",
+          "settlement": "unverified",
+          "rulesVerified": false,
+          "classification": "SOURCE_OBSERVED"
+        }
+      ],
+      "classification": "RESEARCH_ONLY",
+      "calibrated": false,
+      "displayedTimezoneMinutes": 0
+    },
+    {
+      "bookmakerEventId": "display:34561",
+      "sourceURL": "https://www.sportybet.com/ng/sport/football/",
+      "observedAt": "2026-12-15T02:19:38.650582Z",
+      "home": "Fleetwood Town",
+      "away": "Everton",
+      "start": "2026-12-17T20:00:00Z",
+      "sportPath": "football",
+      "competitionSourceLabel": "England EFL Cup",
+      "mappingVerified": false,
+      "quotes": [
+        {
+          "type": "win",
+          "side": "home",
+          "odds": 11.69,
+          "marketLabel": "1X2",
+          "period": "full_match",
+          "settlement": "unverified",
+          "rulesVerified": false,
+          "classification": "SOURCE_OBSERVED"
+        },
+        {
+          "type": "win",
+          "side": "draw",
+          "odds": 6.47,
+          "marketLabel": "1X2",
+          "period": "full_match",
+          "settlement": "unverified",
+          "rulesVerified": false,
+          "classification": "SOURCE_OBSERVED"
+        },
+        {
+          "type": "win",
+          "side": "away",
+          "odds": 1.27,
+          "marketLabel": "1X2",
+          "period": "full_match",
+          "settlement": "unverified",
+          "rulesVerified": false,
+          "classification": "SOURCE_OBSERVED"
+        }
+      ],
+      "classification": "RESEARCH_ONLY",
+      "calibrated": false,
+      "displayedTimezoneMinutes": 0
+    },
+    {
+      "bookmakerEventId": "display:17407",
+      "sourceURL": "https://www.sportybet.com/ng/sport/football/",
+      "observedAt": "2026-12-15T02:19:38.650582Z",
+      "home": "PSG",
+      "away": "Mamelodi Sundowns",
+      "start": "2026-12-16T16:00:00Z",
+      "sportPath": "football",
+      "competitionSourceLabel": "International Clubs FIFA Intercontinental Cup",
       "mappingVerified": false,
       "quotes": [
         {
@@ -95,7 +233,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 11.63,
+          "odds": 10.34,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -105,53 +243,7 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 21.75,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        }
-      ],
-      "classification": "RESEARCH_ONLY",
-      "calibrated": false,
-      "displayedTimezoneMinutes": 0
-    },
-    {
-      "bookmakerEventId": "display:40569",
-      "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-12-13T21:59:34.508099Z",
-      "home": "Espanyol",
-      "away": "Celta",
-      "start": "2026-12-14T20:00:00Z",
-      "sportPath": "football",
-      "competitionSourceLabel": "Spain LaLiga",
-      "mappingVerified": false,
-      "quotes": [
-        {
-          "type": "win",
-          "side": "home",
-          "odds": 2.67,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        },
-        {
-          "type": "win",
-          "side": "draw",
-          "odds": 3.27,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        },
-        {
-          "type": "win",
-          "side": "away",
-          "odds": 2.94,
+          "odds": 17.31,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -161,8 +253,8 @@
         {
           "type": "total",
           "side": "over",
-          "line": 2.5,
-          "odds": 2.1,
+          "line": 3.5,
+          "odds": 1.9,
           "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
@@ -172,8 +264,8 @@
         {
           "type": "total",
           "side": "under",
-          "line": 2.5,
-          "odds": 1.77,
+          "line": 3.5,
+          "odds": 1.91,
           "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
@@ -188,7 +280,7 @@
     {
       "bookmakerEventId": "display:42176",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-12-13T21:59:34.508099Z",
+      "observedAt": "2026-12-15T02:19:38.650582Z",
       "home": "Bologna",
       "away": "Palermo FC",
       "start": "2026-12-15T20:00:00Z",
@@ -199,7 +291,7 @@
         {
           "type": "win",
           "side": "home",
-          "odds": 1.58,
+          "odds": 1.62,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -209,7 +301,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 4.47,
+          "odds": 4.28,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -219,7 +311,7 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 5.8,
+          "odds": 5.54,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -252,104 +344,12 @@
       "classification": "RESEARCH_ONLY",
       "calibrated": false,
       "displayedTimezoneMinutes": 0
-    },
-    {
-      "bookmakerEventId": "display:20991",
-      "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-12-13T21:59:34.508099Z",
-      "home": "Atalanta",
-      "away": "Genoa",
-      "start": "2026-12-14T17:30:00Z",
-      "sportPath": "football",
-      "competitionSourceLabel": "Italy Serie A",
-      "mappingVerified": false,
-      "quotes": [
-        {
-          "type": "win",
-          "side": "home",
-          "odds": 1.87,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        },
-        {
-          "type": "win",
-          "side": "draw",
-          "odds": 3.95,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        },
-        {
-          "type": "win",
-          "side": "away",
-          "odds": 4.29,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        }
-      ],
-      "classification": "RESEARCH_ONLY",
-      "calibrated": false,
-      "displayedTimezoneMinutes": 0
-    },
-    {
-      "bookmakerEventId": "display:29804",
-      "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2026-12-13T21:59:34.508099Z",
-      "home": "Juventus",
-      "away": "Monza",
-      "start": "2026-12-14T19:45:00Z",
-      "sportPath": "football",
-      "competitionSourceLabel": "Italy Serie A",
-      "mappingVerified": false,
-      "quotes": [
-        {
-          "type": "win",
-          "side": "home",
-          "odds": 1.41,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        },
-        {
-          "type": "win",
-          "side": "draw",
-          "odds": 5.31,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        },
-        {
-          "type": "win",
-          "side": "away",
-          "odds": 8.3,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED"
-        }
-      ],
-      "classification": "RESEARCH_ONLY",
-      "calibrated": false,
-      "displayedTimezoneMinutes": 0
     }
   ],
   "pages": [
     {
       "url": "https://www.sportybet.com/ng/sport/football/",
-      "retrievedAt": "2026-12-13T21:59:34.143487Z"
+      "retrievedAt": "2026-12-15T02:19:38.312605Z"
     }
   ],
   "fallback": {
@@ -360,7 +360,7 @@
   "sportCoverage": {
     "football": 6
   },
-  "finishedAt": "2026-12-13T21:59:34.511638Z",
+  "finishedAt": "2026-12-15T02:19:38.654108Z",
   "limitations": [
     "Small visible-page sample; no complete fixture coverage",
     "No independent price corroboration or exact rules verification",

@@ -1926,7 +1926,7 @@
     "No ROI or accumulator performance without historical verified prices",
     "First forecast per fixture is frozen; later revisions do not replace it"
   ],
-  "generatedAt": "2026-12-15T01:42:48.475Z",
+  "generatedAt": "2026-12-15T02:19:39.897Z",
   "forecasts": [
     {
       "id": "ol-83210",
@@ -20081,82 +20081,6 @@
       "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
     },
     {
-      "id": "tsdb-2565506",
-      "eventId": "tsdb-2565506",
-      "match": "Hapoel Tel Aviv BC — Virtus Pallacanestro Bologna",
-      "sport": "Basketball",
-      "league": "EuroLeague Basketball",
-      "start": "2026-10-21T16:00:00Z",
-      "home": {
-        "id": "136059",
-        "name": "Hapoel Tel Aviv BC"
-      },
-      "away": {
-        "id": "135386",
-        "name": "Virtus Pallacanestro Bologna"
-      },
-      "recordedAt": "2026-10-21T12:29:26.265Z",
-      "modelVersion": "research-v5-horizon-neutral-v1",
-      "type": "total",
-      "side": "under",
-      "line": 182.5,
-      "probability": 0.6896798846878552,
-      "period": "source_final",
-      "settlement": "unverified",
-      "homeSample": 6,
-      "awaySample": 6,
-      "sources": [
-        {
-          "url": "https://www.thesportsdb.com/api/v1/json/123/eventsday.php?d=2026-10-20&l=4546",
-          "retrievedAt": "2026-10-21T11:03:27.440Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 30
-        },
-        {
-          "url": "https://www.thesportsdb.com/api/v1/json/123/eventsday.php?d=2026-10-21&l=4546",
-          "retrievedAt": "2026-10-21T11:03:29.737Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 30
-        },
-        {
-          "url": "https://www.thesportsdb.com/api/v1/json/123/eventsseason.php?id=4546&s=2026-2027",
-          "retrievedAt": "2026-10-21T11:03:32.036Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 1440
-        },
-        {
-          "url": "https://basketnews.com/teams/635-hapoel-ibi-tel-aviv/schedules.html",
-          "retrievedAt": "2026-10-21T12:20:48.734Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 1440
-        },
-        {
-          "url": "https://www.virtus.it/stagione/eurolegue/",
-          "retrievedAt": "2026-10-21T12:20:48.734Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 1440
-        },
-        {
-          "url": "https://hapoelbc.com/tickets/",
-          "retrievedAt": "2026-10-21T12:20:48.734Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 60
-        },
-        {
-          "url": "https://hapoelbc.com/meettherivalvirtus-bologna/",
-          "retrievedAt": "2026-10-21T12:21:31.885Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 1440
-        }
-      ],
-      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
-      "calibrated": false,
-      "publicationEligible": false,
-      "odds": null,
-      "estimatedEV": null,
-      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
-    },
-    {
       "id": "ol-88369",
       "eventId": "ol-88369",
       "match": "Ajax Amsterdam — FC Getafe",
@@ -20263,6 +20187,82 @@
           "retrievedAt": "2026-12-15T01:42:38.882Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 5760
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "tsdb-2565506",
+      "eventId": "tsdb-2565506",
+      "match": "Hapoel Tel Aviv BC — Virtus Pallacanestro Bologna",
+      "sport": "Basketball",
+      "league": "EuroLeague Basketball",
+      "start": "2026-10-21T16:00:00Z",
+      "home": {
+        "id": "136059",
+        "name": "Hapoel Tel Aviv BC"
+      },
+      "away": {
+        "id": "135386",
+        "name": "Virtus Pallacanestro Bologna"
+      },
+      "recordedAt": "2026-10-21T12:29:26.265Z",
+      "modelVersion": "research-v5-horizon-neutral-v1",
+      "type": "total",
+      "side": "under",
+      "line": 182.5,
+      "probability": 0.6896798846878552,
+      "period": "source_final",
+      "settlement": "unverified",
+      "homeSample": 6,
+      "awaySample": 6,
+      "sources": [
+        {
+          "url": "https://www.thesportsdb.com/api/v1/json/123/eventsday.php?d=2026-10-20&l=4546",
+          "retrievedAt": "2026-10-21T11:03:27.440Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 30
+        },
+        {
+          "url": "https://www.thesportsdb.com/api/v1/json/123/eventsday.php?d=2026-10-21&l=4546",
+          "retrievedAt": "2026-10-21T11:03:29.737Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 30
+        },
+        {
+          "url": "https://www.thesportsdb.com/api/v1/json/123/eventsseason.php?id=4546&s=2026-2027",
+          "retrievedAt": "2026-10-21T11:03:32.036Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 1440
+        },
+        {
+          "url": "https://basketnews.com/teams/635-hapoel-ibi-tel-aviv/schedules.html",
+          "retrievedAt": "2026-10-21T12:20:48.734Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 1440
+        },
+        {
+          "url": "https://www.virtus.it/stagione/eurolegue/",
+          "retrievedAt": "2026-10-21T12:20:48.734Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 1440
+        },
+        {
+          "url": "https://hapoelbc.com/tickets/",
+          "retrievedAt": "2026-10-21T12:20:48.734Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 60
+        },
+        {
+          "url": "https://hapoelbc.com/meettherivalvirtus-bologna/",
+          "retrievedAt": "2026-10-21T12:21:31.885Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 1440
         }
       ],
       "classification": "FORWARD_EXPERIMENTAL_FORECAST",
@@ -20916,6 +20916,18 @@
       "away": 2,
       "outcome": 1,
       "scoredAt": "2026-12-07T00:13:16.685Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl1/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-83267",
+      "home": 1,
+      "away": 4,
+      "outcome": 1,
+      "scoredAt": "2026-12-15T01:42:48.430Z",
       "sources": [
         "https://api.openligadb.de/getmatchdata/bl1/2026"
       ],
@@ -23906,18 +23918,6 @@
       "scoredAt": "2026-12-11T23:30:10.189Z",
       "sources": [
         "https://api.openligadb.de/getmatchdata/uecl2026/2026"
-      ],
-      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
-      "bettingSettlement": false
-    },
-    {
-      "eventId": "ol-83267",
-      "home": 1,
-      "away": 4,
-      "outcome": 1,
-      "scoredAt": "2026-12-15T01:42:48.430Z",
-      "sources": [
-        "https://api.openligadb.de/getmatchdata/bl1/2026"
       ],
       "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
       "bettingSettlement": false
