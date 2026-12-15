@@ -1,18 +1,18 @@
 {
   "type": "PROSPECTIVE_EXPERIMENTAL_AUDIT",
-  "recorded": 393,
-  "resolved": 303,
+  "recorded": 395,
+  "resolved": 304,
   "calibrated": false,
   "publicationEligible": false,
   "groups": [
     {
       "key": "Football|1. Fußball-Bundesliga 2026/2027|research-v5-horizon|total|over|full_match|regulation",
       "recorded": 59,
-      "resolved": 50,
-      "pending": 9,
-      "hitRate": 0.8,
-      "brier": 0.15747195703557162,
-      "logLoss": 0.48742527105023015,
+      "resolved": 51,
+      "pending": 8,
+      "hitRate": 0.803921568627451,
+      "brier": 0.1548322636595832,
+      "logLoss": 0.4810812019132049,
       "bins": [
         {
           "range": [
@@ -55,9 +55,9 @@
             0.8,
             1
           ],
-          "n": 45,
-          "predicted": 0.8677141887430599,
-          "observed": 0.8222222222222222
+          "n": 46,
+          "predicted": 0.8673040061861792,
+          "observed": 0.8260869565217391
         }
       ],
       "reviewThresholdReached": false,
@@ -1805,9 +1805,9 @@
     },
     {
       "key": "Football|Conference League 2026/27|research-v5-horizon|double_chance|1X|full_match|regulation",
-      "recorded": 1,
+      "recorded": 3,
       "resolved": 0,
-      "pending": 1,
+      "pending": 3,
       "hitRate": null,
       "brier": null,
       "logLoss": null,
@@ -1926,7 +1926,7 @@
     "No ROI or accumulator performance without historical verified prices",
     "First forecast per fixture is frozen; later revisions do not replace it"
   ],
-  "generatedAt": "2026-12-13T22:08:28.562Z",
+  "generatedAt": "2026-12-15T01:42:48.475Z",
   "forecasts": [
     {
       "id": "ol-83210",
@@ -20155,6 +20155,122 @@
       "odds": null,
       "estimatedEV": null,
       "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-88369",
+      "eventId": "ol-88369",
+      "match": "Ajax Amsterdam — FC Getafe",
+      "sport": "Football",
+      "league": "Conference League 2026/27",
+      "start": "2026-12-17T20:00:00Z",
+      "home": {
+        "id": 455,
+        "name": "Ajax Amsterdam"
+      },
+      "away": {
+        "id": 1141,
+        "name": "FC Getafe"
+      },
+      "recordedAt": "2026-12-15T01:42:48.424Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "double_chance",
+      "side": "1X",
+      "line": null,
+      "probability": 0.9078034145826206,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
+          "retrievedAt": "2026-12-15T01:42:37.049Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/uecl2026/2025",
+          "retrievedAt": "2026-12-15T01:42:44.763Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 1440
+        },
+        {
+          "url": "https://www.football-data.co.uk/mmz4281/2627/N1.csv",
+          "retrievedAt": "2026-12-15T01:42:41.071Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 5760
+        },
+        {
+          "url": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
+          "retrievedAt": "2026-12-15T01:42:39.343Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 5760
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-88383",
+      "eventId": "ol-88383",
+      "match": "Panathinaikos FC — Brighton & Hove Albion F.C.",
+      "sport": "Football",
+      "league": "Conference League 2026/27",
+      "start": "2026-12-17T20:00:00Z",
+      "home": {
+        "id": 374,
+        "name": "Panathinaikos FC"
+      },
+      "away": {
+        "id": 4572,
+        "name": "Brighton & Hove Albion F.C."
+      },
+      "recordedAt": "2026-12-15T01:42:48.425Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "double_chance",
+      "side": "1X",
+      "line": null,
+      "probability": 0.8359715380396349,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
+          "retrievedAt": "2026-12-15T01:42:37.049Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/uecl2026/2025",
+          "retrievedAt": "2026-12-15T01:42:44.763Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 1440
+        },
+        {
+          "url": "https://www.football-data.co.uk/mmz4281/2627/G1.csv",
+          "retrievedAt": "2026-12-15T01:42:43.190Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 5760
+        },
+        {
+          "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+          "retrievedAt": "2026-12-15T01:42:38.882Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 5760
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
     }
   ],
   "outcomes": [
@@ -23790,6 +23906,18 @@
       "scoredAt": "2026-12-11T23:30:10.189Z",
       "sources": [
         "https://api.openligadb.de/getmatchdata/uecl2026/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-83267",
+      "home": 1,
+      "away": 4,
+      "outcome": 1,
+      "scoredAt": "2026-12-15T01:42:48.430Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl1/2026"
       ],
       "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
       "bettingSettlement": false
