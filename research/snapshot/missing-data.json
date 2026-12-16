@@ -1,7 +1,231 @@
 {
-  "generatedAt": "2026-12-15T02:32:02.139Z",
+  "generatedAt": "2026-12-16T02:35:11.221Z",
   "status": "partial",
   "records": [
+    {
+      "eventId": "ol-83273",
+      "match": "FC Bayern München — SV Werder Bremen",
+      "sport": "Football",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "start": "2026-12-18T19:30:00Z",
+      "minimumHistoryReady": true,
+      "preferredHistoryReady": true,
+      "gaps": [
+        {
+          "field": "freshPrices",
+          "severity": "blocking",
+          "reason": "No fresh fixture-linked price",
+          "adapter": null,
+          "taskId": "ol-83273:freshPrices",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "exactRules",
+          "severity": "blocking",
+          "reason": "Independent exact market/rule verification missing",
+          "adapter": null,
+          "taskId": "ol-83273:exactRules",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "fixtureConfirmation",
+          "severity": "blocking",
+          "reason": "Independent fixture confirmation missing",
+          "adapter": null,
+          "taskId": "ol-83273:fixtureConfirmation",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "advanced.opponentStrength",
+          "severity": "research",
+          "reason": "Verified sport-specific input missing",
+          "adapter": null,
+          "taskId": "ol-83273:advanced.opponentStrength",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "advanced.playerAvailability",
+          "severity": "research",
+          "reason": "Verified sport-specific input missing",
+          "adapter": null,
+          "taskId": "ol-83273:advanced.playerAvailability",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        }
+      ]
+    },
+    {
+      "eventId": "ol-83760",
+      "match": "1. FC Nürnberg — VfL Osnabrück",
+      "sport": "Football",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "start": "2026-12-18T17:30:00Z",
+      "minimumHistoryReady": true,
+      "preferredHistoryReady": true,
+      "gaps": [
+        {
+          "field": "freshPrices",
+          "severity": "blocking",
+          "reason": "No fresh fixture-linked price",
+          "adapter": null,
+          "taskId": "ol-83760:freshPrices",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "exactRules",
+          "severity": "blocking",
+          "reason": "Independent exact market/rule verification missing",
+          "adapter": null,
+          "taskId": "ol-83760:exactRules",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "fixtureConfirmation",
+          "severity": "blocking",
+          "reason": "Independent fixture confirmation missing",
+          "adapter": null,
+          "taskId": "ol-83760:fixtureConfirmation",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "advanced.opponentStrength",
+          "severity": "research",
+          "reason": "Verified sport-specific input missing",
+          "adapter": null,
+          "taskId": "ol-83760:advanced.opponentStrength",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "advanced.playerAvailability",
+          "severity": "research",
+          "reason": "Verified sport-specific input missing",
+          "adapter": null,
+          "taskId": "ol-83760:advanced.playerAvailability",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        }
+      ]
+    },
+    {
+      "eventId": "ol-83766",
+      "match": "Energie Cottbus — Holstein Kiel",
+      "sport": "Football",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "start": "2026-12-18T17:30:00Z",
+      "minimumHistoryReady": true,
+      "preferredHistoryReady": true,
+      "gaps": [
+        {
+          "field": "freshPrices",
+          "severity": "blocking",
+          "reason": "No fresh fixture-linked price",
+          "adapter": null,
+          "taskId": "ol-83766:freshPrices",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "exactRules",
+          "severity": "blocking",
+          "reason": "Independent exact market/rule verification missing",
+          "adapter": null,
+          "taskId": "ol-83766:exactRules",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "fixtureConfirmation",
+          "severity": "blocking",
+          "reason": "Independent fixture confirmation missing",
+          "adapter": null,
+          "taskId": "ol-83766:fixtureConfirmation",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "advanced.opponentStrength",
+          "severity": "research",
+          "reason": "Verified sport-specific input missing",
+          "adapter": null,
+          "taskId": "ol-83766:advanced.opponentStrength",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "advanced.playerAvailability",
+          "severity": "research",
+          "reason": "Verified sport-specific input missing",
+          "adapter": null,
+          "taskId": "ol-83766:advanced.playerAvailability",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        }
+      ]
+    },
+    {
+      "eventId": "ol-84920",
+      "match": "Viktoria Köln — SV Waldhof Mannheim",
+      "sport": "Football",
+      "league": "3. Liga 2026/2027",
+      "start": "2026-12-18T18:00:00Z",
+      "minimumHistoryReady": true,
+      "preferredHistoryReady": true,
+      "gaps": [
+        {
+          "field": "freshPrices",
+          "severity": "blocking",
+          "reason": "No fresh fixture-linked price",
+          "adapter": null,
+          "taskId": "ol-84920:freshPrices",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "exactRules",
+          "severity": "blocking",
+          "reason": "Independent exact market/rule verification missing",
+          "adapter": null,
+          "taskId": "ol-84920:exactRules",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "fixtureConfirmation",
+          "severity": "blocking",
+          "reason": "Independent fixture confirmation missing",
+          "adapter": null,
+          "taskId": "ol-84920:fixtureConfirmation",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "advanced.opponentStrength",
+          "severity": "research",
+          "reason": "Verified sport-specific input missing",
+          "adapter": null,
+          "taskId": "ol-84920:advanced.opponentStrength",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        },
+        {
+          "field": "advanced.playerAvailability",
+          "severity": "research",
+          "reason": "Verified sport-specific input missing",
+          "adapter": null,
+          "taskId": "ol-84920:advanced.playerAvailability",
+          "status": "no_supported_adapter",
+          "lastAttempt": null
+        }
+      ]
+    },
     {
       "eventId": "ol-88369",
       "match": "Ajax Amsterdam — FC Getafe",
@@ -82,7 +306,7 @@
             "eventId": "ol-88370",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.119Z",
+            "attemptedAt": "2026-12-16T02:35:11.200Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -159,7 +383,7 @@
             "eventId": "ol-88371",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.119Z",
+            "attemptedAt": "2026-12-16T02:35:11.200Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -236,7 +460,7 @@
             "eventId": "ol-88372",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.119Z",
+            "attemptedAt": "2026-12-16T02:35:11.200Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -313,7 +537,7 @@
             "eventId": "ol-88373",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.119Z",
+            "attemptedAt": "2026-12-16T02:35:11.200Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -334,7 +558,7 @@
             "eventId": "ol-88373",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.119Z",
+            "attemptedAt": "2026-12-16T02:35:11.200Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -411,7 +635,7 @@
             "eventId": "ol-88374",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.119Z",
+            "attemptedAt": "2026-12-16T02:35:11.200Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -432,7 +656,7 @@
             "eventId": "ol-88374",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.119Z",
+            "attemptedAt": "2026-12-16T02:35:11.200Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -509,7 +733,7 @@
             "eventId": "ol-88375",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.119Z",
+            "attemptedAt": "2026-12-16T02:35:11.200Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -586,7 +810,7 @@
             "eventId": "ol-88376",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.119Z",
+            "attemptedAt": "2026-12-16T02:35:11.200Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -607,7 +831,7 @@
             "eventId": "ol-88376",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.119Z",
+            "attemptedAt": "2026-12-16T02:35:11.200Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -684,7 +908,7 @@
             "eventId": "ol-88377",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.119Z",
+            "attemptedAt": "2026-12-16T02:35:11.200Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -761,7 +985,7 @@
             "eventId": "ol-88378",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.119Z",
+            "attemptedAt": "2026-12-16T02:35:11.200Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -782,7 +1006,7 @@
             "eventId": "ol-88378",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.119Z",
+            "attemptedAt": "2026-12-16T02:35:11.201Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -859,7 +1083,7 @@
             "eventId": "ol-88379",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.120Z",
+            "attemptedAt": "2026-12-16T02:35:11.201Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": [
@@ -942,7 +1166,7 @@
             "eventId": "ol-88380",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.120Z",
+            "attemptedAt": "2026-12-16T02:35:11.201Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -963,7 +1187,7 @@
             "eventId": "ol-88380",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.120Z",
+            "attemptedAt": "2026-12-16T02:35:11.201Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -1040,7 +1264,7 @@
             "eventId": "ol-88381",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.120Z",
+            "attemptedAt": "2026-12-16T02:35:11.201Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -1117,7 +1341,7 @@
             "eventId": "ol-88382",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.120Z",
+            "attemptedAt": "2026-12-16T02:35:11.201Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -1250,7 +1474,7 @@
             "eventId": "ol-88384",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.120Z",
+            "attemptedAt": "2026-12-16T02:35:11.201Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -1271,7 +1495,7 @@
             "eventId": "ol-88384",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.120Z",
+            "attemptedAt": "2026-12-16T02:35:11.201Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -1348,7 +1572,7 @@
             "eventId": "ol-88385",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.120Z",
+            "attemptedAt": "2026-12-16T02:35:11.201Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -1425,7 +1649,7 @@
             "eventId": "ol-88386",
             "side": "home",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.120Z",
+            "attemptedAt": "2026-12-16T02:35:11.201Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -1446,7 +1670,7 @@
             "eventId": "ol-88386",
             "side": "away",
             "adapter": "cached-domestic-history",
-            "attemptedAt": "2026-12-15T02:32:02.120Z",
+            "attemptedAt": "2026-12-16T02:35:11.201Z",
             "status": "no_cached_alternative",
             "usableResults": 0,
             "sources": []
@@ -1500,8 +1724,8 @@
       ]
     }
   ],
-  "fixtures": 18,
-  "withGaps": 18,
+  "fixtures": 22,
+  "withGaps": 22,
   "historyBlocking": 16,
   "historyPreferredIncomplete": 16,
   "automaticHistoryTasks": 23,
