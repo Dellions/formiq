@@ -1,18 +1,18 @@
 {
   "type": "PROSPECTIVE_EXPERIMENTAL_AUDIT",
-  "recorded": 399,
-  "resolved": 312,
+  "recorded": 419,
+  "resolved": 336,
   "calibrated": false,
   "publicationEligible": false,
   "groups": [
     {
       "key": "Football|1. Fußball-Bundesliga 2026/2027|research-v5-horizon|total|over|full_match|regulation",
-      "recorded": 60,
-      "resolved": 53,
+      "recorded": 65,
+      "resolved": 58,
       "pending": 7,
-      "hitRate": 0.8113207547169812,
-      "brier": 0.15018495711330226,
-      "logLoss": 0.47023882714276005,
+      "hitRate": 0.8275862068965517,
+      "brier": 0.13972662911963576,
+      "logLoss": 0.44535571169837895,
       "bins": [
         {
           "range": [
@@ -46,18 +46,18 @@
             0.6000000000000001,
             0.8
           ],
-          "n": 6,
-          "predicted": 0.7762098423941225,
-          "observed": 0.6666666666666666
+          "n": 7,
+          "predicted": 0.7736176141260572,
+          "observed": 0.7142857142857143
         },
         {
           "range": [
             0.8,
             1
           ],
-          "n": 47,
-          "predicted": 0.867003019079549,
-          "observed": 0.8297872340425532
+          "n": 51,
+          "predicted": 0.8659969385174798,
+          "observed": 0.8431372549019608
         }
       ],
       "reviewThresholdReached": false,
@@ -181,12 +181,12 @@
     },
     {
       "key": "Football|2. Fußball-Bundesliga 2026/2027|research-v5-horizon|total|over|full_match|regulation",
-      "recorded": 44,
-      "resolved": 42,
-      "pending": 2,
-      "hitRate": 0.8095238095238095,
-      "brier": 0.14895180011885134,
-      "logLoss": 0.47072717543440057,
+      "recorded": 47,
+      "resolved": 44,
+      "pending": 3,
+      "hitRate": 0.8181818181818182,
+      "brier": 0.1448109557082475,
+      "logLoss": 0.4618165585202785,
       "bins": [
         {
           "range": [
@@ -220,9 +220,9 @@
             0.6000000000000001,
             0.8
           ],
-          "n": 16,
-          "predicted": 0.7711139500309035,
-          "observed": 0.6875
+          "n": 18,
+          "predicted": 0.769874439488476,
+          "observed": 0.7222222222222222
         },
         {
           "range": [
@@ -240,11 +240,11 @@
     {
       "key": "Football|2. Fußball-Bundesliga 2026/2027|research-v5-horizon|total|under|full_match|regulation",
       "recorded": 15,
-      "resolved": 12,
-      "pending": 3,
-      "hitRate": 0.75,
-      "brier": 0.1901161415898062,
-      "logLoss": 0.5688371356409101,
+      "resolved": 13,
+      "pending": 2,
+      "hitRate": 0.6923076923076923,
+      "brier": 0.22632614316808614,
+      "logLoss": 0.6540221817703001,
       "bins": [
         {
           "range": [
@@ -287,9 +287,9 @@
             0.8,
             1
           ],
-          "n": 3,
-          "predicted": 0.8203462597623368,
-          "observed": 0.6666666666666666
+          "n": 4,
+          "predicted": 0.8184908074293338,
+          "observed": 0.5
         }
       ],
       "reviewThresholdReached": false,
@@ -298,11 +298,11 @@
     {
       "key": "Football|2. Fußball-Bundesliga 2026/2027|research-v5-horizon|double_chance|1X|full_match|regulation",
       "recorded": 5,
-      "resolved": 3,
-      "pending": 2,
+      "resolved": 5,
+      "pending": 0,
       "hitRate": 1,
-      "brier": 0.0462912154535414,
-      "logLoss": 0.2363924076507944,
+      "brier": 0.03601977818968398,
+      "logLoss": 0.20178206220989942,
       "bins": [
         {
           "range": [
@@ -345,8 +345,8 @@
             0.8,
             1
           ],
-          "n": 1,
-          "predicted": 0.8609871318390223,
+          "n": 3,
+          "predicted": 0.8614507755664276,
           "observed": 1
         }
       ],
@@ -355,9 +355,9 @@
     },
     {
       "key": "Football|2. Fußball-Bundesliga 2026/2027|research-v5-horizon|double_chance|X2|full_match|regulation",
-      "recorded": 1,
+      "recorded": 2,
       "resolved": 1,
-      "pending": 0,
+      "pending": 1,
       "hitRate": 1,
       "brier": 0.03711016126952244,
       "logLoss": 0.21398558674847906,
@@ -645,12 +645,12 @@
     },
     {
       "key": "Football|3. Liga 2026/2027|research-v5-horizon|total|over|full_match|regulation",
-      "recorded": 62,
-      "resolved": 55,
-      "pending": 7,
-      "hitRate": 0.8,
-      "brier": 0.163876598296241,
-      "logLoss": 0.5138524316388146,
+      "recorded": 66,
+      "resolved": 61,
+      "pending": 5,
+      "hitRate": 0.7868852459016393,
+      "brier": 0.17423059591877568,
+      "logLoss": 0.5413191272590163,
       "bins": [
         {
           "range": [
@@ -684,8 +684,8 @@
             0.6000000000000001,
             0.8
           ],
-          "n": 8,
-          "predicted": 0.7749302562215347,
+          "n": 9,
+          "predicted": 0.7760502495975066,
           "observed": 1
         },
         {
@@ -693,9 +693,9 @@
             0.8,
             1
           ],
-          "n": 47,
-          "predicted": 0.8520509370354874,
-          "observed": 0.7659574468085106
+          "n": 52,
+          "predicted": 0.8516321480488789,
+          "observed": 0.75
         }
       ],
       "reviewThresholdReached": false,
@@ -704,11 +704,11 @@
     {
       "key": "Football|3. Liga 2026/2027|research-v5-horizon|total|under|full_match|regulation",
       "recorded": 6,
-      "resolved": 5,
-      "pending": 1,
-      "hitRate": 0.8,
-      "brier": 0.15673855234818332,
-      "logLoss": 0.4877035671098054,
+      "resolved": 6,
+      "pending": 0,
+      "hitRate": 0.8333333333333334,
+      "brier": 0.13770647199188252,
+      "logLoss": 0.4449209943944093,
       "bins": [
         {
           "range": [
@@ -742,9 +742,9 @@
             0.6000000000000001,
             0.8
           ],
-          "n": 3,
-          "predicted": 0.7561306877059663,
-          "observed": 0.6666666666666666
+          "n": 4,
+          "predicted": 0.7655312688571736,
+          "observed": 0.75
         },
         {
           "range": [
@@ -761,12 +761,12 @@
     },
     {
       "key": "Football|3. Liga 2026/2027|research-v5-horizon|double_chance|1X|full_match|regulation",
-      "recorded": 3,
-      "resolved": 2,
-      "pending": 1,
+      "recorded": 5,
+      "resolved": 3,
+      "pending": 2,
       "hitRate": 1,
-      "brier": 0.041885660267267796,
-      "logLoss": 0.22654096582921313,
+      "brier": 0.04724605304707041,
+      "logLoss": 0.24284109132769163,
       "bins": [
         {
           "range": [
@@ -800,8 +800,8 @@
             0.6000000000000001,
             0.8
           ],
-          "n": 1,
-          "predicted": 0.7653555563909886,
+          "n": 2,
+          "predicted": 0.7622962611271797,
           "observed": 1
         },
         {
@@ -1051,12 +1051,12 @@
     },
     {
       "key": "Football|Premier League 2026/2027|research-v5-horizon|total|over|full_match|regulation",
-      "recorded": 47,
-      "resolved": 41,
-      "pending": 6,
-      "hitRate": 0.8780487804878049,
-      "brier": 0.1122547460151874,
-      "logLoss": 0.3902357845930809,
+      "recorded": 49,
+      "resolved": 45,
+      "pending": 4,
+      "hitRate": 0.8888888888888888,
+      "brier": 0.10637982114696677,
+      "logLoss": 0.3767276492977846,
       "bins": [
         {
           "range": [
@@ -1090,18 +1090,18 @@
             0.6000000000000001,
             0.8
           ],
-          "n": 11,
-          "predicted": 0.7708319784633147,
-          "observed": 0.8181818181818182
+          "n": 14,
+          "predicted": 0.7700854650838844,
+          "observed": 0.8571428571428571
         },
         {
           "range": [
             0.8,
             1
           ],
-          "n": 30,
-          "predicted": 0.8449949091463336,
-          "observed": 0.9
+          "n": 31,
+          "predicted": 0.8452856017914921,
+          "observed": 0.9032258064516129
         }
       ],
       "reviewThresholdReached": false,
@@ -1167,12 +1167,12 @@
     },
     {
       "key": "Football|Premier League 2026/2027|research-v5-horizon|total|under|full_match|regulation",
-      "recorded": 17,
-      "resolved": 13,
-      "pending": 4,
-      "hitRate": 0.6153846153846154,
-      "brier": 0.26521860125423785,
-      "logLoss": 0.7431216356466706,
+      "recorded": 20,
+      "resolved": 15,
+      "pending": 5,
+      "hitRate": 0.6666666666666666,
+      "brier": 0.23792054126802706,
+      "logLoss": 0.6816723897293167,
       "bins": [
         {
           "range": [
@@ -1206,9 +1206,9 @@
             0.6000000000000001,
             0.8
           ],
-          "n": 7,
-          "predicted": 0.7617513904605635,
-          "observed": 0.5714285714285714
+          "n": 9,
+          "predicted": 0.7600491844195916,
+          "observed": 0.6666666666666666
         },
         {
           "range": [
@@ -1926,7 +1926,7 @@
     "No ROI or accumulator performance without historical verified prices",
     "First forecast per fixture is frozen; later revisions do not replace it"
   ],
-  "generatedAt": "2026-12-16T17:30:27.094Z",
+  "generatedAt": "2026-12-17T00:04:46.853Z",
   "forecasts": [
     {
       "id": "ol-83210",
@@ -20437,6 +20437,836 @@
       "odds": null,
       "estimatedEV": null,
       "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-83274",
+      "eventId": "ol-83274",
+      "match": "RB Leipzig — Borussia Dortmund",
+      "sport": "Football",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "start": "2026-12-19T17:30:00Z",
+      "home": {
+        "id": 1635,
+        "name": "RB Leipzig"
+      },
+      "away": {
+        "id": 7,
+        "name": "Borussia Dortmund"
+      },
+      "recordedAt": "2026-12-17T00:04:46.820Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8603660307714274,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+          "retrievedAt": "2026-12-17T00:04:42.325Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+          "retrievedAt": "2026-12-17T00:04:42.852Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-83275",
+      "eventId": "ol-83275",
+      "match": "Bayer 04 Leverkusen — Eintracht Frankfurt",
+      "sport": "Football",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "start": "2026-12-19T14:30:00Z",
+      "home": {
+        "id": 6,
+        "name": "Bayer 04 Leverkusen"
+      },
+      "away": {
+        "id": 91,
+        "name": "Eintracht Frankfurt"
+      },
+      "recordedAt": "2026-12-17T00:04:46.820Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8579083090651117,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+          "retrievedAt": "2026-12-17T00:04:42.325Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
+          "retrievedAt": "2026-12-17T00:04:42.608Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-83277",
+      "eventId": "ol-83277",
+      "match": "FC Augsburg — SC Paderborn 07",
+      "sport": "Football",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "start": "2026-12-19T14:30:00Z",
+      "home": {
+        "id": 95,
+        "name": "FC Augsburg"
+      },
+      "away": {
+        "id": 31,
+        "name": "SC Paderborn 07"
+      },
+      "recordedAt": "2026-12-17T00:04:46.820Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8591420808245027,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+          "retrievedAt": "2026-12-17T00:04:42.325Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-83278",
+      "eventId": "ol-83278",
+      "match": "1. FSV Mainz 05 — 1. FC Köln",
+      "sport": "Football",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "start": "2026-12-19T14:30:00Z",
+      "home": {
+        "id": 81,
+        "name": "1. FSV Mainz 05"
+      },
+      "away": {
+        "id": 65,
+        "name": "1. FC Köln"
+      },
+      "recordedAt": "2026-12-17T00:04:46.820Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8565258523760217,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+          "retrievedAt": "2026-12-17T00:04:42.325Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-83281",
+      "eventId": "ol-83281",
+      "match": "SV 07 Elversberg — Hamburger SV",
+      "sport": "Football",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "start": "2026-12-19T14:30:00Z",
+      "home": {
+        "id": 198,
+        "name": "SV 07 Elversberg"
+      },
+      "away": {
+        "id": 100,
+        "name": "Hamburger SV"
+      },
+      "recordedAt": "2026-12-17T00:04:46.820Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8789038667779382,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+          "retrievedAt": "2026-12-17T00:04:42.325Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-83752",
+      "eventId": "ol-83752",
+      "match": "VfL Wolfsburg — DSC Arminia Bielefeld",
+      "sport": "Football",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "start": "2026-12-19T12:00:00Z",
+      "home": {
+        "id": 131,
+        "name": "VfL Wolfsburg"
+      },
+      "away": {
+        "id": 83,
+        "name": "DSC Arminia Bielefeld"
+      },
+      "recordedAt": "2026-12-17T00:04:46.821Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.7573989391029387,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
+          "retrievedAt": "2026-12-17T00:04:42.342Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-83753",
+      "eventId": "ol-83753",
+      "match": "FC St. Pauli — Hertha BSC",
+      "sport": "Football",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "start": "2026-12-19T12:00:00Z",
+      "home": {
+        "id": 98,
+        "name": "FC St. Pauli"
+      },
+      "away": {
+        "id": 54,
+        "name": "Hertha BSC"
+      },
+      "recordedAt": "2026-12-17T00:04:46.821Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "double_chance",
+      "side": "X2",
+      "line": null,
+      "probability": 0.7706664457400649,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
+          "retrievedAt": "2026-12-17T00:04:42.342Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-83762",
+      "eventId": "ol-83762",
+      "match": "VfL Bochum — 1. FC Magdeburg",
+      "sport": "Football",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "start": "2026-12-19T19:30:00Z",
+      "home": {
+        "id": 129,
+        "name": "VfL Bochum"
+      },
+      "away": {
+        "id": 78,
+        "name": "1. FC Magdeburg"
+      },
+      "recordedAt": "2026-12-17T00:04:46.821Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8001036747890877,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
+          "retrievedAt": "2026-12-17T00:04:42.342Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-83765",
+      "eventId": "ol-83765",
+      "match": "Karlsruher SC — Dynamo Dresden",
+      "sport": "Football",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "start": "2026-12-19T12:00:00Z",
+      "home": {
+        "id": 105,
+        "name": "Karlsruher SC"
+      },
+      "away": {
+        "id": 177,
+        "name": "Dynamo Dresden"
+      },
+      "recordedAt": "2026-12-17T00:04:46.821Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.7425907724402722,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
+          "retrievedAt": "2026-12-17T00:04:42.342Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-84915",
+      "eventId": "ol-84915",
+      "match": "TSG 1899 Hoffenheim II — SV Wehen Wiesbaden",
+      "sport": "Football",
+      "league": "3. Liga 2026/2027",
+      "start": "2026-12-19T13:00:00Z",
+      "home": {
+        "id": 2396,
+        "name": "TSG 1899 Hoffenheim II"
+      },
+      "away": {
+        "id": 174,
+        "name": "SV Wehen Wiesbaden"
+      },
+      "recordedAt": "2026-12-17T00:04:46.821Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8083768362830301,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl3/2026",
+          "retrievedAt": "2026-12-17T00:04:42.771Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-84917",
+      "eventId": "ol-84917",
+      "match": "MSV Duisburg — Alemannia Aachen",
+      "sport": "Football",
+      "league": "3. Liga 2026/2027",
+      "start": "2026-12-19T13:00:00Z",
+      "home": {
+        "id": 107,
+        "name": "MSV Duisburg"
+      },
+      "away": {
+        "id": 23,
+        "name": "Alemannia Aachen"
+      },
+      "recordedAt": "2026-12-17T00:04:46.821Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8231734672486122,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl3/2026",
+          "retrievedAt": "2026-12-17T00:04:42.771Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-84918",
+      "eventId": "ol-84918",
+      "match": "Hansa Rostock — Preußen Münster",
+      "sport": "Football",
+      "league": "3. Liga 2026/2027",
+      "start": "2026-12-19T13:00:00Z",
+      "home": {
+        "id": 102,
+        "name": "Hansa Rostock"
+      },
+      "away": {
+        "id": 188,
+        "name": "Preußen Münster"
+      },
+      "recordedAt": "2026-12-17T00:04:46.821Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "double_chance",
+      "side": "1X",
+      "line": null,
+      "probability": 0.756750872163596,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl3/2026",
+          "retrievedAt": "2026-12-17T00:04:42.771Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-84921",
+      "eventId": "ol-84921",
+      "match": "Jahn Regensburg — Fortuna Köln",
+      "sport": "Football",
+      "league": "3. Liga 2026/2027",
+      "start": "2026-12-19T13:00:00Z",
+      "home": {
+        "id": 181,
+        "name": "Jahn Regensburg"
+      },
+      "away": {
+        "id": 1718,
+        "name": "Fortuna Köln"
+      },
+      "recordedAt": "2026-12-17T00:04:46.821Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "double_chance",
+      "side": "1X",
+      "line": null,
+      "probability": 0.8554597326442204,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl3/2026",
+          "retrievedAt": "2026-12-17T00:04:42.771Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-84923",
+      "eventId": "ol-84923",
+      "match": "SV Meppen — FC Ingolstadt 04",
+      "sport": "Football",
+      "league": "3. Liga 2026/2027",
+      "start": "2026-12-19T15:30:00Z",
+      "home": {
+        "id": 599,
+        "name": "SV Meppen"
+      },
+      "away": {
+        "id": 171,
+        "name": "FC Ingolstadt 04"
+      },
+      "recordedAt": "2026-12-17T00:04:46.821Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.7591695733761368,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl3/2026",
+          "retrievedAt": "2026-12-17T00:04:42.771Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-84924",
+      "eventId": "ol-84924",
+      "match": "Würzburger Kickers — SG Sonnenhof Großaspach",
+      "sport": "Football",
+      "league": "3. Liga 2026/2027",
+      "start": "2026-12-19T13:00:00Z",
+      "home": {
+        "id": 398,
+        "name": "Würzburger Kickers"
+      },
+      "away": {
+        "id": 529,
+        "name": "SG Sonnenhof Großaspach"
+      },
+      "recordedAt": "2026-12-17T00:04:46.821Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8810248853489997,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/bl3/2026",
+          "retrievedAt": "2026-12-17T00:04:42.771Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-86679",
+      "eventId": "ol-86679",
+      "match": "AFC Bournemouth — Coventry City",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-19T15:00:00Z",
+      "home": {
+        "id": 2942,
+        "name": "AFC Bournemouth"
+      },
+      "away": {
+        "id": 8795,
+        "name": "Coventry City"
+      },
+      "recordedAt": "2026-12-17T00:04:46.822Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8312287657176187,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-17T00:04:42.727Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
+          "retrievedAt": "2026-12-17T00:04:42.608Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-86681",
+      "eventId": "ol-86681",
+      "match": "Brentford F.C. — Newcastle United FC",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-19T12:30:00Z",
+      "home": {
+        "id": 5967,
+        "name": "Brentford F.C."
+      },
+      "away": {
+        "id": 1075,
+        "name": "Newcastle United FC"
+      },
+      "recordedAt": "2026-12-17T00:04:46.822Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "under",
+      "line": 3.5,
+      "probability": 0.7500689122369707,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-17T00:04:42.727Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-86684",
+      "eventId": "ol-86684",
+      "match": "Leeds United — Fulham FC",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-19T15:00:00Z",
+      "home": {
+        "id": 8792,
+        "name": "Leeds United"
+      },
+      "away": {
+        "id": 549,
+        "name": "Fulham FC"
+      },
+      "recordedAt": "2026-12-17T00:04:46.822Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "under",
+      "line": 3.5,
+      "probability": 0.8194343482750314,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-17T00:04:42.727Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-86685",
+      "eventId": "ol-86685",
+      "match": "FC Liverpool — Tottenham Hotspur FC",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-19T17:30:00Z",
+      "home": {
+        "id": 370,
+        "name": "FC Liverpool"
+      },
+      "away": {
+        "id": 452,
+        "name": "Tottenham Hotspur FC"
+      },
+      "recordedAt": "2026-12-17T00:04:46.823Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "under",
+      "line": 3.5,
+      "probability": 0.7826326361171962,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-17T00:04:42.727Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+          "retrievedAt": "2026-12-17T00:04:42.852Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-86686",
+      "eventId": "ol-86686",
+      "match": "Manchester City — Hull City",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-19T15:00:00Z",
+      "home": {
+        "id": 4244,
+        "name": "Manchester City"
+      },
+      "away": {
+        "id": 8791,
+        "name": "Hull City"
+      },
+      "recordedAt": "2026-12-17T00:04:46.823Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.7793517242647963,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-17T00:04:42.727Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+          "retrievedAt": "2026-12-17T00:04:42.852Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
     }
   ],
   "outcomes": [
@@ -24180,6 +25010,294 @@
       "scoredAt": "2026-12-11T23:30:10.189Z",
       "sources": [
         "https://api.openligadb.de/getmatchdata/uecl2026/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-83264",
+      "home": 4,
+      "away": 2,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.824Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl1/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-83268",
+      "home": 2,
+      "away": 2,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.826Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl1/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-83269",
+      "home": 1,
+      "away": 3,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.827Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl1/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-83270",
+      "home": 4,
+      "away": 1,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.828Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl1/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-83272",
+      "home": 1,
+      "away": 4,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.829Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl1/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-83743",
+      "home": 1,
+      "away": 1,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.830Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl2/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-83744",
+      "home": 4,
+      "away": 2,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.831Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl2/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-83747",
+      "home": 2,
+      "away": 2,
+      "outcome": 0,
+      "scoredAt": "2026-12-17T00:04:46.832Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl2/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-83749",
+      "home": 4,
+      "away": 2,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.832Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl2/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-83750",
+      "home": 0,
+      "away": 2,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.836Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl2/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-84905",
+      "home": 2,
+      "away": 1,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.837Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl3/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-84906",
+      "home": 2,
+      "away": 1,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.838Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl3/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-84907",
+      "home": 1,
+      "away": 1,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.838Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl3/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-84908",
+      "home": 3,
+      "away": 1,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.839Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl3/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-84911",
+      "home": 2,
+      "away": 0,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.839Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl3/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-84912",
+      "home": 3,
+      "away": 1,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.839Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl3/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-84913",
+      "home": 1,
+      "away": 0,
+      "outcome": 0,
+      "scoredAt": "2026-12-17T00:04:46.840Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl3/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-84914",
+      "home": 0,
+      "away": 1,
+      "outcome": 0,
+      "scoredAt": "2026-12-17T00:04:46.840Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/bl3/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-86669",
+      "home": 4,
+      "away": 1,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.845Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-86671",
+      "home": 0,
+      "away": 6,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.845Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-86673",
+      "home": 0,
+      "away": 2,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.846Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-86675",
+      "home": 0,
+      "away": 3,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.846Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-86676",
+      "home": 0,
+      "away": 0,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.847Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-86677",
+      "home": 3,
+      "away": 3,
+      "outcome": 1,
+      "scoredAt": "2026-12-17T00:04:46.847Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
       ],
       "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
       "bettingSettlement": false
