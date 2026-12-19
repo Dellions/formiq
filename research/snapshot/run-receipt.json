@@ -1,32 +1,24 @@
 {
-  "startedAt": "2026-12-18T21:58:53.151Z",
+  "startedAt": "2026-12-19T12:06:14.345Z",
   "status": "catalogue_processed",
   "core": [
     {
-      "date": "2026-12-18",
-      "screened": 0,
-      "status": "partial"
-    },
-    {
       "date": "2026-12-19",
-      "screened": 20,
+      "screened": 17,
       "status": "partial"
     },
     {
       "date": "2026-12-20",
       "screened": 13,
       "status": "partial"
+    },
+    {
+      "date": "2026-12-21",
+      "screened": 1,
+      "status": "partial"
     }
   ],
   "batches": [
-    {
-      "date": "2026-12-18",
-      "cursor": 0,
-      "nextCursor": null,
-      "records": 0,
-      "rateLimited": false,
-      "sourceFailures": false
-    },
     {
       "date": "2026-12-19",
       "cursor": 0,
@@ -37,6 +29,14 @@
     },
     {
       "date": "2026-12-20",
+      "cursor": 0,
+      "nextCursor": null,
+      "records": 0,
+      "rateLimited": false,
+      "sourceFailures": false
+    },
+    {
+      "date": "2026-12-21",
       "cursor": 0,
       "nextCursor": null,
       "records": 0,
@@ -46,5 +46,5 @@
   ],
   "unfinished": [],
   "stopReason": null,
-  "finishedAt": "2026-12-18T21:58:58.563Z"
+  "finishedAt": "2026-12-19T12:06:22.743Z"
 }
