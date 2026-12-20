@@ -2,8 +2,8 @@
   "version": "research-v5-horizon",
   "status": "partial",
   "date": "2026-12-22",
-  "updated": "2026-12-20T17:22:39.212Z",
-  "startedAt": "2026-12-20T17:22:36.033Z",
+  "updated": "2026-12-20T21:36:48.483Z",
+  "startedAt": "2026-12-20T21:36:44.435Z",
   "screened": 0,
   "discovered": 0,
   "records": [
@@ -533755,13 +533755,13 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-20T17:22:34.711Z",
+          "retrievedAt": "2026-12-20T21:36:42.691Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         },
         {
           "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-          "retrievedAt": "2026-12-20T17:22:34.812Z",
+          "retrievedAt": "2026-12-20T21:36:42.912Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -534148,7 +534148,7 @@
       "id": "ol-86683",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-20T17:22:35.511Z",
+      "completedAt": "2026-12-20T21:36:43.727Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -535225,7 +535225,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-20T17:22:35.511Z"
+        "createdAt": "2026-12-20T21:36:43.727Z"
       },
       "generatedByScan": true
     },
@@ -773069,46 +773069,6 @@
   ],
   "forecasts": [
     {
-      "eventId": "ol-83280",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.778942585375296,
-      "fairOdds": 1.283791666773743,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Over 1.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-20T17:22:34.846Z"
-    },
-    {
-      "eventId": "ol-84916",
-      "type": "total",
-      "side": "under",
-      "line": 3.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.7719029017821087,
-      "fairOdds": 1.2954997289053825,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Under 3.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-20T17:22:34.846Z"
-    },
-    {
       "eventId": "ol-86683",
       "type": "total",
       "side": "over",
@@ -773126,7 +773086,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-20T17:22:35.511Z"
+      "createdAt": "2026-12-20T21:36:43.727Z"
     }
   ],
   "picks": [],
@@ -773160,7 +773120,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/la1/2026",
-      "retrievedAt": "2026-12-20T17:22:34.160Z"
+      "retrievedAt": "2026-12-20T21:36:42.203Z"
     },
     {
       "sport": "Football",
@@ -773168,7 +773128,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-      "retrievedAt": "2026-12-20T17:22:34.391Z"
+      "retrievedAt": "2026-12-20T21:36:42.348Z"
     },
     {
       "sport": "Football",
@@ -773176,7 +773136,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "retrievedAt": "2026-12-20T17:22:34.268Z"
+      "retrievedAt": "2026-12-20T21:36:42.324Z"
     },
     {
       "sport": "Football",
@@ -773184,15 +773144,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-      "retrievedAt": "2026-12-20T17:22:34.711Z"
-    },
-    {
-      "sport": "Football",
-      "league": "Europa League 2026/27",
-      "status": "connected",
-      "fixtures": 0,
-      "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
-      "retrievedAt": "2026-12-20T17:22:34.502Z"
+      "retrievedAt": "2026-12-20T21:36:42.691Z"
     },
     {
       "sport": "Football",
@@ -773200,7 +773152,15 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
-      "retrievedAt": "2026-12-20T17:22:34.625Z"
+      "retrievedAt": "2026-12-20T21:36:42.606Z"
+    },
+    {
+      "sport": "Football",
+      "league": "Europa League 2026/27",
+      "status": "connected",
+      "fixtures": 0,
+      "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
+      "retrievedAt": "2026-12-20T21:36:42.584Z"
     },
     {
       "sport": "Football",
@@ -773208,7 +773168,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-      "retrievedAt": "2026-12-20T17:22:34.812Z"
+      "retrievedAt": "2026-12-20T21:36:42.912Z"
     },
     {
       "sport": "Football",
@@ -773216,7 +773176,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl3/2026",
-      "retrievedAt": "2026-12-20T17:22:34.632Z"
+      "retrievedAt": "2026-12-20T21:36:42.728Z"
     }
   ],
   "sourceAudit": [
@@ -773265,7 +773225,7 @@
     }
   ],
   "frameworkExecution": "Partial deterministic implementation. No hosted AI engine; advanced research not executed.",
-  "message": "3 upcoming saved fixtures · 3 experimental forecasts · no guaranteed outcomes.",
+  "message": "1 upcoming saved fixtures · 1 experimental forecasts · no guaranteed outcomes.",
   "activeSports": [
     "Football"
   ],
