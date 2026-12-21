@@ -1,9 +1,9 @@
 {
   "version": "research-v5-horizon",
   "status": "partial",
-  "date": "2026-12-22",
-  "updated": "2026-12-20T21:36:48.483Z",
-  "startedAt": "2026-12-20T21:36:44.435Z",
+  "date": "2026-12-23",
+  "updated": "2026-12-21T15:19:56.449Z",
+  "startedAt": "2026-12-21T15:19:54.002Z",
   "screened": 0,
   "discovered": 0,
   "records": [
@@ -533755,13 +533755,13 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-20T21:36:42.691Z",
+          "retrievedAt": "2026-12-21T15:19:52.834Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         },
         {
           "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-          "retrievedAt": "2026-12-20T21:36:42.912Z",
+          "retrievedAt": "2026-12-21T15:19:53.069Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -534148,7 +534148,7 @@
       "id": "ol-86683",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-20T21:36:43.727Z",
+      "completedAt": "2026-12-21T15:19:53.091Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -535225,7 +535225,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-20T21:36:43.727Z"
+        "createdAt": "2026-12-21T15:19:53.091Z"
       },
       "generatedByScan": true
     },
@@ -773086,7 +773086,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-20T21:36:43.727Z"
+      "createdAt": "2026-12-21T15:19:53.091Z"
     }
   ],
   "picks": [],
@@ -773120,15 +773120,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/la1/2026",
-      "retrievedAt": "2026-12-20T21:36:42.203Z"
-    },
-    {
-      "sport": "Football",
-      "league": "2. Fußball-Bundesliga 2026/2027",
-      "status": "connected",
-      "fixtures": 0,
-      "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-      "retrievedAt": "2026-12-20T21:36:42.348Z"
+      "retrievedAt": "2026-12-21T15:19:52.466Z"
     },
     {
       "sport": "Football",
@@ -773136,7 +773128,15 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "retrievedAt": "2026-12-20T21:36:42.324Z"
+      "retrievedAt": "2026-12-21T15:19:52.591Z"
+    },
+    {
+      "sport": "Football",
+      "league": "2. Fußball-Bundesliga 2026/2027",
+      "status": "connected",
+      "fixtures": 0,
+      "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
+      "retrievedAt": "2026-12-21T15:19:52.612Z"
     },
     {
       "sport": "Football",
@@ -773144,15 +773144,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-      "retrievedAt": "2026-12-20T21:36:42.691Z"
-    },
-    {
-      "sport": "Football",
-      "league": "Conference League 2026/27",
-      "status": "connected",
-      "fixtures": 0,
-      "url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
-      "retrievedAt": "2026-12-20T21:36:42.606Z"
+      "retrievedAt": "2026-12-21T15:19:52.834Z"
     },
     {
       "sport": "Football",
@@ -773160,7 +773152,15 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
-      "retrievedAt": "2026-12-20T21:36:42.584Z"
+      "retrievedAt": "2026-12-21T15:19:52.853Z"
+    },
+    {
+      "sport": "Football",
+      "league": "Conference League 2026/27",
+      "status": "connected",
+      "fixtures": 0,
+      "url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
+      "retrievedAt": "2026-12-21T15:19:52.862Z"
     },
     {
       "sport": "Football",
@@ -773168,7 +773168,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-      "retrievedAt": "2026-12-20T21:36:42.912Z"
+      "retrievedAt": "2026-12-21T15:19:53.069Z"
     },
     {
       "sport": "Football",
@@ -773176,7 +773176,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl3/2026",
-      "retrievedAt": "2026-12-20T21:36:42.728Z"
+      "retrievedAt": "2026-12-21T15:19:52.984Z"
     }
   ],
   "sourceAudit": [
