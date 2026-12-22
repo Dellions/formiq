@@ -1,9 +1,9 @@
 {
   "version": "research-v5-horizon",
   "status": "partial",
-  "date": "2026-12-23",
-  "updated": "2026-12-21T15:19:56.449Z",
-  "startedAt": "2026-12-21T15:19:54.002Z",
+  "date": "2026-12-24",
+  "updated": "2026-12-22T00:35:36.006Z",
+  "startedAt": "2026-12-22T00:35:33.463Z",
   "screened": 0,
   "discovered": 0,
   "records": [
@@ -773067,28 +773067,7 @@
       "generatedByScan": true
     }
   ],
-  "forecasts": [
-    {
-      "eventId": "ol-86683",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.8798508241909373,
-      "fairOdds": 1.1365563030750643,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Over 1.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-21T15:19:53.091Z"
-    }
-  ],
+  "forecasts": [],
   "picks": [],
   "tickets": [
     {
@@ -773120,15 +773099,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/la1/2026",
-      "retrievedAt": "2026-12-21T15:19:52.466Z"
-    },
-    {
-      "sport": "Football",
-      "league": "1. Fußball-Bundesliga 2026/2027",
-      "status": "connected",
-      "fixtures": 0,
-      "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "retrievedAt": "2026-12-21T15:19:52.591Z"
+      "retrievedAt": "2026-12-22T00:35:31.145Z"
     },
     {
       "sport": "Football",
@@ -773136,7 +773107,15 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-      "retrievedAt": "2026-12-21T15:19:52.612Z"
+      "retrievedAt": "2026-12-22T00:35:31.300Z"
+    },
+    {
+      "sport": "Football",
+      "league": "1. Fußball-Bundesliga 2026/2027",
+      "status": "connected",
+      "fixtures": 0,
+      "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+      "retrievedAt": "2026-12-22T00:35:31.316Z"
     },
     {
       "sport": "Football",
@@ -773144,7 +773123,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-      "retrievedAt": "2026-12-21T15:19:52.834Z"
+      "retrievedAt": "2026-12-22T00:35:31.812Z"
     },
     {
       "sport": "Football",
@@ -773152,7 +773131,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
-      "retrievedAt": "2026-12-21T15:19:52.853Z"
+      "retrievedAt": "2026-12-22T00:35:31.668Z"
     },
     {
       "sport": "Football",
@@ -773160,7 +773139,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
-      "retrievedAt": "2026-12-21T15:19:52.862Z"
+      "retrievedAt": "2026-12-22T00:35:31.684Z"
     },
     {
       "sport": "Football",
@@ -773168,7 +773147,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-      "retrievedAt": "2026-12-21T15:19:53.069Z"
+      "retrievedAt": "2026-12-22T00:35:32.426Z"
     },
     {
       "sport": "Football",
@@ -773176,7 +773155,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl3/2026",
-      "retrievedAt": "2026-12-21T15:19:52.984Z"
+      "retrievedAt": "2026-12-22T00:35:31.864Z"
     }
   ],
   "sourceAudit": [
@@ -773225,7 +773204,7 @@
     }
   ],
   "frameworkExecution": "Partial deterministic implementation. No hosted AI engine; advanced research not executed.",
-  "message": "1 upcoming saved fixtures · 1 experimental forecasts · no guaranteed outcomes.",
+  "message": "0 upcoming saved fixtures · 0 experimental forecasts · no guaranteed outcomes.",
   "activeSports": [
     "Football"
   ],
