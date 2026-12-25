@@ -1,11 +1,11 @@
 {
   "version": "research-v5-horizon",
   "status": "partial",
-  "date": "2026-12-26",
-  "updated": "2026-12-24T22:54:18.905Z",
-  "startedAt": "2026-12-24T22:54:16.459Z",
-  "screened": 7,
-  "discovered": 7,
+  "date": "2026-12-27",
+  "updated": "2026-12-25T13:46:21.499Z",
+  "startedAt": "2026-12-25T13:46:18.002Z",
+  "screened": 3,
+  "discovered": 3,
   "records": [
     {
       "eventId": "ol-83210",
@@ -542707,13 +542707,13 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-24T22:54:15.243Z",
+          "retrievedAt": "2026-12-25T13:46:16.459Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         },
         {
           "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-          "retrievedAt": "2026-12-24T22:54:15.419Z",
+          "retrievedAt": "2026-12-25T13:46:16.547Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -543100,7 +543100,7 @@
       "id": "ol-86689",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-24T22:54:16.536Z",
+      "completedAt": "2026-12-25T13:46:17.405Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -544177,7 +544177,2995 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-24T22:54:16.536Z"
+        "createdAt": "2026-12-25T13:46:17.405Z"
+      },
+      "generatedByScan": true
+    },
+    {
+      "eventId": "ol-86690",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-27T14:00:00Z",
+      "status": "pre",
+      "home": {
+        "id": 8795,
+        "name": "Coventry City"
+      },
+      "away": {
+        "id": 364,
+        "name": "Chelsea FC"
+      },
+      "match": "Coventry City — Chelsea FC",
+      "season": 2026,
+      "sourceKey": "pl",
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-25T13:46:16.459Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "history": {
+        "home": [
+          {
+            "id": "86679",
+            "date": "2026-12-19T15:00:00Z",
+            "gf": 1,
+            "ga": 1,
+            "total": 2,
+            "venue": "away",
+            "opponent": "AFC Bournemouth",
+            "opponentId": 2942,
+            "result": "D",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86671",
+            "date": "2026-12-13T16:30:00Z",
+            "gf": 0,
+            "ga": 6,
+            "total": 6,
+            "venue": "home",
+            "opponent": "Aston Villa",
+            "opponentId": 438,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86665",
+            "date": "2026-12-05T16:35:00Z",
+            "gf": 1,
+            "ga": 3,
+            "total": 4,
+            "venue": "away",
+            "opponent": "Manchester United FC",
+            "opponentId": 2556,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86653",
+            "date": "2026-12-01T20:00:00Z",
+            "gf": 2,
+            "ga": 0,
+            "total": 2,
+            "venue": "home",
+            "opponent": "Ipswich Town",
+            "opponentId": 8796,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86645",
+            "date": "2026-11-28T15:00:00Z",
+            "gf": 0,
+            "ga": 3,
+            "total": 3,
+            "venue": "away",
+            "opponent": "Leeds United",
+            "opponentId": 8792,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86632",
+            "date": "2026-11-21T15:00:00Z",
+            "gf": 3,
+            "ga": 2,
+            "total": 5,
+            "venue": "home",
+            "opponent": "Crystal Palace FC",
+            "opponentId": 2489,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86621",
+            "date": "2026-11-06T20:00:00Z",
+            "gf": 1,
+            "ga": 3,
+            "total": 4,
+            "venue": "away",
+            "opponent": "Everton FC",
+            "opponentId": 541,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86611",
+            "date": "2026-10-31T15:00:00Z",
+            "gf": 3,
+            "ga": 1,
+            "total": 4,
+            "venue": "home",
+            "opponent": "Sunderland",
+            "opponentId": 8794,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86601",
+            "date": "2026-10-24T14:00:00Z",
+            "gf": 0,
+            "ga": 1,
+            "total": 1,
+            "venue": "home",
+            "opponent": "Fulham FC",
+            "opponentId": 549,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86597",
+            "date": "2026-10-19T19:00:00Z",
+            "gf": 1,
+            "ga": 3,
+            "total": 4,
+            "venue": "away",
+            "opponent": "Tottenham Hotspur FC",
+            "opponentId": 452,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          }
+        ],
+        "away": [
+          {
+            "id": "86677",
+            "date": "2026-12-12T17:30:00Z",
+            "gf": 3,
+            "ga": 3,
+            "total": 6,
+            "venue": "away",
+            "opponent": "Manchester City",
+            "opponentId": 4244,
+            "result": "D",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86662",
+            "date": "2026-12-05T12:30:00Z",
+            "gf": 3,
+            "ga": 0,
+            "total": 3,
+            "venue": "home",
+            "opponent": "FC Liverpool",
+            "opponentId": 370,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86652",
+            "date": "2026-12-02T19:30:00Z",
+            "gf": 2,
+            "ga": 1,
+            "total": 3,
+            "venue": "home",
+            "opponent": "Crystal Palace FC",
+            "opponentId": 2489,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86647",
+            "date": "2026-11-27T20:00:00Z",
+            "gf": 2,
+            "ga": 3,
+            "total": 5,
+            "venue": "away",
+            "opponent": "Nottingham Forest",
+            "opponentId": 8793,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86631",
+            "date": "2026-11-21T15:00:00Z",
+            "gf": 1,
+            "ga": 4,
+            "total": 5,
+            "venue": "home",
+            "opponent": "Leeds United",
+            "opponentId": 8792,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86627",
+            "date": "2026-11-08T14:00:00Z",
+            "gf": 0,
+            "ga": 1,
+            "total": 1,
+            "venue": "away",
+            "opponent": "Sunderland",
+            "opponentId": 8794,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86608",
+            "date": "2026-10-31T12:30:00Z",
+            "gf": 2,
+            "ga": 0,
+            "total": 2,
+            "venue": "home",
+            "opponent": "Manchester United FC",
+            "opponentId": 2556,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86603",
+            "date": "2026-10-24T16:30:00Z",
+            "gf": 0,
+            "ga": 2,
+            "total": 2,
+            "venue": "home",
+            "opponent": "Tottenham Hotspur FC",
+            "opponentId": 452,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86588",
+            "date": "2026-10-17T11:30:00Z",
+            "gf": 2,
+            "ga": 0,
+            "total": 2,
+            "venue": "away",
+            "opponent": "Everton FC",
+            "opponentId": 541,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86580",
+            "date": "2026-10-10T14:00:00Z",
+            "gf": 5,
+            "ga": 1,
+            "total": 6,
+            "venue": "home",
+            "opponent": "AFC Bournemouth",
+            "opponentId": 2942,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          }
+        ]
+      },
+      "seasonStats": {
+        "home": {
+          "sample": 16,
+          "gf": 1.0625,
+          "ga": 2.125,
+          "total": 3.1875,
+          "form": "DLLWL",
+          "wins": 0.3125,
+          "over15": 0.75,
+          "over25": 0.625,
+          "btts": 0.4375,
+          "availableMetrics": {
+            "shots": {
+              "mean": null,
+              "sample": 0
+            },
+            "shotsOnTarget": {
+              "mean": null,
+              "sample": 0
+            },
+            "yellowCards": {
+              "mean": null,
+              "sample": 0
+            },
+            "redCards": {
+              "mean": null,
+              "sample": 0
+            }
+          },
+          "draws": 0.0625,
+          "losses": 0.625,
+          "from": "2026-08-21T19:00:00Z",
+          "to": "2026-12-19T15:00:00Z"
+        },
+        "away": {
+          "sample": 15,
+          "gf": 2,
+          "ga": 1.8,
+          "total": 3.8,
+          "form": "DWWLL",
+          "wins": 0.4666666666666667,
+          "over15": 0.9333333333333333,
+          "over25": 0.7333333333333333,
+          "btts": 0.6,
+          "availableMetrics": {
+            "shots": {
+              "mean": null,
+              "sample": 0
+            },
+            "shotsOnTarget": {
+              "mean": null,
+              "sample": 0
+            },
+            "yellowCards": {
+              "mean": null,
+              "sample": 0
+            },
+            "redCards": {
+              "mean": null,
+              "sample": 0
+            }
+          },
+          "draws": 0.13333333333333333,
+          "losses": 0.4,
+          "from": "2026-08-24T19:00:00Z",
+          "to": "2026-12-12T17:30:00Z"
+        }
+      },
+      "leagueEnvironment": {
+        "matches": 159,
+        "meanTotal": 2.830188679245283,
+        "scope": "Current season same competition; source-reported completed scores"
+      },
+      "id": "ol-86690",
+      "frameworkVersion": "V2.0",
+      "pipelineVersion": "research-v5-horizon",
+      "completedAt": "2026-12-25T13:46:18.096Z",
+      "researchStatus": "partial",
+      "evidenceQuality": "Limited • source reported",
+      "classification": {
+        "facts": "SOURCE_REPORTED",
+        "statistics": "CALCULATED",
+        "probabilities": "EXPLORATORY_MODEL",
+        "unavailable": "MISSING"
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Competition, venue and schedule",
+          "status": "partial",
+          "facts": {
+            "competition": "Premier League 2026/2027",
+            "kickoff": "2026-12-27T14:00:00Z",
+            "status": "pre",
+            "home": "Coventry City",
+            "away": "Chelsea FC"
+          },
+          "missing": [
+            "Independent schedule confirmation",
+            "Venue location"
+          ]
+        },
+        {
+          "step": 2,
+          "title": "Core numbers",
+          "status": "partial",
+          "classification": "CALCULATED",
+          "home": {
+            "sample": 10,
+            "gf": 1.2,
+            "ga": 2.3,
+            "total": 3.5,
+            "form": "DLLWL",
+            "wins": 0.3,
+            "over15": 0.9,
+            "over25": 0.7,
+            "btts": 0.6,
+            "availableMetrics": {
+              "shots": {
+                "mean": null,
+                "sample": 0
+              },
+              "shotsOnTarget": {
+                "mean": null,
+                "sample": 0
+              },
+              "yellowCards": {
+                "mean": null,
+                "sample": 0
+              },
+              "redCards": {
+                "mean": null,
+                "sample": 0
+              }
+            },
+            "draws": 0.1,
+            "losses": 0.6,
+            "from": "2026-10-19T19:00:00Z",
+            "to": "2026-12-19T15:00:00Z"
+          },
+          "away": {
+            "sample": 10,
+            "gf": 2,
+            "ga": 1.5,
+            "total": 3.5,
+            "form": "DWWLL",
+            "wins": 0.5,
+            "over15": 0.9,
+            "over25": 0.6,
+            "btts": 0.5,
+            "availableMetrics": {
+              "shots": {
+                "mean": null,
+                "sample": 0
+              },
+              "shotsOnTarget": {
+                "mean": null,
+                "sample": 0
+              },
+              "yellowCards": {
+                "mean": null,
+                "sample": 0
+              },
+              "redCards": {
+                "mean": null,
+                "sample": 0
+              }
+            },
+            "draws": 0.1,
+            "losses": 0.4,
+            "from": "2026-10-10T14:00:00Z",
+            "to": "2026-12-12T17:30:00Z"
+          },
+          "season": {
+            "home": {
+              "sample": 16,
+              "gf": 1.0625,
+              "ga": 2.125,
+              "total": 3.1875,
+              "form": "DLLWL",
+              "wins": 0.3125,
+              "over15": 0.75,
+              "over25": 0.625,
+              "btts": 0.4375,
+              "availableMetrics": {
+                "shots": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "shotsOnTarget": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "yellowCards": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "redCards": {
+                  "mean": null,
+                  "sample": 0
+                }
+              },
+              "draws": 0.0625,
+              "losses": 0.625,
+              "from": "2026-08-21T19:00:00Z",
+              "to": "2026-12-19T15:00:00Z"
+            },
+            "away": {
+              "sample": 15,
+              "gf": 2,
+              "ga": 1.8,
+              "total": 3.8,
+              "form": "DWWLL",
+              "wins": 0.4666666666666667,
+              "over15": 0.9333333333333333,
+              "over25": 0.7333333333333333,
+              "btts": 0.6,
+              "availableMetrics": {
+                "shots": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "shotsOnTarget": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "yellowCards": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "redCards": {
+                  "mean": null,
+                  "sample": 0
+                }
+              },
+              "draws": 0.13333333333333333,
+              "losses": 0.4,
+              "from": "2026-08-24T19:00:00Z",
+              "to": "2026-12-12T17:30:00Z"
+            }
+          },
+          "missing": [
+            "Advanced metrics",
+            "League-adjusted efficiency"
+          ]
+        },
+        {
+          "step": 3,
+          "title": "Home / away and form",
+          "status": "calculated",
+          "home": {
+            "sample": 5,
+            "gf": 1.6,
+            "ga": 2,
+            "total": 3.6,
+            "form": "LWWWL",
+            "wins": 0.6,
+            "over15": 0.8,
+            "over25": 0.6,
+            "btts": 0.4,
+            "availableMetrics": {
+              "shots": {
+                "mean": null,
+                "sample": 0
+              },
+              "shotsOnTarget": {
+                "mean": null,
+                "sample": 0
+              },
+              "yellowCards": {
+                "mean": null,
+                "sample": 0
+              },
+              "redCards": {
+                "mean": null,
+                "sample": 0
+              }
+            },
+            "draws": 0,
+            "losses": 0.4,
+            "from": "2026-10-24T14:00:00Z",
+            "to": "2026-12-13T16:30:00Z"
+          },
+          "away": {
+            "sample": 4,
+            "gf": 1.75,
+            "ga": 1.75,
+            "total": 3.5,
+            "form": "DLLW",
+            "wins": 0.25,
+            "over15": 0.75,
+            "over25": 0.5,
+            "btts": 0.5,
+            "availableMetrics": {
+              "shots": {
+                "mean": null,
+                "sample": 0
+              },
+              "shotsOnTarget": {
+                "mean": null,
+                "sample": 0
+              },
+              "yellowCards": {
+                "mean": null,
+                "sample": 0
+              },
+              "redCards": {
+                "mean": null,
+                "sample": 0
+              }
+            },
+            "draws": 0.25,
+            "losses": 0.5,
+            "from": "2026-10-17T11:30:00Z",
+            "to": "2026-12-12T17:30:00Z"
+          },
+          "scope": "Completed matches across the configured OpenLigaDB competitions; current season plus same-competition previous-season fallback within 365 days. Coverage is incomplete. No friendlies."
+        },
+        {
+          "step": 4,
+          "title": "Recent results",
+          "status": "calculated",
+          "home": [
+            {
+              "id": "86679",
+              "date": "2026-12-19T15:00:00Z",
+              "gf": 1,
+              "ga": 1,
+              "total": 2,
+              "venue": "away",
+              "opponent": "AFC Bournemouth",
+              "opponentId": 2942,
+              "result": "D",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86671",
+              "date": "2026-12-13T16:30:00Z",
+              "gf": 0,
+              "ga": 6,
+              "total": 6,
+              "venue": "home",
+              "opponent": "Aston Villa",
+              "opponentId": 438,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86665",
+              "date": "2026-12-05T16:35:00Z",
+              "gf": 1,
+              "ga": 3,
+              "total": 4,
+              "venue": "away",
+              "opponent": "Manchester United FC",
+              "opponentId": 2556,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86653",
+              "date": "2026-12-01T20:00:00Z",
+              "gf": 2,
+              "ga": 0,
+              "total": 2,
+              "venue": "home",
+              "opponent": "Ipswich Town",
+              "opponentId": 8796,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86645",
+              "date": "2026-11-28T15:00:00Z",
+              "gf": 0,
+              "ga": 3,
+              "total": 3,
+              "venue": "away",
+              "opponent": "Leeds United",
+              "opponentId": 8792,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86632",
+              "date": "2026-11-21T15:00:00Z",
+              "gf": 3,
+              "ga": 2,
+              "total": 5,
+              "venue": "home",
+              "opponent": "Crystal Palace FC",
+              "opponentId": 2489,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86621",
+              "date": "2026-11-06T20:00:00Z",
+              "gf": 1,
+              "ga": 3,
+              "total": 4,
+              "venue": "away",
+              "opponent": "Everton FC",
+              "opponentId": 541,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86611",
+              "date": "2026-10-31T15:00:00Z",
+              "gf": 3,
+              "ga": 1,
+              "total": 4,
+              "venue": "home",
+              "opponent": "Sunderland",
+              "opponentId": 8794,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86601",
+              "date": "2026-10-24T14:00:00Z",
+              "gf": 0,
+              "ga": 1,
+              "total": 1,
+              "venue": "home",
+              "opponent": "Fulham FC",
+              "opponentId": 549,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86597",
+              "date": "2026-10-19T19:00:00Z",
+              "gf": 1,
+              "ga": 3,
+              "total": 4,
+              "venue": "away",
+              "opponent": "Tottenham Hotspur FC",
+              "opponentId": 452,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            }
+          ],
+          "away": [
+            {
+              "id": "86677",
+              "date": "2026-12-12T17:30:00Z",
+              "gf": 3,
+              "ga": 3,
+              "total": 6,
+              "venue": "away",
+              "opponent": "Manchester City",
+              "opponentId": 4244,
+              "result": "D",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86662",
+              "date": "2026-12-05T12:30:00Z",
+              "gf": 3,
+              "ga": 0,
+              "total": 3,
+              "venue": "home",
+              "opponent": "FC Liverpool",
+              "opponentId": 370,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86652",
+              "date": "2026-12-02T19:30:00Z",
+              "gf": 2,
+              "ga": 1,
+              "total": 3,
+              "venue": "home",
+              "opponent": "Crystal Palace FC",
+              "opponentId": 2489,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86647",
+              "date": "2026-11-27T20:00:00Z",
+              "gf": 2,
+              "ga": 3,
+              "total": 5,
+              "venue": "away",
+              "opponent": "Nottingham Forest",
+              "opponentId": 8793,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86631",
+              "date": "2026-11-21T15:00:00Z",
+              "gf": 1,
+              "ga": 4,
+              "total": 5,
+              "venue": "home",
+              "opponent": "Leeds United",
+              "opponentId": 8792,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86627",
+              "date": "2026-11-08T14:00:00Z",
+              "gf": 0,
+              "ga": 1,
+              "total": 1,
+              "venue": "away",
+              "opponent": "Sunderland",
+              "opponentId": 8794,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86608",
+              "date": "2026-10-31T12:30:00Z",
+              "gf": 2,
+              "ga": 0,
+              "total": 2,
+              "venue": "home",
+              "opponent": "Manchester United FC",
+              "opponentId": 2556,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86603",
+              "date": "2026-10-24T16:30:00Z",
+              "gf": 0,
+              "ga": 2,
+              "total": 2,
+              "venue": "home",
+              "opponent": "Tottenham Hotspur FC",
+              "opponentId": 452,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86588",
+              "date": "2026-10-17T11:30:00Z",
+              "gf": 2,
+              "ga": 0,
+              "total": 2,
+              "venue": "away",
+              "opponent": "Everton FC",
+              "opponentId": 541,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86580",
+              "date": "2026-10-10T14:00:00Z",
+              "gf": 5,
+              "ga": 1,
+              "total": 6,
+              "venue": "home",
+              "opponent": "AFC Bournemouth",
+              "opponentId": 2942,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            }
+          ],
+          "samples": {
+            "home": 10,
+            "away": 10
+          },
+          "fallback": false,
+          "scope": "Completed matches across the configured OpenLigaDB competitions; current season plus same-competition previous-season fallback within 365 days. Coverage is incomplete. No friendlies.",
+          "missing": [
+            "Opponent-strength adjustment"
+          ]
+        },
+        {
+          "step": 5,
+          "title": "Scoring environment and independent screens",
+          "status": "exploratory",
+          "homeAVGSC": 3.5,
+          "awayAVGSC": 3.5,
+          "markets": [
+            {
+              "type": "total",
+              "side": "over",
+              "line": 1.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.8659498447989094,
+              "fairOdds": 1.1548012924838849,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 1.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.13405015520109065,
+              "fairOdds": 7.45989438430627,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "total",
+              "side": "over",
+              "line": 2.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.682377448773948,
+              "fairOdds": 1.4654646073030928,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "KILL",
+              "reason": "Both teams must meet 75% recent Over 2.5 rate"
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 2.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.317622551226052,
+              "fairOdds": 3.148391057687525,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "total",
+              "side": "over",
+              "line": 3.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.46713881443468086,
+              "fairOdds": 2.1406913086641577,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 3.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.5328611855653191,
+              "fairOdds": 1.876661365265491,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "win",
+              "side": "home",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.274192713031779,
+              "fairOdds": 3.64706993465614,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "win",
+              "side": "away",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.5127381826101016,
+              "fairOdds": 1.9503131108931357,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "double_chance",
+              "side": "1X",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.48726181738989804,
+              "fairOdds": 2.0522847559791826,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "double_chance",
+              "side": "X2",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.7258072869682207,
+              "fairOdds": 1.3777761920483236,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "btts",
+              "side": "yes",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.670053455023333,
+              "fairOdds": 1.4924182429074668,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "btts",
+              "side": "no",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.329946544976667,
+              "fairOdds": 3.030793973219867,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            }
+          ],
+          "leagueEnvironment": {
+            "matches": 159,
+            "meanTotal": 2.830188679245283,
+            "scope": "Current season same competition; source-reported completed scores"
+          },
+          "missing": []
+        },
+        {
+          "step": 6,
+          "title": "Supporting head to head",
+          "status": "partial",
+          "results": [],
+          "missing": [
+            "Dedicated multi-season H2H search"
+          ]
+        },
+        {
+          "step": 7,
+          "title": "Patterns and fatigue",
+          "status": "partial",
+          "restDays": {
+            "home": 7.958333333333333,
+            "away": 14.854166666666666
+          },
+          "homeLast5": [
+            "1–1",
+            "0–6",
+            "1–3",
+            "2–0",
+            "0–3"
+          ],
+          "awayLast5": [
+            "3–3",
+            "3–0",
+            "2–1",
+            "2–3",
+            "1–4"
+          ],
+          "missing": [
+            "Travel",
+            "Injuries",
+            "Schedule from other competitions"
+          ]
+        },
+        {
+          "step": 8,
+          "title": "Independent projection and challenge",
+          "status": "exploratory",
+          "projection": {
+            "classification": "MODELLED",
+            "home": 1.4637499999999999,
+            "away": 2.05375,
+            "total": 3.5175,
+            "method": "Independent Poisson; 35% venue weighting where >=3 split results, no opponent adjustment",
+            "calibrated": false,
+            "range": null,
+            "rangeReason": "No validated predictive interval available"
+          },
+          "contraryEvidence": [
+            "Small sample with incomplete competition coverage",
+            "No calibration",
+            "Source is community-maintained",
+            "Scores do not measure chance quality"
+          ],
+          "missing": []
+        },
+        {
+          "step": 9,
+          "title": "Market decision",
+          "status": "no_bet",
+          "verdict": "NO BET",
+          "recommendation": null,
+          "reason": "Unverified prices / settlement rules and uncalibrated model. Research retained; no qualified bet.",
+          "alternatives": [
+            {
+              "type": "total",
+              "side": "over",
+              "line": 1.5,
+              "probability": 0.8659498447989094
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 1.5,
+              "probability": 0.13405015520109065
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 2.5,
+              "probability": 0.317622551226052
+            },
+            {
+              "type": "total",
+              "side": "over",
+              "line": 3.5,
+              "probability": 0.46713881443468086
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 3.5,
+              "probability": 0.5328611855653191
+            },
+            {
+              "type": "win",
+              "side": "home",
+              "line": null,
+              "probability": 0.274192713031779
+            },
+            {
+              "type": "win",
+              "side": "away",
+              "line": null,
+              "probability": 0.5127381826101016
+            },
+            {
+              "type": "double_chance",
+              "side": "1X",
+              "line": null,
+              "probability": 0.48726181738989804
+            },
+            {
+              "type": "double_chance",
+              "side": "X2",
+              "line": null,
+              "probability": 0.7258072869682207
+            },
+            {
+              "type": "btts",
+              "side": "yes",
+              "line": null,
+              "probability": 0.670053455023333
+            },
+            {
+              "type": "btts",
+              "side": "no",
+              "line": null,
+              "probability": 0.329946544976667
+            }
+          ]
+        }
+      ],
+      "projection": {
+        "classification": "MODELLED",
+        "home": 1.4637499999999999,
+        "away": 2.05375,
+        "total": 3.5175,
+        "method": "Independent Poisson; 35% venue weighting where >=3 split results, no opponent adjustment",
+        "calibrated": false,
+        "range": null,
+        "rangeReason": "No validated predictive interval available"
+      },
+      "markets": [
+        {
+          "type": "total",
+          "side": "over",
+          "line": 1.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.8659498447989094,
+          "fairOdds": 1.1548012924838849,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "total",
+          "side": "under",
+          "line": 1.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.13405015520109065,
+          "fairOdds": 7.45989438430627,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "total",
+          "side": "over",
+          "line": 2.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.682377448773948,
+          "fairOdds": 1.4654646073030928,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "KILL",
+          "reason": "Both teams must meet 75% recent Over 2.5 rate"
+        },
+        {
+          "type": "total",
+          "side": "under",
+          "line": 2.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.317622551226052,
+          "fairOdds": 3.148391057687525,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "total",
+          "side": "over",
+          "line": 3.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.46713881443468086,
+          "fairOdds": 2.1406913086641577,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "total",
+          "side": "under",
+          "line": 3.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.5328611855653191,
+          "fairOdds": 1.876661365265491,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "win",
+          "side": "home",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.274192713031779,
+          "fairOdds": 3.64706993465614,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "win",
+          "side": "away",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.5127381826101016,
+          "fairOdds": 1.9503131108931357,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "double_chance",
+          "side": "1X",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.48726181738989804,
+          "fairOdds": 2.0522847559791826,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "double_chance",
+          "side": "X2",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.7258072869682207,
+          "fairOdds": 1.3777761920483236,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "btts",
+          "side": "yes",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.670053455023333,
+          "fairOdds": 1.4924182429074668,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "btts",
+          "side": "no",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.329946544976667,
+          "fairOdds": 3.030793973219867,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        }
+      ],
+      "missing": [
+        "Injuries and lineups",
+        "Advanced efficiency / xG / starting goaltender",
+        "Travel and coaching context",
+        "Independently corroborated opponent strength",
+        "Verified bookmaker price and settlement rules"
+      ],
+      "scope": "Completed matches across the configured OpenLigaDB competitions; current season plus same-competition previous-season fallback within 365 days. Coverage is incomplete. No friendlies.",
+      "homeSample": 10,
+      "awaySample": 10,
+      "verdict": "NO BET",
+      "publicationStatus": "research",
+      "settlementStatus": "not_published",
+      "forecast": {
+        "type": "total",
+        "side": "over",
+        "line": 1.5,
+        "period": "full_match",
+        "settlement": "regulation",
+        "probability": 0.8659498447989094,
+        "fairOdds": 1.1548012924838849,
+        "odds": null,
+        "estimatedEV": null,
+        "calibrated": false,
+        "verdict": "RESEARCH ONLY",
+        "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
+        "selection": "Over 1.5 goals",
+        "modelVersion": "research-v5-horizon",
+        "classification": "EXPERIMENTAL_FORECAST",
+        "referenceLineOnly": true,
+        "createdAt": "2026-12-25T13:46:18.096Z"
+      },
+      "generatedByScan": true
+    },
+    {
+      "eventId": "ol-86691",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-27T19:00:00Z",
+      "status": "pre",
+      "home": {
+        "id": 2489,
+        "name": "Crystal Palace FC"
+      },
+      "away": {
+        "id": 2617,
+        "name": "FC Arsenal"
+      },
+      "match": "Crystal Palace FC — FC Arsenal",
+      "season": 2026,
+      "sourceKey": "pl",
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-25T13:46:16.459Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
+          "retrievedAt": "2026-12-25T13:46:16.254Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+          "retrievedAt": "2026-12-25T13:46:16.547Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "history": {
+        "home": [
+          {
+            "id": "86688",
+            "date": "2026-12-20T14:00:00Z",
+            "gf": 2,
+            "ga": 2,
+            "total": 4,
+            "venue": "away",
+            "opponent": "Sunderland",
+            "opponentId": 8794,
+            "result": "D",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86672",
+            "date": "2026-12-13T19:00:00Z",
+            "gf": 2,
+            "ga": 1,
+            "total": 3,
+            "venue": "home",
+            "opponent": "Manchester United FC",
+            "opponentId": 2556,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "87857",
+            "date": "2026-12-10T17:45:00Z",
+            "gf": 2,
+            "ga": 2,
+            "total": 4,
+            "venue": "away",
+            "opponent": "Jagiellonia Bialystok",
+            "opponentId": 632,
+            "result": "D",
+            "competition": "Europa League 2026/27",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86660",
+            "date": "2026-12-05T15:00:00Z",
+            "gf": 3,
+            "ga": 3,
+            "total": 6,
+            "venue": "away",
+            "opponent": "Aston Villa",
+            "opponentId": 438,
+            "result": "D",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86652",
+            "date": "2026-12-02T19:30:00Z",
+            "gf": 1,
+            "ga": 2,
+            "total": 3,
+            "venue": "away",
+            "opponent": "Chelsea FC",
+            "opponentId": 364,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86641",
+            "date": "2026-11-29T14:05:00Z",
+            "gf": 2,
+            "ga": 3,
+            "total": 5,
+            "venue": "home",
+            "opponent": "Hull City",
+            "opponentId": 8791,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "87846",
+            "date": "2026-11-26T20:00:00Z",
+            "gf": 2,
+            "ga": 1,
+            "total": 3,
+            "venue": "home",
+            "opponent": "Real Sociedad",
+            "opponentId": 1275,
+            "result": "W",
+            "competition": "Europa League 2026/27",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86632",
+            "date": "2026-11-21T15:00:00Z",
+            "gf": 2,
+            "ga": 3,
+            "total": 5,
+            "venue": "away",
+            "opponent": "Coventry City",
+            "opponentId": 8795,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86620",
+            "date": "2026-11-08T14:00:00Z",
+            "gf": 1,
+            "ga": 3,
+            "total": 4,
+            "venue": "home",
+            "opponent": "FC Liverpool",
+            "opponentId": 370,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "87753",
+            "date": "2026-11-05T17:45:00Z",
+            "gf": 1,
+            "ga": 1,
+            "total": 2,
+            "venue": "home",
+            "opponent": "TSG Hoffenheim",
+            "opponentId": 175,
+            "result": "D",
+            "competition": "Europa League 2026/27",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
+            "scoreScope": "regulation"
+          }
+        ],
+        "away": [
+          {
+            "id": "86680",
+            "date": "2026-12-20T16:30:00Z",
+            "gf": 3,
+            "ga": 2,
+            "total": 5,
+            "venue": "home",
+            "opponent": "Manchester United FC",
+            "opponentId": 2556,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86669",
+            "date": "2026-12-13T14:00:00Z",
+            "gf": 4,
+            "ga": 1,
+            "total": 5,
+            "venue": "home",
+            "opponent": "AFC Bournemouth",
+            "opponentId": 2942,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "87489",
+            "date": "2026-12-09T20:00:00Z",
+            "gf": 2,
+            "ga": 4,
+            "total": 6,
+            "venue": "home",
+            "opponent": "Real Madrid",
+            "opponentId": 1133,
+            "result": "L",
+            "competition": "Champions League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86668",
+            "date": "2026-12-06T16:30:00Z",
+            "gf": 1,
+            "ga": 1,
+            "total": 2,
+            "venue": "away",
+            "opponent": "Tottenham Hotspur FC",
+            "opponentId": 452,
+            "result": "D",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86651",
+            "date": "2026-12-02T20:15:00Z",
+            "gf": 1,
+            "ga": 1,
+            "total": 2,
+            "venue": "away",
+            "opponent": "Brentford F.C.",
+            "opponentId": 5967,
+            "result": "D",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86639",
+            "date": "2026-11-29T16:30:00Z",
+            "gf": 2,
+            "ga": 2,
+            "total": 4,
+            "venue": "home",
+            "opponent": "Manchester City",
+            "opponentId": 4244,
+            "result": "D",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "87464",
+            "date": "2026-11-24T20:00:00Z",
+            "gf": 1,
+            "ga": 1,
+            "total": 2,
+            "venue": "home",
+            "opponent": "Borussia Dortmund",
+            "opponentId": 7,
+            "result": "D",
+            "competition": "Champions League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86636",
+            "date": "2026-11-21T17:30:00Z",
+            "gf": 2,
+            "ga": 2,
+            "total": 4,
+            "venue": "away",
+            "opponent": "Newcastle United FC",
+            "opponentId": 1075,
+            "result": "D",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86618",
+            "date": "2026-11-07T15:00:00Z",
+            "gf": 1,
+            "ga": 0,
+            "total": 1,
+            "venue": "home",
+            "opponent": "Hull City",
+            "opponentId": 8791,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "87454",
+            "date": "2026-11-04T20:00:00Z",
+            "gf": 2,
+            "ga": 1,
+            "total": 3,
+            "venue": "away",
+            "opponent": "Slavia Prag",
+            "opponentId": 4578,
+            "result": "W",
+            "competition": "Champions League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+            "scoreScope": "regulation"
+          }
+        ]
+      },
+      "seasonStats": {
+        "home": {
+          "sample": 16,
+          "gf": 1.375,
+          "ga": 2.375,
+          "total": 3.75,
+          "form": "DWDLL",
+          "wins": 0.1875,
+          "over15": 0.9375,
+          "over25": 0.75,
+          "btts": 0.6875,
+          "availableMetrics": {
+            "shots": {
+              "mean": null,
+              "sample": 0
+            },
+            "shotsOnTarget": {
+              "mean": null,
+              "sample": 0
+            },
+            "yellowCards": {
+              "mean": null,
+              "sample": 0
+            },
+            "redCards": {
+              "mean": null,
+              "sample": 0
+            }
+          },
+          "draws": 0.1875,
+          "losses": 0.625,
+          "from": "2026-08-22T14:00:00Z",
+          "to": "2026-12-20T14:00:00Z"
+        },
+        "away": {
+          "sample": 16,
+          "gf": 1.75,
+          "ga": 0.875,
+          "total": 2.625,
+          "form": "WWDDD",
+          "wins": 0.6875,
+          "over15": 0.75,
+          "over25": 0.5,
+          "btts": 0.5,
+          "availableMetrics": {
+            "shots": {
+              "mean": null,
+              "sample": 0
+            },
+            "shotsOnTarget": {
+              "mean": null,
+              "sample": 0
+            },
+            "yellowCards": {
+              "mean": null,
+              "sample": 0
+            },
+            "redCards": {
+              "mean": null,
+              "sample": 0
+            }
+          },
+          "draws": 0.25,
+          "losses": 0.0625,
+          "from": "2026-08-21T19:00:00Z",
+          "to": "2026-12-20T16:30:00Z"
+        }
+      },
+      "leagueEnvironment": {
+        "matches": 159,
+        "meanTotal": 2.830188679245283,
+        "scope": "Current season same competition; source-reported completed scores"
+      },
+      "id": "ol-86691",
+      "frameworkVersion": "V2.0",
+      "pipelineVersion": "research-v5-horizon",
+      "completedAt": "2026-12-25T13:46:18.097Z",
+      "researchStatus": "partial",
+      "evidenceQuality": "Limited • source reported",
+      "classification": {
+        "facts": "SOURCE_REPORTED",
+        "statistics": "CALCULATED",
+        "probabilities": "EXPLORATORY_MODEL",
+        "unavailable": "MISSING"
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Competition, venue and schedule",
+          "status": "partial",
+          "facts": {
+            "competition": "Premier League 2026/2027",
+            "kickoff": "2026-12-27T19:00:00Z",
+            "status": "pre",
+            "home": "Crystal Palace FC",
+            "away": "FC Arsenal"
+          },
+          "missing": [
+            "Independent schedule confirmation",
+            "Venue location"
+          ]
+        },
+        {
+          "step": 2,
+          "title": "Core numbers",
+          "status": "partial",
+          "classification": "CALCULATED",
+          "home": {
+            "sample": 10,
+            "gf": 1.8,
+            "ga": 2.1,
+            "total": 3.9,
+            "form": "DWDDL",
+            "wins": 0.2,
+            "over15": 1,
+            "over25": 0.9,
+            "btts": 1,
+            "availableMetrics": {
+              "shots": {
+                "mean": null,
+                "sample": 0
+              },
+              "shotsOnTarget": {
+                "mean": null,
+                "sample": 0
+              },
+              "yellowCards": {
+                "mean": null,
+                "sample": 0
+              },
+              "redCards": {
+                "mean": null,
+                "sample": 0
+              }
+            },
+            "draws": 0.4,
+            "losses": 0.4,
+            "from": "2026-11-05T17:45:00Z",
+            "to": "2026-12-20T14:00:00Z"
+          },
+          "away": {
+            "sample": 10,
+            "gf": 1.9,
+            "ga": 1.5,
+            "total": 3.4,
+            "form": "WWLDD",
+            "wins": 0.4,
+            "over15": 0.9,
+            "over25": 0.6,
+            "btts": 0.9,
+            "availableMetrics": {
+              "shots": {
+                "mean": null,
+                "sample": 0
+              },
+              "shotsOnTarget": {
+                "mean": null,
+                "sample": 0
+              },
+              "yellowCards": {
+                "mean": null,
+                "sample": 0
+              },
+              "redCards": {
+                "mean": null,
+                "sample": 0
+              }
+            },
+            "draws": 0.5,
+            "losses": 0.1,
+            "from": "2026-11-04T20:00:00Z",
+            "to": "2026-12-20T16:30:00Z"
+          },
+          "season": {
+            "home": {
+              "sample": 16,
+              "gf": 1.375,
+              "ga": 2.375,
+              "total": 3.75,
+              "form": "DWDLL",
+              "wins": 0.1875,
+              "over15": 0.9375,
+              "over25": 0.75,
+              "btts": 0.6875,
+              "availableMetrics": {
+                "shots": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "shotsOnTarget": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "yellowCards": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "redCards": {
+                  "mean": null,
+                  "sample": 0
+                }
+              },
+              "draws": 0.1875,
+              "losses": 0.625,
+              "from": "2026-08-22T14:00:00Z",
+              "to": "2026-12-20T14:00:00Z"
+            },
+            "away": {
+              "sample": 16,
+              "gf": 1.75,
+              "ga": 0.875,
+              "total": 2.625,
+              "form": "WWDDD",
+              "wins": 0.6875,
+              "over15": 0.75,
+              "over25": 0.5,
+              "btts": 0.5,
+              "availableMetrics": {
+                "shots": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "shotsOnTarget": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "yellowCards": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "redCards": {
+                  "mean": null,
+                  "sample": 0
+                }
+              },
+              "draws": 0.25,
+              "losses": 0.0625,
+              "from": "2026-08-21T19:00:00Z",
+              "to": "2026-12-20T16:30:00Z"
+            }
+          },
+          "missing": [
+            "Advanced metrics",
+            "League-adjusted efficiency"
+          ]
+        },
+        {
+          "step": 3,
+          "title": "Home / away and form",
+          "status": "calculated",
+          "home": {
+            "sample": 5,
+            "gf": 1.6,
+            "ga": 1.8,
+            "total": 3.4,
+            "form": "WLWLD",
+            "wins": 0.4,
+            "over15": 1,
+            "over25": 0.8,
+            "btts": 1,
+            "availableMetrics": {
+              "shots": {
+                "mean": null,
+                "sample": 0
+              },
+              "shotsOnTarget": {
+                "mean": null,
+                "sample": 0
+              },
+              "yellowCards": {
+                "mean": null,
+                "sample": 0
+              },
+              "redCards": {
+                "mean": null,
+                "sample": 0
+              }
+            },
+            "draws": 0.2,
+            "losses": 0.4,
+            "from": "2026-11-05T17:45:00Z",
+            "to": "2026-12-13T19:00:00Z"
+          },
+          "away": {
+            "sample": 4,
+            "gf": 1.5,
+            "ga": 1.25,
+            "total": 2.75,
+            "form": "DDDW",
+            "wins": 0.25,
+            "over15": 1,
+            "over25": 0.5,
+            "btts": 1,
+            "availableMetrics": {
+              "shots": {
+                "mean": null,
+                "sample": 0
+              },
+              "shotsOnTarget": {
+                "mean": null,
+                "sample": 0
+              },
+              "yellowCards": {
+                "mean": null,
+                "sample": 0
+              },
+              "redCards": {
+                "mean": null,
+                "sample": 0
+              }
+            },
+            "draws": 0.75,
+            "losses": 0,
+            "from": "2026-11-04T20:00:00Z",
+            "to": "2026-12-06T16:30:00Z"
+          },
+          "scope": "Completed matches across the configured OpenLigaDB competitions; current season plus same-competition previous-season fallback within 365 days. Coverage is incomplete. No friendlies."
+        },
+        {
+          "step": 4,
+          "title": "Recent results",
+          "status": "calculated",
+          "home": [
+            {
+              "id": "86688",
+              "date": "2026-12-20T14:00:00Z",
+              "gf": 2,
+              "ga": 2,
+              "total": 4,
+              "venue": "away",
+              "opponent": "Sunderland",
+              "opponentId": 8794,
+              "result": "D",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86672",
+              "date": "2026-12-13T19:00:00Z",
+              "gf": 2,
+              "ga": 1,
+              "total": 3,
+              "venue": "home",
+              "opponent": "Manchester United FC",
+              "opponentId": 2556,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "87857",
+              "date": "2026-12-10T17:45:00Z",
+              "gf": 2,
+              "ga": 2,
+              "total": 4,
+              "venue": "away",
+              "opponent": "Jagiellonia Bialystok",
+              "opponentId": 632,
+              "result": "D",
+              "competition": "Europa League 2026/27",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86660",
+              "date": "2026-12-05T15:00:00Z",
+              "gf": 3,
+              "ga": 3,
+              "total": 6,
+              "venue": "away",
+              "opponent": "Aston Villa",
+              "opponentId": 438,
+              "result": "D",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86652",
+              "date": "2026-12-02T19:30:00Z",
+              "gf": 1,
+              "ga": 2,
+              "total": 3,
+              "venue": "away",
+              "opponent": "Chelsea FC",
+              "opponentId": 364,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86641",
+              "date": "2026-11-29T14:05:00Z",
+              "gf": 2,
+              "ga": 3,
+              "total": 5,
+              "venue": "home",
+              "opponent": "Hull City",
+              "opponentId": 8791,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "87846",
+              "date": "2026-11-26T20:00:00Z",
+              "gf": 2,
+              "ga": 1,
+              "total": 3,
+              "venue": "home",
+              "opponent": "Real Sociedad",
+              "opponentId": 1275,
+              "result": "W",
+              "competition": "Europa League 2026/27",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86632",
+              "date": "2026-11-21T15:00:00Z",
+              "gf": 2,
+              "ga": 3,
+              "total": 5,
+              "venue": "away",
+              "opponent": "Coventry City",
+              "opponentId": 8795,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86620",
+              "date": "2026-11-08T14:00:00Z",
+              "gf": 1,
+              "ga": 3,
+              "total": 4,
+              "venue": "home",
+              "opponent": "FC Liverpool",
+              "opponentId": 370,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "87753",
+              "date": "2026-11-05T17:45:00Z",
+              "gf": 1,
+              "ga": 1,
+              "total": 2,
+              "venue": "home",
+              "opponent": "TSG Hoffenheim",
+              "opponentId": 175,
+              "result": "D",
+              "competition": "Europa League 2026/27",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
+              "scoreScope": "regulation"
+            }
+          ],
+          "away": [
+            {
+              "id": "86680",
+              "date": "2026-12-20T16:30:00Z",
+              "gf": 3,
+              "ga": 2,
+              "total": 5,
+              "venue": "home",
+              "opponent": "Manchester United FC",
+              "opponentId": 2556,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86669",
+              "date": "2026-12-13T14:00:00Z",
+              "gf": 4,
+              "ga": 1,
+              "total": 5,
+              "venue": "home",
+              "opponent": "AFC Bournemouth",
+              "opponentId": 2942,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "87489",
+              "date": "2026-12-09T20:00:00Z",
+              "gf": 2,
+              "ga": 4,
+              "total": 6,
+              "venue": "home",
+              "opponent": "Real Madrid",
+              "opponentId": 1133,
+              "result": "L",
+              "competition": "Champions League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86668",
+              "date": "2026-12-06T16:30:00Z",
+              "gf": 1,
+              "ga": 1,
+              "total": 2,
+              "venue": "away",
+              "opponent": "Tottenham Hotspur FC",
+              "opponentId": 452,
+              "result": "D",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86651",
+              "date": "2026-12-02T20:15:00Z",
+              "gf": 1,
+              "ga": 1,
+              "total": 2,
+              "venue": "away",
+              "opponent": "Brentford F.C.",
+              "opponentId": 5967,
+              "result": "D",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86639",
+              "date": "2026-11-29T16:30:00Z",
+              "gf": 2,
+              "ga": 2,
+              "total": 4,
+              "venue": "home",
+              "opponent": "Manchester City",
+              "opponentId": 4244,
+              "result": "D",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "87464",
+              "date": "2026-11-24T20:00:00Z",
+              "gf": 1,
+              "ga": 1,
+              "total": 2,
+              "venue": "home",
+              "opponent": "Borussia Dortmund",
+              "opponentId": 7,
+              "result": "D",
+              "competition": "Champions League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86636",
+              "date": "2026-11-21T17:30:00Z",
+              "gf": 2,
+              "ga": 2,
+              "total": 4,
+              "venue": "away",
+              "opponent": "Newcastle United FC",
+              "opponentId": 1075,
+              "result": "D",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86618",
+              "date": "2026-11-07T15:00:00Z",
+              "gf": 1,
+              "ga": 0,
+              "total": 1,
+              "venue": "home",
+              "opponent": "Hull City",
+              "opponentId": 8791,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "87454",
+              "date": "2026-11-04T20:00:00Z",
+              "gf": 2,
+              "ga": 1,
+              "total": 3,
+              "venue": "away",
+              "opponent": "Slavia Prag",
+              "opponentId": 4578,
+              "result": "W",
+              "competition": "Champions League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+              "scoreScope": "regulation"
+            }
+          ],
+          "samples": {
+            "home": 10,
+            "away": 10
+          },
+          "fallback": false,
+          "scope": "Completed matches across the configured OpenLigaDB competitions; current season plus same-competition previous-season fallback within 365 days. Coverage is incomplete. No friendlies.",
+          "missing": [
+            "Opponent-strength adjustment"
+          ]
+        },
+        {
+          "step": 5,
+          "title": "Scoring environment and independent screens",
+          "status": "exploratory",
+          "homeAVGSC": 3.9,
+          "awayAVGSC": 3.4,
+          "markets": [
+            {
+              "type": "total",
+              "side": "over",
+              "line": 1.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.8585949542825995,
+              "fairOdds": 1.1646935438090849,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 1.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.14140504571740053,
+              "fairOdds": 7.071883431928663,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "total",
+              "side": "over",
+              "line": 2.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.6695694798147793,
+              "fairOdds": 1.493496985968695,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "KILL",
+              "reason": "Both teams must meet 75% recent Over 2.5 rate"
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 2.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.3304305201852207,
+              "fairOdds": 3.0263548277545804,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "total",
+              "side": "over",
+              "line": 3.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.45226894479114765,
+              "fairOdds": 2.2110737682017674,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 3.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.5477310552088523,
+              "fairOdds": 1.8257135331110548,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "win",
+              "side": "home",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.3259289586364742,
+              "fairOdds": 3.0681532692998688,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "win",
+              "side": "away",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.45198146827368785,
+              "fairOdds": 2.2124800908750335,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "double_chance",
+              "side": "1X",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.5480185317263119,
+              "fairOdds": 1.8247558104465964,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "double_chance",
+              "side": "X2",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.6740710413635255,
+              "fairOdds": 1.4835231580000505,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "btts",
+              "side": "yes",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.6710279966255099,
+              "fairOdds": 1.4902507868953851,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "btts",
+              "side": "no",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.32897200337449006,
+              "fairOdds": 3.0397723506630303,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            }
+          ],
+          "leagueEnvironment": {
+            "matches": 159,
+            "meanTotal": 2.830188679245283,
+            "scope": "Current season same competition; source-reported completed scores"
+          },
+          "missing": []
+        },
+        {
+          "step": 6,
+          "title": "Supporting head to head",
+          "status": "partial",
+          "results": [],
+          "missing": [
+            "Dedicated multi-season H2H search"
+          ]
+        },
+        {
+          "step": 7,
+          "title": "Patterns and fatigue",
+          "status": "partial",
+          "restDays": {
+            "home": 7.208333333333333,
+            "away": 7.104166666666667
+          },
+          "homeLast5": [
+            "2–2",
+            "2–1",
+            "2–2",
+            "3–3",
+            "1–2"
+          ],
+          "awayLast5": [
+            "3–2",
+            "4–1",
+            "2–4",
+            "1–1",
+            "1–1"
+          ],
+          "missing": [
+            "Travel",
+            "Injuries",
+            "Schedule from other competitions"
+          ]
+        },
+        {
+          "step": 8,
+          "title": "Independent projection and challenge",
+          "status": "exploratory",
+          "projection": {
+            "classification": "MODELLED",
+            "home": 1.57125,
+            "away": 1.8775,
+            "total": 3.44875,
+            "method": "Independent Poisson; 35% venue weighting where >=3 split results, no opponent adjustment",
+            "calibrated": false,
+            "range": null,
+            "rangeReason": "No validated predictive interval available"
+          },
+          "contraryEvidence": [
+            "Small sample with incomplete competition coverage",
+            "No calibration",
+            "Source is community-maintained",
+            "Scores do not measure chance quality"
+          ],
+          "missing": []
+        },
+        {
+          "step": 9,
+          "title": "Market decision",
+          "status": "no_bet",
+          "verdict": "NO BET",
+          "recommendation": null,
+          "reason": "Unverified prices / settlement rules and uncalibrated model. Research retained; no qualified bet.",
+          "alternatives": [
+            {
+              "type": "total",
+              "side": "over",
+              "line": 1.5,
+              "probability": 0.8585949542825995
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 1.5,
+              "probability": 0.14140504571740053
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 2.5,
+              "probability": 0.3304305201852207
+            },
+            {
+              "type": "total",
+              "side": "over",
+              "line": 3.5,
+              "probability": 0.45226894479114765
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 3.5,
+              "probability": 0.5477310552088523
+            },
+            {
+              "type": "win",
+              "side": "home",
+              "line": null,
+              "probability": 0.3259289586364742
+            },
+            {
+              "type": "win",
+              "side": "away",
+              "line": null,
+              "probability": 0.45198146827368785
+            },
+            {
+              "type": "double_chance",
+              "side": "1X",
+              "line": null,
+              "probability": 0.5480185317263119
+            },
+            {
+              "type": "double_chance",
+              "side": "X2",
+              "line": null,
+              "probability": 0.6740710413635255
+            },
+            {
+              "type": "btts",
+              "side": "yes",
+              "line": null,
+              "probability": 0.6710279966255099
+            },
+            {
+              "type": "btts",
+              "side": "no",
+              "line": null,
+              "probability": 0.32897200337449006
+            }
+          ]
+        }
+      ],
+      "projection": {
+        "classification": "MODELLED",
+        "home": 1.57125,
+        "away": 1.8775,
+        "total": 3.44875,
+        "method": "Independent Poisson; 35% venue weighting where >=3 split results, no opponent adjustment",
+        "calibrated": false,
+        "range": null,
+        "rangeReason": "No validated predictive interval available"
+      },
+      "markets": [
+        {
+          "type": "total",
+          "side": "over",
+          "line": 1.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.8585949542825995,
+          "fairOdds": 1.1646935438090849,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "total",
+          "side": "under",
+          "line": 1.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.14140504571740053,
+          "fairOdds": 7.071883431928663,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "total",
+          "side": "over",
+          "line": 2.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.6695694798147793,
+          "fairOdds": 1.493496985968695,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "KILL",
+          "reason": "Both teams must meet 75% recent Over 2.5 rate"
+        },
+        {
+          "type": "total",
+          "side": "under",
+          "line": 2.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.3304305201852207,
+          "fairOdds": 3.0263548277545804,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "total",
+          "side": "over",
+          "line": 3.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.45226894479114765,
+          "fairOdds": 2.2110737682017674,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "total",
+          "side": "under",
+          "line": 3.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.5477310552088523,
+          "fairOdds": 1.8257135331110548,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "win",
+          "side": "home",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.3259289586364742,
+          "fairOdds": 3.0681532692998688,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "win",
+          "side": "away",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.45198146827368785,
+          "fairOdds": 2.2124800908750335,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "double_chance",
+          "side": "1X",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.5480185317263119,
+          "fairOdds": 1.8247558104465964,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "double_chance",
+          "side": "X2",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.6740710413635255,
+          "fairOdds": 1.4835231580000505,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "btts",
+          "side": "yes",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.6710279966255099,
+          "fairOdds": 1.4902507868953851,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "btts",
+          "side": "no",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.32897200337449006,
+          "fairOdds": 3.0397723506630303,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        }
+      ],
+      "missing": [
+        "Injuries and lineups",
+        "Advanced efficiency / xG / starting goaltender",
+        "Travel and coaching context",
+        "Independently corroborated opponent strength",
+        "Verified bookmaker price and settlement rules"
+      ],
+      "scope": "Completed matches across the configured OpenLigaDB competitions; current season plus same-competition previous-season fallback within 365 days. Coverage is incomplete. No friendlies.",
+      "homeSample": 10,
+      "awaySample": 10,
+      "verdict": "NO BET",
+      "publicationStatus": "research",
+      "settlementStatus": "not_published",
+      "forecast": {
+        "type": "total",
+        "side": "over",
+        "line": 1.5,
+        "period": "full_match",
+        "settlement": "regulation",
+        "probability": 0.8585949542825995,
+        "fairOdds": 1.1646935438090849,
+        "odds": null,
+        "estimatedEV": null,
+        "calibrated": false,
+        "verdict": "RESEARCH ONLY",
+        "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
+        "selection": "Over 1.5 goals",
+        "modelVersion": "research-v5-horizon",
+        "classification": "EXPERIMENTAL_FORECAST",
+        "referenceLineOnly": true,
+        "createdAt": "2026-12-25T13:46:18.097Z"
       },
       "generatedByScan": true
     },
@@ -544201,7 +547189,7 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-24T22:54:15.243Z",
+          "retrievedAt": "2026-12-25T13:46:16.459Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -544588,7 +547576,7 @@
       "id": "ol-86692",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-24T22:54:16.536Z",
+      "completedAt": "2026-12-25T13:46:17.406Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -545665,7 +548653,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-24T22:54:16.536Z"
+        "createdAt": "2026-12-25T13:46:17.406Z"
       },
       "generatedByScan": true
     },
@@ -545689,7 +548677,7 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-24T22:54:15.243Z",
+          "retrievedAt": "2026-12-25T13:46:16.459Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -546076,7 +549064,7 @@
       "id": "ol-86693",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-24T22:54:16.536Z",
+      "completedAt": "2026-12-25T13:46:17.406Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -547153,7 +550141,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-24T22:54:16.536Z"
+        "createdAt": "2026-12-25T13:46:17.406Z"
       },
       "generatedByScan": true
     },
@@ -547177,13 +550165,13 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-24T22:54:15.243Z",
+          "retrievedAt": "2026-12-25T13:46:16.459Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         },
         {
           "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-          "retrievedAt": "2026-12-24T22:54:15.419Z",
+          "retrievedAt": "2026-12-25T13:46:16.547Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -547570,7 +550558,7 @@
       "id": "ol-86694",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-24T22:54:16.540Z",
+      "completedAt": "2026-12-25T13:46:17.410Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -548647,7 +551635,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-24T22:54:16.540Z"
+        "createdAt": "2026-12-25T13:46:17.410Z"
       },
       "generatedByScan": true
     },
@@ -548671,7 +551659,7 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-24T22:54:15.243Z",
+          "retrievedAt": "2026-12-25T13:46:16.459Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -549058,7 +552046,7 @@
       "id": "ol-86695",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-24T22:54:16.536Z",
+      "completedAt": "2026-12-25T13:46:17.406Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -550134,7 +553122,1501 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": false,
-        "createdAt": "2026-12-24T22:54:16.536Z"
+        "createdAt": "2026-12-25T13:46:17.406Z"
+      },
+      "generatedByScan": true
+    },
+    {
+      "eventId": "ol-86696",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-27T16:30:00Z",
+      "status": "pre",
+      "home": {
+        "id": 2556,
+        "name": "Manchester United FC"
+      },
+      "away": {
+        "id": 8793,
+        "name": "Nottingham Forest"
+      },
+      "match": "Manchester United FC — Nottingham Forest",
+      "season": 2026,
+      "sourceKey": "pl",
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-25T13:46:16.459Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+          "retrievedAt": "2026-12-25T13:46:16.547Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "history": {
+        "home": [
+          {
+            "id": "86680",
+            "date": "2026-12-20T16:30:00Z",
+            "gf": 2,
+            "ga": 3,
+            "total": 5,
+            "venue": "away",
+            "opponent": "FC Arsenal",
+            "opponentId": 2617,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86672",
+            "date": "2026-12-13T19:00:00Z",
+            "gf": 1,
+            "ga": 2,
+            "total": 3,
+            "venue": "away",
+            "opponent": "Crystal Palace FC",
+            "opponentId": 2489,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "87485",
+            "date": "2026-12-08T20:00:00Z",
+            "gf": 1,
+            "ga": 1,
+            "total": 2,
+            "venue": "home",
+            "opponent": "RB Leipzig",
+            "opponentId": 1635,
+            "result": "D",
+            "competition": "Champions League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86665",
+            "date": "2026-12-05T16:35:00Z",
+            "gf": 3,
+            "ga": 1,
+            "total": 4,
+            "venue": "home",
+            "opponent": "Coventry City",
+            "opponentId": 8795,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86657",
+            "date": "2026-12-02T20:15:00Z",
+            "gf": 1,
+            "ga": 2,
+            "total": 3,
+            "venue": "away",
+            "opponent": "Newcastle United FC",
+            "opponentId": 1075,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86646",
+            "date": "2026-11-28T15:00:00Z",
+            "gf": 0,
+            "ga": 4,
+            "total": 4,
+            "venue": "home",
+            "opponent": "Brentford F.C.",
+            "opponentId": 5967,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "87476",
+            "date": "2026-11-25T20:00:00Z",
+            "gf": 2,
+            "ga": 2,
+            "total": 4,
+            "venue": "away",
+            "opponent": "Sporting CP",
+            "opponentId": 1205,
+            "result": "D",
+            "competition": "Champions League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86634",
+            "date": "2026-11-22T16:30:00Z",
+            "gf": 0,
+            "ga": 4,
+            "total": 4,
+            "venue": "away",
+            "opponent": "FC Liverpool",
+            "opponentId": 370,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86625",
+            "date": "2026-11-08T16:30:00Z",
+            "gf": 4,
+            "ga": 4,
+            "total": 8,
+            "venue": "home",
+            "opponent": "Aston Villa",
+            "opponentId": 438,
+            "result": "D",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "87448",
+            "date": "2026-11-03T20:00:00Z",
+            "gf": 3,
+            "ga": 2,
+            "total": 5,
+            "venue": "home",
+            "opponent": "AS Rom",
+            "opponentId": 378,
+            "result": "W",
+            "competition": "Champions League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+            "scoreScope": "regulation"
+          }
+        ],
+        "away": [
+          {
+            "id": "86687",
+            "date": "2026-12-20T14:00:00Z",
+            "gf": 2,
+            "ga": 1,
+            "total": 3,
+            "venue": "home",
+            "opponent": "Everton FC",
+            "opponentId": 541,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86678",
+            "date": "2026-12-13T14:00:00Z",
+            "gf": 2,
+            "ga": 2,
+            "total": 4,
+            "venue": "away",
+            "opponent": "Sunderland",
+            "opponentId": 8794,
+            "result": "D",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86667",
+            "date": "2026-12-05T17:30:00Z",
+            "gf": 0,
+            "ga": 0,
+            "total": 0,
+            "venue": "home",
+            "opponent": "Brighton & Hove Albion",
+            "opponentId": 8790,
+            "result": "D",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86654",
+            "date": "2026-12-02T19:30:00Z",
+            "gf": 1,
+            "ga": 1,
+            "total": 2,
+            "venue": "away",
+            "opponent": "Hull City",
+            "opponentId": 8791,
+            "result": "D",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86647",
+            "date": "2026-11-27T20:00:00Z",
+            "gf": 3,
+            "ga": 2,
+            "total": 5,
+            "venue": "home",
+            "opponent": "Chelsea FC",
+            "opponentId": 364,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86628",
+            "date": "2026-11-21T15:00:00Z",
+            "gf": 0,
+            "ga": 2,
+            "total": 2,
+            "venue": "away",
+            "opponent": "AFC Bournemouth",
+            "opponentId": 2942,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86626",
+            "date": "2026-11-07T17:30:00Z",
+            "gf": 3,
+            "ga": 1,
+            "total": 4,
+            "venue": "home",
+            "opponent": "Manchester City",
+            "opponentId": 4244,
+            "result": "W",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86610",
+            "date": "2026-10-31T15:00:00Z",
+            "gf": 0,
+            "ga": 2,
+            "total": 2,
+            "venue": "away",
+            "opponent": "Brentford F.C.",
+            "opponentId": 5967,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86598",
+            "date": "2026-10-23T19:00:00Z",
+            "gf": 1,
+            "ga": 1,
+            "total": 2,
+            "venue": "away",
+            "opponent": "Ipswich Town",
+            "opponentId": 8796,
+            "result": "D",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
+            "id": "86596",
+            "date": "2026-10-18T15:30:00Z",
+            "gf": 0,
+            "ga": 1,
+            "total": 1,
+            "venue": "home",
+            "opponent": "FC Arsenal",
+            "opponentId": 2617,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          }
+        ]
+      },
+      "seasonStats": {
+        "home": {
+          "sample": 16,
+          "gf": 1.3125,
+          "ga": 2.1875,
+          "total": 3.5,
+          "form": "LLWLL",
+          "wins": 0.125,
+          "over15": 0.9375,
+          "over25": 0.625,
+          "btts": 0.625,
+          "availableMetrics": {
+            "shots": {
+              "mean": null,
+              "sample": 0
+            },
+            "shotsOnTarget": {
+              "mean": null,
+              "sample": 0
+            },
+            "yellowCards": {
+              "mean": null,
+              "sample": 0
+            },
+            "redCards": {
+              "mean": null,
+              "sample": 0
+            }
+          },
+          "draws": 0.3125,
+          "losses": 0.5625,
+          "from": "2026-08-22T11:30:00Z",
+          "to": "2026-12-20T16:30:00Z"
+        },
+        "away": {
+          "sample": 16,
+          "gf": 1.0625,
+          "ga": 1.3125,
+          "total": 2.375,
+          "form": "WDDDW",
+          "wins": 0.25,
+          "over15": 0.6875,
+          "over25": 0.4375,
+          "btts": 0.5625,
+          "availableMetrics": {
+            "shots": {
+              "mean": null,
+              "sample": 0
+            },
+            "shotsOnTarget": {
+              "mean": null,
+              "sample": 0
+            },
+            "yellowCards": {
+              "mean": null,
+              "sample": 0
+            },
+            "redCards": {
+              "mean": null,
+              "sample": 0
+            }
+          },
+          "draws": 0.375,
+          "losses": 0.375,
+          "from": "2026-08-22T14:00:00Z",
+          "to": "2026-12-20T14:00:00Z"
+        }
+      },
+      "leagueEnvironment": {
+        "matches": 159,
+        "meanTotal": 2.830188679245283,
+        "scope": "Current season same competition; source-reported completed scores"
+      },
+      "id": "ol-86696",
+      "frameworkVersion": "V2.0",
+      "pipelineVersion": "research-v5-horizon",
+      "completedAt": "2026-12-25T13:46:18.097Z",
+      "researchStatus": "partial",
+      "evidenceQuality": "Limited • source reported",
+      "classification": {
+        "facts": "SOURCE_REPORTED",
+        "statistics": "CALCULATED",
+        "probabilities": "EXPLORATORY_MODEL",
+        "unavailable": "MISSING"
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Competition, venue and schedule",
+          "status": "partial",
+          "facts": {
+            "competition": "Premier League 2026/2027",
+            "kickoff": "2026-12-27T16:30:00Z",
+            "status": "pre",
+            "home": "Manchester United FC",
+            "away": "Nottingham Forest"
+          },
+          "missing": [
+            "Independent schedule confirmation",
+            "Venue location"
+          ]
+        },
+        {
+          "step": 2,
+          "title": "Core numbers",
+          "status": "partial",
+          "classification": "CALCULATED",
+          "home": {
+            "sample": 10,
+            "gf": 1.7,
+            "ga": 2.5,
+            "total": 4.2,
+            "form": "LLDWL",
+            "wins": 0.2,
+            "over15": 1,
+            "over25": 0.9,
+            "btts": 0.8,
+            "availableMetrics": {
+              "shots": {
+                "mean": null,
+                "sample": 0
+              },
+              "shotsOnTarget": {
+                "mean": null,
+                "sample": 0
+              },
+              "yellowCards": {
+                "mean": null,
+                "sample": 0
+              },
+              "redCards": {
+                "mean": null,
+                "sample": 0
+              }
+            },
+            "draws": 0.3,
+            "losses": 0.5,
+            "from": "2026-11-03T20:00:00Z",
+            "to": "2026-12-20T16:30:00Z"
+          },
+          "away": {
+            "sample": 10,
+            "gf": 1.2,
+            "ga": 1.3,
+            "total": 2.5,
+            "form": "WDDDW",
+            "wins": 0.3,
+            "over15": 0.8,
+            "over25": 0.4,
+            "btts": 0.6,
+            "availableMetrics": {
+              "shots": {
+                "mean": null,
+                "sample": 0
+              },
+              "shotsOnTarget": {
+                "mean": null,
+                "sample": 0
+              },
+              "yellowCards": {
+                "mean": null,
+                "sample": 0
+              },
+              "redCards": {
+                "mean": null,
+                "sample": 0
+              }
+            },
+            "draws": 0.4,
+            "losses": 0.3,
+            "from": "2026-10-18T15:30:00Z",
+            "to": "2026-12-20T14:00:00Z"
+          },
+          "season": {
+            "home": {
+              "sample": 16,
+              "gf": 1.3125,
+              "ga": 2.1875,
+              "total": 3.5,
+              "form": "LLWLL",
+              "wins": 0.125,
+              "over15": 0.9375,
+              "over25": 0.625,
+              "btts": 0.625,
+              "availableMetrics": {
+                "shots": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "shotsOnTarget": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "yellowCards": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "redCards": {
+                  "mean": null,
+                  "sample": 0
+                }
+              },
+              "draws": 0.3125,
+              "losses": 0.5625,
+              "from": "2026-08-22T11:30:00Z",
+              "to": "2026-12-20T16:30:00Z"
+            },
+            "away": {
+              "sample": 16,
+              "gf": 1.0625,
+              "ga": 1.3125,
+              "total": 2.375,
+              "form": "WDDDW",
+              "wins": 0.25,
+              "over15": 0.6875,
+              "over25": 0.4375,
+              "btts": 0.5625,
+              "availableMetrics": {
+                "shots": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "shotsOnTarget": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "yellowCards": {
+                  "mean": null,
+                  "sample": 0
+                },
+                "redCards": {
+                  "mean": null,
+                  "sample": 0
+                }
+              },
+              "draws": 0.375,
+              "losses": 0.375,
+              "from": "2026-08-22T14:00:00Z",
+              "to": "2026-12-20T14:00:00Z"
+            }
+          },
+          "missing": [
+            "Advanced metrics",
+            "League-adjusted efficiency"
+          ]
+        },
+        {
+          "step": 3,
+          "title": "Home / away and form",
+          "status": "calculated",
+          "home": {
+            "sample": 5,
+            "gf": 2.2,
+            "ga": 2.4,
+            "total": 4.6,
+            "form": "DWLDW",
+            "wins": 0.4,
+            "over15": 1,
+            "over25": 0.8,
+            "btts": 0.8,
+            "availableMetrics": {
+              "shots": {
+                "mean": null,
+                "sample": 0
+              },
+              "shotsOnTarget": {
+                "mean": null,
+                "sample": 0
+              },
+              "yellowCards": {
+                "mean": null,
+                "sample": 0
+              },
+              "redCards": {
+                "mean": null,
+                "sample": 0
+              }
+            },
+            "draws": 0.4,
+            "losses": 0.2,
+            "from": "2026-11-03T20:00:00Z",
+            "to": "2026-12-08T20:00:00Z"
+          },
+          "away": {
+            "sample": 5,
+            "gf": 0.8,
+            "ga": 1.6,
+            "total": 2.4,
+            "form": "DDLLD",
+            "wins": 0,
+            "over15": 1,
+            "over25": 0.2,
+            "btts": 0.6,
+            "availableMetrics": {
+              "shots": {
+                "mean": null,
+                "sample": 0
+              },
+              "shotsOnTarget": {
+                "mean": null,
+                "sample": 0
+              },
+              "yellowCards": {
+                "mean": null,
+                "sample": 0
+              },
+              "redCards": {
+                "mean": null,
+                "sample": 0
+              }
+            },
+            "draws": 0.6,
+            "losses": 0.4,
+            "from": "2026-10-23T19:00:00Z",
+            "to": "2026-12-13T14:00:00Z"
+          },
+          "scope": "Completed matches across the configured OpenLigaDB competitions; current season plus same-competition previous-season fallback within 365 days. Coverage is incomplete. No friendlies."
+        },
+        {
+          "step": 4,
+          "title": "Recent results",
+          "status": "calculated",
+          "home": [
+            {
+              "id": "86680",
+              "date": "2026-12-20T16:30:00Z",
+              "gf": 2,
+              "ga": 3,
+              "total": 5,
+              "venue": "away",
+              "opponent": "FC Arsenal",
+              "opponentId": 2617,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86672",
+              "date": "2026-12-13T19:00:00Z",
+              "gf": 1,
+              "ga": 2,
+              "total": 3,
+              "venue": "away",
+              "opponent": "Crystal Palace FC",
+              "opponentId": 2489,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "87485",
+              "date": "2026-12-08T20:00:00Z",
+              "gf": 1,
+              "ga": 1,
+              "total": 2,
+              "venue": "home",
+              "opponent": "RB Leipzig",
+              "opponentId": 1635,
+              "result": "D",
+              "competition": "Champions League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86665",
+              "date": "2026-12-05T16:35:00Z",
+              "gf": 3,
+              "ga": 1,
+              "total": 4,
+              "venue": "home",
+              "opponent": "Coventry City",
+              "opponentId": 8795,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86657",
+              "date": "2026-12-02T20:15:00Z",
+              "gf": 1,
+              "ga": 2,
+              "total": 3,
+              "venue": "away",
+              "opponent": "Newcastle United FC",
+              "opponentId": 1075,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86646",
+              "date": "2026-11-28T15:00:00Z",
+              "gf": 0,
+              "ga": 4,
+              "total": 4,
+              "venue": "home",
+              "opponent": "Brentford F.C.",
+              "opponentId": 5967,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "87476",
+              "date": "2026-11-25T20:00:00Z",
+              "gf": 2,
+              "ga": 2,
+              "total": 4,
+              "venue": "away",
+              "opponent": "Sporting CP",
+              "opponentId": 1205,
+              "result": "D",
+              "competition": "Champions League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86634",
+              "date": "2026-11-22T16:30:00Z",
+              "gf": 0,
+              "ga": 4,
+              "total": 4,
+              "venue": "away",
+              "opponent": "FC Liverpool",
+              "opponentId": 370,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86625",
+              "date": "2026-11-08T16:30:00Z",
+              "gf": 4,
+              "ga": 4,
+              "total": 8,
+              "venue": "home",
+              "opponent": "Aston Villa",
+              "opponentId": 438,
+              "result": "D",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "87448",
+              "date": "2026-11-03T20:00:00Z",
+              "gf": 3,
+              "ga": 2,
+              "total": 5,
+              "venue": "home",
+              "opponent": "AS Rom",
+              "opponentId": 378,
+              "result": "W",
+              "competition": "Champions League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+              "scoreScope": "regulation"
+            }
+          ],
+          "away": [
+            {
+              "id": "86687",
+              "date": "2026-12-20T14:00:00Z",
+              "gf": 2,
+              "ga": 1,
+              "total": 3,
+              "venue": "home",
+              "opponent": "Everton FC",
+              "opponentId": 541,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86678",
+              "date": "2026-12-13T14:00:00Z",
+              "gf": 2,
+              "ga": 2,
+              "total": 4,
+              "venue": "away",
+              "opponent": "Sunderland",
+              "opponentId": 8794,
+              "result": "D",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86667",
+              "date": "2026-12-05T17:30:00Z",
+              "gf": 0,
+              "ga": 0,
+              "total": 0,
+              "venue": "home",
+              "opponent": "Brighton & Hove Albion",
+              "opponentId": 8790,
+              "result": "D",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86654",
+              "date": "2026-12-02T19:30:00Z",
+              "gf": 1,
+              "ga": 1,
+              "total": 2,
+              "venue": "away",
+              "opponent": "Hull City",
+              "opponentId": 8791,
+              "result": "D",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86647",
+              "date": "2026-11-27T20:00:00Z",
+              "gf": 3,
+              "ga": 2,
+              "total": 5,
+              "venue": "home",
+              "opponent": "Chelsea FC",
+              "opponentId": 364,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86628",
+              "date": "2026-11-21T15:00:00Z",
+              "gf": 0,
+              "ga": 2,
+              "total": 2,
+              "venue": "away",
+              "opponent": "AFC Bournemouth",
+              "opponentId": 2942,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86626",
+              "date": "2026-11-07T17:30:00Z",
+              "gf": 3,
+              "ga": 1,
+              "total": 4,
+              "venue": "home",
+              "opponent": "Manchester City",
+              "opponentId": 4244,
+              "result": "W",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86610",
+              "date": "2026-10-31T15:00:00Z",
+              "gf": 0,
+              "ga": 2,
+              "total": 2,
+              "venue": "away",
+              "opponent": "Brentford F.C.",
+              "opponentId": 5967,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86598",
+              "date": "2026-10-23T19:00:00Z",
+              "gf": 1,
+              "ga": 1,
+              "total": 2,
+              "venue": "away",
+              "opponent": "Ipswich Town",
+              "opponentId": 8796,
+              "result": "D",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
+              "id": "86596",
+              "date": "2026-10-18T15:30:00Z",
+              "gf": 0,
+              "ga": 1,
+              "total": 1,
+              "venue": "home",
+              "opponent": "FC Arsenal",
+              "opponentId": 2617,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            }
+          ],
+          "samples": {
+            "home": 10,
+            "away": 10
+          },
+          "fallback": false,
+          "scope": "Completed matches across the configured OpenLigaDB competitions; current season plus same-competition previous-season fallback within 365 days. Coverage is incomplete. No friendlies.",
+          "missing": [
+            "Opponent-strength adjustment"
+          ]
+        },
+        {
+          "step": 5,
+          "title": "Scoring environment and independent screens",
+          "status": "exploratory",
+          "homeAVGSC": 4.2,
+          "awayAVGSC": 2.5,
+          "markets": [
+            {
+              "type": "total",
+              "side": "over",
+              "line": 1.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.8534410347913549,
+              "fairOdds": 1.171727113220511,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 1.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.1465589652086451,
+              "fairOdds": 6.82319228016092,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "total",
+              "side": "over",
+              "line": 2.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.6607421073394507,
+              "fairOdds": 1.5134497845560468,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "KILL",
+              "reason": "Both teams must meet 75% recent Over 2.5 rate"
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 2.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.3392578926605493,
+              "fairOdds": 2.947610126790973,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "total",
+              "side": "over",
+              "line": 3.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.4421894071210828,
+              "fairOdds": 2.261474345372942,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 3.5,
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.5578105928789172,
+              "fairOdds": 1.7927232160273225,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "win",
+              "side": "home",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.36160218679688716,
+              "fairOdds": 2.7654700013241413,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "win",
+              "side": "away",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.4124762616241211,
+              "fairOdds": 2.4243819415510366,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "double_chance",
+              "side": "1X",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.5875237383758788,
+              "fairOdds": 1.7020588866151178,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "double_chance",
+              "side": "X2",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.6383978132031127,
+              "fairOdds": 1.5664214057729546,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "btts",
+              "side": "yes",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.6676946098432079,
+              "fairOdds": 1.4976906886141046,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            },
+            {
+              "type": "btts",
+              "side": "no",
+              "period": "full_match",
+              "settlement": "regulation",
+              "probability": 0.33230539015679206,
+              "fairOdds": 3.0092801068564334,
+              "odds": null,
+              "estimatedEV": null,
+              "calibrated": false,
+              "verdict": "RESEARCH ONLY",
+              "reason": "Unpriced exploratory estimate; no verified value"
+            }
+          ],
+          "leagueEnvironment": {
+            "matches": 159,
+            "meanTotal": 2.830188679245283,
+            "scope": "Current season same competition; source-reported completed scores"
+          },
+          "missing": []
+        },
+        {
+          "step": 6,
+          "title": "Supporting head to head",
+          "status": "partial",
+          "results": [],
+          "missing": [
+            "Dedicated multi-season H2H search"
+          ]
+        },
+        {
+          "step": 7,
+          "title": "Patterns and fatigue",
+          "status": "partial",
+          "restDays": {
+            "home": 7,
+            "away": 7.104166666666667
+          },
+          "homeLast5": [
+            "2–3",
+            "1–2",
+            "1–1",
+            "3–1",
+            "1–2"
+          ],
+          "awayLast5": [
+            "2–1",
+            "2–2",
+            "0–0",
+            "1–1",
+            "3–2"
+          ],
+          "missing": [
+            "Travel",
+            "Injuries",
+            "Schedule from other competitions"
+          ]
+        },
+        {
+          "step": 8,
+          "title": "Independent projection and challenge",
+          "status": "exploratory",
+          "projection": {
+            "classification": "MODELLED",
+            "home": 1.6400000000000001,
+            "away": 1.7625,
+            "total": 3.4025,
+            "method": "Independent Poisson; 35% venue weighting where >=3 split results, no opponent adjustment",
+            "calibrated": false,
+            "range": null,
+            "rangeReason": "No validated predictive interval available"
+          },
+          "contraryEvidence": [
+            "Small sample with incomplete competition coverage",
+            "No calibration",
+            "Source is community-maintained",
+            "Scores do not measure chance quality"
+          ],
+          "missing": []
+        },
+        {
+          "step": 9,
+          "title": "Market decision",
+          "status": "no_bet",
+          "verdict": "NO BET",
+          "recommendation": null,
+          "reason": "Unverified prices / settlement rules and uncalibrated model. Research retained; no qualified bet.",
+          "alternatives": [
+            {
+              "type": "total",
+              "side": "over",
+              "line": 1.5,
+              "probability": 0.8534410347913549
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 1.5,
+              "probability": 0.1465589652086451
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 2.5,
+              "probability": 0.3392578926605493
+            },
+            {
+              "type": "total",
+              "side": "over",
+              "line": 3.5,
+              "probability": 0.4421894071210828
+            },
+            {
+              "type": "total",
+              "side": "under",
+              "line": 3.5,
+              "probability": 0.5578105928789172
+            },
+            {
+              "type": "win",
+              "side": "home",
+              "line": null,
+              "probability": 0.36160218679688716
+            },
+            {
+              "type": "win",
+              "side": "away",
+              "line": null,
+              "probability": 0.4124762616241211
+            },
+            {
+              "type": "double_chance",
+              "side": "1X",
+              "line": null,
+              "probability": 0.5875237383758788
+            },
+            {
+              "type": "double_chance",
+              "side": "X2",
+              "line": null,
+              "probability": 0.6383978132031127
+            },
+            {
+              "type": "btts",
+              "side": "yes",
+              "line": null,
+              "probability": 0.6676946098432079
+            },
+            {
+              "type": "btts",
+              "side": "no",
+              "line": null,
+              "probability": 0.33230539015679206
+            }
+          ]
+        }
+      ],
+      "projection": {
+        "classification": "MODELLED",
+        "home": 1.6400000000000001,
+        "away": 1.7625,
+        "total": 3.4025,
+        "method": "Independent Poisson; 35% venue weighting where >=3 split results, no opponent adjustment",
+        "calibrated": false,
+        "range": null,
+        "rangeReason": "No validated predictive interval available"
+      },
+      "markets": [
+        {
+          "type": "total",
+          "side": "over",
+          "line": 1.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.8534410347913549,
+          "fairOdds": 1.171727113220511,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "total",
+          "side": "under",
+          "line": 1.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.1465589652086451,
+          "fairOdds": 6.82319228016092,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "total",
+          "side": "over",
+          "line": 2.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.6607421073394507,
+          "fairOdds": 1.5134497845560468,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "KILL",
+          "reason": "Both teams must meet 75% recent Over 2.5 rate"
+        },
+        {
+          "type": "total",
+          "side": "under",
+          "line": 2.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.3392578926605493,
+          "fairOdds": 2.947610126790973,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "total",
+          "side": "over",
+          "line": 3.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.4421894071210828,
+          "fairOdds": 2.261474345372942,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "total",
+          "side": "under",
+          "line": 3.5,
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.5578105928789172,
+          "fairOdds": 1.7927232160273225,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "win",
+          "side": "home",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.36160218679688716,
+          "fairOdds": 2.7654700013241413,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "win",
+          "side": "away",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.4124762616241211,
+          "fairOdds": 2.4243819415510366,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "double_chance",
+          "side": "1X",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.5875237383758788,
+          "fairOdds": 1.7020588866151178,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "double_chance",
+          "side": "X2",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.6383978132031127,
+          "fairOdds": 1.5664214057729546,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "btts",
+          "side": "yes",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.6676946098432079,
+          "fairOdds": 1.4976906886141046,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        },
+        {
+          "type": "btts",
+          "side": "no",
+          "period": "full_match",
+          "settlement": "regulation",
+          "probability": 0.33230539015679206,
+          "fairOdds": 3.0092801068564334,
+          "odds": null,
+          "estimatedEV": null,
+          "calibrated": false,
+          "verdict": "RESEARCH ONLY",
+          "reason": "Unpriced exploratory estimate; no verified value"
+        }
+      ],
+      "missing": [
+        "Injuries and lineups",
+        "Advanced efficiency / xG / starting goaltender",
+        "Travel and coaching context",
+        "Independently corroborated opponent strength",
+        "Verified bookmaker price and settlement rules"
+      ],
+      "scope": "Completed matches across the configured OpenLigaDB competitions; current season plus same-competition previous-season fallback within 365 days. Coverage is incomplete. No friendlies.",
+      "homeSample": 10,
+      "awaySample": 10,
+      "verdict": "NO BET",
+      "publicationStatus": "research",
+      "settlementStatus": "not_published",
+      "forecast": {
+        "type": "total",
+        "side": "over",
+        "line": 1.5,
+        "period": "full_match",
+        "settlement": "regulation",
+        "probability": 0.8534410347913549,
+        "fairOdds": 1.171727113220511,
+        "odds": null,
+        "estimatedEV": null,
+        "calibrated": false,
+        "verdict": "RESEARCH ONLY",
+        "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
+        "selection": "Over 1.5 goals",
+        "modelVersion": "research-v5-horizon",
+        "classification": "EXPERIMENTAL_FORECAST",
+        "referenceLineOnly": true,
+        "createdAt": "2026-12-25T13:46:18.097Z"
       },
       "generatedByScan": true
     },
@@ -550158,13 +554640,13 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-24T22:54:15.243Z",
+          "retrievedAt": "2026-12-25T13:46:16.459Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         },
         {
           "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-          "retrievedAt": "2026-12-24T22:54:15.419Z",
+          "retrievedAt": "2026-12-25T13:46:16.547Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -550551,7 +555033,7 @@
       "id": "ol-86697",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-24T22:54:16.540Z",
+      "completedAt": "2026-12-25T13:46:17.410Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -551628,7 +556110,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-24T22:54:16.540Z"
+        "createdAt": "2026-12-25T13:46:17.410Z"
       },
       "generatedByScan": true
     },
@@ -551652,13 +556134,13 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-24T22:54:15.243Z",
+          "retrievedAt": "2026-12-25T13:46:16.459Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         },
         {
           "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
-          "retrievedAt": "2026-12-24T22:54:15.125Z",
+          "retrievedAt": "2026-12-25T13:46:16.254Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -552045,7 +556527,7 @@
       "id": "ol-86698",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-24T22:54:16.540Z",
+      "completedAt": "2026-12-25T13:46:17.410Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -553122,7 +557604,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-24T22:54:16.540Z"
+        "createdAt": "2026-12-25T13:46:17.410Z"
       },
       "generatedByScan": true
     },
@@ -783525,7 +788007,47 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-24T22:54:16.536Z"
+      "createdAt": "2026-12-25T13:46:17.405Z"
+    },
+    {
+      "eventId": "ol-86690",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "period": "full_match",
+      "settlement": "regulation",
+      "probability": 0.8659498447989094,
+      "fairOdds": 1.1548012924838849,
+      "odds": null,
+      "estimatedEV": null,
+      "calibrated": false,
+      "verdict": "RESEARCH ONLY",
+      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
+      "selection": "Over 1.5 goals",
+      "modelVersion": "research-v5-horizon",
+      "classification": "EXPERIMENTAL_FORECAST",
+      "referenceLineOnly": true,
+      "createdAt": "2026-12-25T13:46:18.096Z"
+    },
+    {
+      "eventId": "ol-86691",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "period": "full_match",
+      "settlement": "regulation",
+      "probability": 0.8585949542825995,
+      "fairOdds": 1.1646935438090849,
+      "odds": null,
+      "estimatedEV": null,
+      "calibrated": false,
+      "verdict": "RESEARCH ONLY",
+      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
+      "selection": "Over 1.5 goals",
+      "modelVersion": "research-v5-horizon",
+      "classification": "EXPERIMENTAL_FORECAST",
+      "referenceLineOnly": true,
+      "createdAt": "2026-12-25T13:46:18.097Z"
     },
     {
       "eventId": "ol-86692",
@@ -783545,7 +788067,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-24T22:54:16.536Z"
+      "createdAt": "2026-12-25T13:46:17.406Z"
     },
     {
       "eventId": "ol-86693",
@@ -783565,7 +788087,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-24T22:54:16.536Z"
+      "createdAt": "2026-12-25T13:46:17.406Z"
     },
     {
       "eventId": "ol-86694",
@@ -783585,7 +788107,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-24T22:54:16.540Z"
+      "createdAt": "2026-12-25T13:46:17.410Z"
     },
     {
       "eventId": "ol-86695",
@@ -783604,7 +788126,27 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": false,
-      "createdAt": "2026-12-24T22:54:16.536Z"
+      "createdAt": "2026-12-25T13:46:17.406Z"
+    },
+    {
+      "eventId": "ol-86696",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "period": "full_match",
+      "settlement": "regulation",
+      "probability": 0.8534410347913549,
+      "fairOdds": 1.171727113220511,
+      "odds": null,
+      "estimatedEV": null,
+      "calibrated": false,
+      "verdict": "RESEARCH ONLY",
+      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
+      "selection": "Over 1.5 goals",
+      "modelVersion": "research-v5-horizon",
+      "classification": "EXPERIMENTAL_FORECAST",
+      "referenceLineOnly": true,
+      "createdAt": "2026-12-25T13:46:18.097Z"
     },
     {
       "eventId": "ol-86697",
@@ -783624,7 +788166,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-24T22:54:16.540Z"
+      "createdAt": "2026-12-25T13:46:17.410Z"
     },
     {
       "eventId": "ol-86698",
@@ -783644,7 +788186,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-24T22:54:16.540Z"
+      "createdAt": "2026-12-25T13:46:17.410Z"
     }
   ],
   "picks": [],
@@ -783678,7 +788220,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/la1/2026",
-      "retrievedAt": "2026-12-24T22:54:14.774Z"
+      "retrievedAt": "2026-12-25T13:46:15.780Z"
     },
     {
       "sport": "Football",
@@ -783686,7 +788228,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "retrievedAt": "2026-12-24T22:54:14.873Z"
+      "retrievedAt": "2026-12-25T13:46:15.935Z"
     },
     {
       "sport": "Football",
@@ -783694,15 +788236,15 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-      "retrievedAt": "2026-12-24T22:54:14.965Z"
+      "retrievedAt": "2026-12-25T13:46:16.180Z"
     },
     {
       "sport": "Football",
       "league": "Premier League 2026/2027",
       "status": "connected",
-      "fixtures": 7,
+      "fixtures": 3,
       "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-      "retrievedAt": "2026-12-24T22:54:15.243Z"
+      "retrievedAt": "2026-12-25T13:46:16.459Z"
     },
     {
       "sport": "Football",
@@ -783710,7 +788252,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
-      "retrievedAt": "2026-12-24T22:54:15.125Z"
+      "retrievedAt": "2026-12-25T13:46:16.254Z"
     },
     {
       "sport": "Football",
@@ -783718,7 +788260,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
-      "retrievedAt": "2026-12-24T22:54:15.221Z"
+      "retrievedAt": "2026-12-25T13:46:16.512Z"
     },
     {
       "sport": "Football",
@@ -783726,7 +788268,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-      "retrievedAt": "2026-12-24T22:54:15.419Z"
+      "retrievedAt": "2026-12-25T13:46:16.547Z"
     },
     {
       "sport": "Football",
@@ -783734,7 +788276,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl3/2026",
-      "retrievedAt": "2026-12-24T22:54:15.266Z"
+      "retrievedAt": "2026-12-25T13:46:16.427Z"
     }
   ],
   "sourceAudit": [
@@ -783783,7 +788325,7 @@
     }
   ],
   "frameworkExecution": "Partial deterministic implementation. No hosted AI engine; advanced research not executed.",
-  "message": "7 upcoming saved fixtures · 7 experimental forecasts · no guaranteed outcomes.",
+  "message": "10 upcoming saved fixtures · 10 experimental forecasts · no guaranteed outcomes.",
   "activeSports": [
     "Football"
   ],
