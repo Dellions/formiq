@@ -1,7 +1,7 @@
 {
   "type": "PROSPECTIVE_EXPERIMENTAL_AUDIT",
   "recorded": 443,
-  "resolved": 350,
+  "resolved": 351,
   "calibrated": false,
   "publicationEligible": false,
   "groups": [
@@ -1110,11 +1110,11 @@
     {
       "key": "Football|Premier League 2026/2027|research-v5-horizon|total|over|full_match|regulation",
       "recorded": 59,
-      "resolved": 51,
-      "pending": 8,
-      "hitRate": 0.9019607843137255,
-      "brier": 0.09827661472667126,
-      "logLoss": 0.35716956215994317,
+      "resolved": 52,
+      "pending": 7,
+      "hitRate": 0.9038461538461539,
+      "brier": 0.09666429183668906,
+      "logLoss": 0.35276251103849265,
       "bins": [
         {
           "range": [
@@ -1157,9 +1157,9 @@
             0.8,
             1
           ],
-          "n": 34,
-          "predicted": 0.8459657661425128,
-          "observed": 0.9117647058823529
+          "n": 35,
+          "predicted": 0.8469339106581821,
+          "observed": 0.9142857142857143
         }
       ],
       "reviewThresholdReached": false,
@@ -1984,7 +1984,7 @@
     "No ROI or accumulator performance without historical verified prices",
     "First forecast per fixture is frozen; later revisions do not replace it"
   ],
-  "generatedAt": "2026-12-25T23:09:50.647Z",
+  "generatedAt": "2026-12-26T13:01:48.664Z",
   "forecasts": [
     {
       "id": "ol-83210",
@@ -26562,6 +26562,18 @@
       "scoredAt": "2026-12-11T23:30:10.189Z",
       "sources": [
         "https://api.openligadb.de/getmatchdata/uecl2026/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-86683",
+      "home": 0,
+      "away": 2,
+      "outcome": 1,
+      "scoredAt": "2026-12-26T13:01:48.641Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
       ],
       "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
       "bettingSettlement": false

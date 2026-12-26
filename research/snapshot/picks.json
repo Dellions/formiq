@@ -1,11 +1,11 @@
 {
   "version": "research-v5-horizon",
   "status": "partial",
-  "date": "2026-12-27",
-  "updated": "2026-12-25T22:54:37.505Z",
-  "startedAt": "2026-12-25T22:54:34.350Z",
-  "screened": 3,
-  "discovered": 3,
+  "date": "2026-12-28",
+  "updated": "2026-12-26T13:01:47.148Z",
+  "startedAt": "2026-12-26T13:01:43.047Z",
+  "screened": 0,
+  "discovered": 0,
   "records": [
     {
       "eventId": "ol-83210",
@@ -544201,7 +544201,7 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-25T22:54:32.787Z",
+          "retrievedAt": "2026-12-26T13:01:41.412Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -544361,6 +544361,21 @@
         ],
         "away": [
           {
+            "id": "86683",
+            "date": "2026-12-21T20:00:00Z",
+            "gf": 0,
+            "ga": 2,
+            "total": 2,
+            "venue": "home",
+            "opponent": "Aston Villa",
+            "opponentId": 438,
+            "result": "L",
+            "competition": "Premier League 2026/2027",
+            "season": 2026,
+            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+            "scoreScope": "regulation"
+          },
+          {
             "id": "86677",
             "date": "2026-12-12T17:30:00Z",
             "gf": 3,
@@ -544494,21 +544509,6 @@
             "season": 2026,
             "url": "https://api.openligadb.de/getmatchdata/pl/2026",
             "scoreScope": "regulation"
-          },
-          {
-            "id": "86580",
-            "date": "2026-10-10T14:00:00Z",
-            "gf": 5,
-            "ga": 1,
-            "total": 6,
-            "venue": "home",
-            "opponent": "AFC Bournemouth",
-            "opponentId": 2942,
-            "result": "W",
-            "competition": "Premier League 2026/2027",
-            "season": 2026,
-            "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-            "scoreScope": "regulation"
           }
         ]
       },
@@ -544547,15 +544547,15 @@
           "to": "2026-12-19T15:00:00Z"
         },
         "away": {
-          "sample": 15,
-          "gf": 2,
-          "ga": 1.8,
-          "total": 3.8,
-          "form": "DWWLL",
-          "wins": 0.4666666666666667,
-          "over15": 0.9333333333333333,
-          "over25": 0.7333333333333333,
-          "btts": 0.6,
+          "sample": 16,
+          "gf": 1.875,
+          "ga": 1.8125,
+          "total": 3.6875,
+          "form": "LDWWL",
+          "wins": 0.4375,
+          "over15": 0.9375,
+          "over25": 0.6875,
+          "btts": 0.5625,
           "availableMetrics": {
             "shots": {
               "mean": null,
@@ -544574,21 +544574,21 @@
               "sample": 0
             }
           },
-          "draws": 0.13333333333333333,
-          "losses": 0.4,
+          "draws": 0.125,
+          "losses": 0.4375,
           "from": "2026-08-24T19:00:00Z",
-          "to": "2026-12-12T17:30:00Z"
+          "to": "2026-12-21T20:00:00Z"
         }
       },
       "leagueEnvironment": {
-        "matches": 159,
-        "meanTotal": 2.830188679245283,
+        "matches": 160,
+        "meanTotal": 2.825,
         "scope": "Current season same competition; source-reported completed scores"
       },
       "id": "ol-86690",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-25T22:54:34.429Z",
+      "completedAt": "2026-12-26T13:01:42.325Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -544654,14 +544654,14 @@
           },
           "away": {
             "sample": 10,
-            "gf": 2,
-            "ga": 1.5,
-            "total": 3.5,
-            "form": "DWWLL",
-            "wins": 0.5,
+            "gf": 1.5,
+            "ga": 1.6,
+            "total": 3.1,
+            "form": "LDWWL",
+            "wins": 0.4,
             "over15": 0.9,
-            "over25": 0.6,
-            "btts": 0.5,
+            "over25": 0.5,
+            "btts": 0.4,
             "availableMetrics": {
               "shots": {
                 "mean": null,
@@ -544681,9 +544681,9 @@
               }
             },
             "draws": 0.1,
-            "losses": 0.4,
-            "from": "2026-10-10T14:00:00Z",
-            "to": "2026-12-12T17:30:00Z"
+            "losses": 0.5,
+            "from": "2026-10-17T11:30:00Z",
+            "to": "2026-12-21T20:00:00Z"
           },
           "season": {
             "home": {
@@ -544720,15 +544720,15 @@
               "to": "2026-12-19T15:00:00Z"
             },
             "away": {
-              "sample": 15,
-              "gf": 2,
-              "ga": 1.8,
-              "total": 3.8,
-              "form": "DWWLL",
-              "wins": 0.4666666666666667,
-              "over15": 0.9333333333333333,
-              "over25": 0.7333333333333333,
-              "btts": 0.6,
+              "sample": 16,
+              "gf": 1.875,
+              "ga": 1.8125,
+              "total": 3.6875,
+              "form": "LDWWL",
+              "wins": 0.4375,
+              "over15": 0.9375,
+              "over25": 0.6875,
+              "btts": 0.5625,
               "availableMetrics": {
                 "shots": {
                   "mean": null,
@@ -544747,10 +544747,10 @@
                   "sample": 0
                 }
               },
-              "draws": 0.13333333333333333,
-              "losses": 0.4,
+              "draws": 0.125,
+              "losses": 0.4375,
               "from": "2026-08-24T19:00:00Z",
-              "to": "2026-12-12T17:30:00Z"
+              "to": "2026-12-21T20:00:00Z"
             }
           },
           "missing": [
@@ -544988,6 +544988,21 @@
           ],
           "away": [
             {
+              "id": "86683",
+              "date": "2026-12-21T20:00:00Z",
+              "gf": 0,
+              "ga": 2,
+              "total": 2,
+              "venue": "home",
+              "opponent": "Aston Villa",
+              "opponentId": 438,
+              "result": "L",
+              "competition": "Premier League 2026/2027",
+              "season": 2026,
+              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+              "scoreScope": "regulation"
+            },
+            {
               "id": "86677",
               "date": "2026-12-12T17:30:00Z",
               "gf": 3,
@@ -545121,21 +545136,6 @@
               "season": 2026,
               "url": "https://api.openligadb.de/getmatchdata/pl/2026",
               "scoreScope": "regulation"
-            },
-            {
-              "id": "86580",
-              "date": "2026-10-10T14:00:00Z",
-              "gf": 5,
-              "ga": 1,
-              "total": 6,
-              "venue": "home",
-              "opponent": "AFC Bournemouth",
-              "opponentId": 2942,
-              "result": "W",
-              "competition": "Premier League 2026/2027",
-              "season": 2026,
-              "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-              "scoreScope": "regulation"
             }
           ],
           "samples": {
@@ -545153,7 +545153,7 @@
           "title": "Scoring environment and independent screens",
           "status": "exploratory",
           "homeAVGSC": 3.5,
-          "awayAVGSC": 3.5,
+          "awayAVGSC": 3.1,
           "markets": [
             {
               "type": "total",
@@ -545161,8 +545161,8 @@
               "line": 1.5,
               "period": "full_match",
               "settlement": "regulation",
-              "probability": 0.8659498447989094,
-              "fairOdds": 1.1548012924838849,
+              "probability": 0.8517329754904329,
+              "fairOdds": 1.1740768865079976,
               "odds": null,
               "estimatedEV": null,
               "calibrated": false,
@@ -545175,8 +545175,8 @@
               "line": 1.5,
               "period": "full_match",
               "settlement": "regulation",
-              "probability": 0.13405015520109065,
-              "fairOdds": 7.45989438430627,
+              "probability": 0.14826702450956708,
+              "fairOdds": 6.744588038424377,
               "odds": null,
               "estimatedEV": null,
               "calibrated": false,
@@ -545189,8 +545189,8 @@
               "line": 2.5,
               "period": "full_match",
               "settlement": "regulation",
-              "probability": 0.682377448773948,
-              "fairOdds": 1.4654646073030928,
+              "probability": 0.6578426879724999,
+              "fairOdds": 1.5201202632228747,
               "odds": null,
               "estimatedEV": null,
               "calibrated": false,
@@ -545203,8 +545203,8 @@
               "line": 2.5,
               "period": "full_match",
               "settlement": "regulation",
-              "probability": 0.317622551226052,
-              "fairOdds": 3.148391057687525,
+              "probability": 0.3421573120275001,
+              "fairOdds": 2.922632265475675,
               "odds": null,
               "estimatedEV": null,
               "calibrated": false,
@@ -545217,8 +545217,8 @@
               "line": 3.5,
               "period": "full_match",
               "settlement": "regulation",
-              "probability": 0.46713881443468086,
-              "fairOdds": 2.1406913086641577,
+              "probability": 0.4389082383168339,
+              "fairOdds": 2.2783805650012243,
               "odds": null,
               "estimatedEV": null,
               "calibrated": false,
@@ -545231,8 +545231,8 @@
               "line": 3.5,
               "period": "full_match",
               "settlement": "regulation",
-              "probability": 0.5328611855653191,
-              "fairOdds": 1.876661365265491,
+              "probability": 0.5610917616831661,
+              "fairOdds": 1.7822396768047255,
               "odds": null,
               "estimatedEV": null,
               "calibrated": false,
@@ -545244,8 +545244,8 @@
               "side": "home",
               "period": "full_match",
               "settlement": "regulation",
-              "probability": 0.274192713031779,
-              "fairOdds": 3.64706993465614,
+              "probability": 0.3069465096072677,
+              "fairOdds": 3.257896632476718,
               "odds": null,
               "estimatedEV": null,
               "calibrated": false,
@@ -545257,8 +545257,8 @@
               "side": "away",
               "period": "full_match",
               "settlement": "regulation",
-              "probability": 0.5127381826101016,
-              "fairOdds": 1.9503131108931357,
+              "probability": 0.4704883935241639,
+              "fairOdds": 2.1254509436663516,
               "odds": null,
               "estimatedEV": null,
               "calibrated": false,
@@ -545270,8 +545270,8 @@
               "side": "1X",
               "period": "full_match",
               "settlement": "regulation",
-              "probability": 0.48726181738989804,
-              "fairOdds": 2.0522847559791826,
+              "probability": 0.5295116064758358,
+              "fairOdds": 1.888532730482528,
               "odds": null,
               "estimatedEV": null,
               "calibrated": false,
@@ -545283,8 +545283,8 @@
               "side": "X2",
               "period": "full_match",
               "settlement": "regulation",
-              "probability": 0.7258072869682207,
-              "fairOdds": 1.3777761920483236,
+              "probability": 0.693053490392732,
+              "fairOdds": 1.4428900710583406,
               "odds": null,
               "estimatedEV": null,
               "calibrated": false,
@@ -545296,8 +545296,8 @@
               "side": "yes",
               "period": "full_match",
               "settlement": "regulation",
-              "probability": 0.670053455023333,
-              "fairOdds": 1.4924182429074668,
+              "probability": 0.6589414978723903,
+              "fairOdds": 1.5175854051214401,
               "odds": null,
               "estimatedEV": null,
               "calibrated": false,
@@ -545309,8 +545309,8 @@
               "side": "no",
               "period": "full_match",
               "settlement": "regulation",
-              "probability": 0.329946544976667,
-              "fairOdds": 3.030793973219867,
+              "probability": 0.3410585021276097,
+              "fairOdds": 2.93204829600126,
               "odds": null,
               "estimatedEV": null,
               "calibrated": false,
@@ -545319,8 +545319,8 @@
             }
           ],
           "leagueEnvironment": {
-            "matches": 159,
-            "meanTotal": 2.830188679245283,
+            "matches": 160,
+            "meanTotal": 2.825,
             "scope": "Current season same competition; source-reported completed scores"
           },
           "missing": []
@@ -545340,7 +545340,7 @@
           "status": "partial",
           "restDays": {
             "home": 7.958333333333333,
-            "away": 14.854166666666666
+            "away": 5.75
           },
           "homeLast5": [
             "1–1",
@@ -545350,11 +545350,11 @@
             "0–3"
           ],
           "awayLast5": [
+            "0–2",
             "3–3",
             "3–0",
             "2–1",
-            "2–3",
-            "1–4"
+            "2–3"
           ],
           "missing": [
             "Travel",
@@ -545368,9 +545368,9 @@
           "status": "exploratory",
           "projection": {
             "classification": "MODELLED",
-            "home": 1.4637499999999999,
-            "away": 2.05375,
-            "total": 3.5175,
+            "home": 1.4962499999999999,
+            "away": 1.8912499999999999,
+            "total": 3.3874999999999997,
             "method": "Independent Poisson; 35% venue weighting where >=3 split results, no opponent adjustment",
             "calibrated": false,
             "range": null,
@@ -545396,76 +545396,76 @@
               "type": "total",
               "side": "over",
               "line": 1.5,
-              "probability": 0.8659498447989094
+              "probability": 0.8517329754904329
             },
             {
               "type": "total",
               "side": "under",
               "line": 1.5,
-              "probability": 0.13405015520109065
+              "probability": 0.14826702450956708
             },
             {
               "type": "total",
               "side": "under",
               "line": 2.5,
-              "probability": 0.317622551226052
+              "probability": 0.3421573120275001
             },
             {
               "type": "total",
               "side": "over",
               "line": 3.5,
-              "probability": 0.46713881443468086
+              "probability": 0.4389082383168339
             },
             {
               "type": "total",
               "side": "under",
               "line": 3.5,
-              "probability": 0.5328611855653191
+              "probability": 0.5610917616831661
             },
             {
               "type": "win",
               "side": "home",
               "line": null,
-              "probability": 0.274192713031779
+              "probability": 0.3069465096072677
             },
             {
               "type": "win",
               "side": "away",
               "line": null,
-              "probability": 0.5127381826101016
+              "probability": 0.4704883935241639
             },
             {
               "type": "double_chance",
               "side": "1X",
               "line": null,
-              "probability": 0.48726181738989804
+              "probability": 0.5295116064758358
             },
             {
               "type": "double_chance",
               "side": "X2",
               "line": null,
-              "probability": 0.7258072869682207
+              "probability": 0.693053490392732
             },
             {
               "type": "btts",
               "side": "yes",
               "line": null,
-              "probability": 0.670053455023333
+              "probability": 0.6589414978723903
             },
             {
               "type": "btts",
               "side": "no",
               "line": null,
-              "probability": 0.329946544976667
+              "probability": 0.3410585021276097
             }
           ]
         }
       ],
       "projection": {
         "classification": "MODELLED",
-        "home": 1.4637499999999999,
-        "away": 2.05375,
-        "total": 3.5175,
+        "home": 1.4962499999999999,
+        "away": 1.8912499999999999,
+        "total": 3.3874999999999997,
         "method": "Independent Poisson; 35% venue weighting where >=3 split results, no opponent adjustment",
         "calibrated": false,
         "range": null,
@@ -545478,8 +545478,8 @@
           "line": 1.5,
           "period": "full_match",
           "settlement": "regulation",
-          "probability": 0.8659498447989094,
-          "fairOdds": 1.1548012924838849,
+          "probability": 0.8517329754904329,
+          "fairOdds": 1.1740768865079976,
           "odds": null,
           "estimatedEV": null,
           "calibrated": false,
@@ -545492,8 +545492,8 @@
           "line": 1.5,
           "period": "full_match",
           "settlement": "regulation",
-          "probability": 0.13405015520109065,
-          "fairOdds": 7.45989438430627,
+          "probability": 0.14826702450956708,
+          "fairOdds": 6.744588038424377,
           "odds": null,
           "estimatedEV": null,
           "calibrated": false,
@@ -545506,8 +545506,8 @@
           "line": 2.5,
           "period": "full_match",
           "settlement": "regulation",
-          "probability": 0.682377448773948,
-          "fairOdds": 1.4654646073030928,
+          "probability": 0.6578426879724999,
+          "fairOdds": 1.5201202632228747,
           "odds": null,
           "estimatedEV": null,
           "calibrated": false,
@@ -545520,8 +545520,8 @@
           "line": 2.5,
           "period": "full_match",
           "settlement": "regulation",
-          "probability": 0.317622551226052,
-          "fairOdds": 3.148391057687525,
+          "probability": 0.3421573120275001,
+          "fairOdds": 2.922632265475675,
           "odds": null,
           "estimatedEV": null,
           "calibrated": false,
@@ -545534,8 +545534,8 @@
           "line": 3.5,
           "period": "full_match",
           "settlement": "regulation",
-          "probability": 0.46713881443468086,
-          "fairOdds": 2.1406913086641577,
+          "probability": 0.4389082383168339,
+          "fairOdds": 2.2783805650012243,
           "odds": null,
           "estimatedEV": null,
           "calibrated": false,
@@ -545548,8 +545548,8 @@
           "line": 3.5,
           "period": "full_match",
           "settlement": "regulation",
-          "probability": 0.5328611855653191,
-          "fairOdds": 1.876661365265491,
+          "probability": 0.5610917616831661,
+          "fairOdds": 1.7822396768047255,
           "odds": null,
           "estimatedEV": null,
           "calibrated": false,
@@ -545561,8 +545561,8 @@
           "side": "home",
           "period": "full_match",
           "settlement": "regulation",
-          "probability": 0.274192713031779,
-          "fairOdds": 3.64706993465614,
+          "probability": 0.3069465096072677,
+          "fairOdds": 3.257896632476718,
           "odds": null,
           "estimatedEV": null,
           "calibrated": false,
@@ -545574,8 +545574,8 @@
           "side": "away",
           "period": "full_match",
           "settlement": "regulation",
-          "probability": 0.5127381826101016,
-          "fairOdds": 1.9503131108931357,
+          "probability": 0.4704883935241639,
+          "fairOdds": 2.1254509436663516,
           "odds": null,
           "estimatedEV": null,
           "calibrated": false,
@@ -545587,8 +545587,8 @@
           "side": "1X",
           "period": "full_match",
           "settlement": "regulation",
-          "probability": 0.48726181738989804,
-          "fairOdds": 2.0522847559791826,
+          "probability": 0.5295116064758358,
+          "fairOdds": 1.888532730482528,
           "odds": null,
           "estimatedEV": null,
           "calibrated": false,
@@ -545600,8 +545600,8 @@
           "side": "X2",
           "period": "full_match",
           "settlement": "regulation",
-          "probability": 0.7258072869682207,
-          "fairOdds": 1.3777761920483236,
+          "probability": 0.693053490392732,
+          "fairOdds": 1.4428900710583406,
           "odds": null,
           "estimatedEV": null,
           "calibrated": false,
@@ -545613,8 +545613,8 @@
           "side": "yes",
           "period": "full_match",
           "settlement": "regulation",
-          "probability": 0.670053455023333,
-          "fairOdds": 1.4924182429074668,
+          "probability": 0.6589414978723903,
+          "fairOdds": 1.5175854051214401,
           "odds": null,
           "estimatedEV": null,
           "calibrated": false,
@@ -545626,8 +545626,8 @@
           "side": "no",
           "period": "full_match",
           "settlement": "regulation",
-          "probability": 0.329946544976667,
-          "fairOdds": 3.030793973219867,
+          "probability": 0.3410585021276097,
+          "fairOdds": 2.93204829600126,
           "odds": null,
           "estimatedEV": null,
           "calibrated": false,
@@ -545654,8 +545654,8 @@
         "line": 1.5,
         "period": "full_match",
         "settlement": "regulation",
-        "probability": 0.8659498447989094,
-        "fairOdds": 1.1548012924838849,
+        "probability": 0.8517329754904329,
+        "fairOdds": 1.1740768865079976,
         "odds": null,
         "estimatedEV": null,
         "calibrated": false,
@@ -545665,7 +545665,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-25T22:54:34.430Z"
+        "createdAt": "2026-12-26T13:01:42.325Z"
       },
       "generatedByScan": true
     },
@@ -545689,19 +545689,19 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-25T22:54:32.787Z",
+          "retrievedAt": "2026-12-26T13:01:41.412Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         },
         {
           "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
-          "retrievedAt": "2026-12-25T22:54:32.846Z",
+          "retrievedAt": "2026-12-26T13:01:40.903Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         },
         {
           "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-          "retrievedAt": "2026-12-25T22:54:33.046Z",
+          "retrievedAt": "2026-12-26T13:01:41.166Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -546081,14 +546081,14 @@
         }
       },
       "leagueEnvironment": {
-        "matches": 159,
-        "meanTotal": 2.830188679245283,
+        "matches": 160,
+        "meanTotal": 2.825,
         "scope": "Current season same competition; source-reported completed scores"
       },
       "id": "ol-86691",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-25T22:54:34.430Z",
+      "completedAt": "2026-12-26T13:01:42.325Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -546819,8 +546819,8 @@
             }
           ],
           "leagueEnvironment": {
-            "matches": 159,
-            "meanTotal": 2.830188679245283,
+            "matches": 160,
+            "meanTotal": 2.825,
             "scope": "Current season same competition; source-reported completed scores"
           },
           "missing": []
@@ -547165,7 +547165,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-25T22:54:34.430Z"
+        "createdAt": "2026-12-26T13:01:42.325Z"
       },
       "generatedByScan": true
     },
@@ -547189,7 +547189,7 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-25T22:54:32.787Z",
+          "retrievedAt": "2026-12-26T13:01:41.412Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -547569,14 +547569,14 @@
         }
       },
       "leagueEnvironment": {
-        "matches": 159,
-        "meanTotal": 2.830188679245283,
+        "matches": 160,
+        "meanTotal": 2.825,
         "scope": "Current season same competition; source-reported completed scores"
       },
       "id": "ol-86692",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-25T22:54:33.808Z",
+      "completedAt": "2026-12-26T13:01:41.483Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -548307,8 +548307,8 @@
             }
           ],
           "leagueEnvironment": {
-            "matches": 159,
-            "meanTotal": 2.830188679245283,
+            "matches": 160,
+            "meanTotal": 2.825,
             "scope": "Current season same competition; source-reported completed scores"
           },
           "missing": []
@@ -548653,7 +548653,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-25T22:54:33.808Z"
+        "createdAt": "2026-12-26T13:01:41.483Z"
       },
       "generatedByScan": true
     },
@@ -548677,7 +548677,7 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-25T22:54:32.787Z",
+          "retrievedAt": "2026-12-26T13:01:41.412Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -549057,14 +549057,14 @@
         }
       },
       "leagueEnvironment": {
-        "matches": 159,
-        "meanTotal": 2.830188679245283,
+        "matches": 160,
+        "meanTotal": 2.825,
         "scope": "Current season same competition; source-reported completed scores"
       },
       "id": "ol-86693",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-25T22:54:33.808Z",
+      "completedAt": "2026-12-26T13:01:41.483Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -549795,8 +549795,8 @@
             }
           ],
           "leagueEnvironment": {
-            "matches": 159,
-            "meanTotal": 2.830188679245283,
+            "matches": 160,
+            "meanTotal": 2.825,
             "scope": "Current season same competition; source-reported completed scores"
           },
           "missing": []
@@ -550141,7 +550141,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-25T22:54:33.808Z"
+        "createdAt": "2026-12-26T13:01:41.483Z"
       },
       "generatedByScan": true
     },
@@ -550165,13 +550165,13 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-25T22:54:32.787Z",
+          "retrievedAt": "2026-12-26T13:01:41.412Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         },
         {
           "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-          "retrievedAt": "2026-12-25T22:54:33.046Z",
+          "retrievedAt": "2026-12-26T13:01:41.166Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -550551,14 +550551,14 @@
         }
       },
       "leagueEnvironment": {
-        "matches": 159,
-        "meanTotal": 2.830188679245283,
+        "matches": 160,
+        "meanTotal": 2.825,
         "scope": "Current season same competition; source-reported completed scores"
       },
       "id": "ol-86694",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-25T22:54:33.812Z",
+      "completedAt": "2026-12-26T13:01:41.488Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -551289,8 +551289,8 @@
             }
           ],
           "leagueEnvironment": {
-            "matches": 159,
-            "meanTotal": 2.830188679245283,
+            "matches": 160,
+            "meanTotal": 2.825,
             "scope": "Current season same competition; source-reported completed scores"
           },
           "missing": []
@@ -551635,7 +551635,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-25T22:54:33.812Z"
+        "createdAt": "2026-12-26T13:01:41.488Z"
       },
       "generatedByScan": true
     },
@@ -551659,7 +551659,7 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-25T22:54:32.787Z",
+          "retrievedAt": "2026-12-26T13:01:41.412Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -552039,14 +552039,14 @@
         }
       },
       "leagueEnvironment": {
-        "matches": 159,
-        "meanTotal": 2.830188679245283,
+        "matches": 160,
+        "meanTotal": 2.825,
         "scope": "Current season same competition; source-reported completed scores"
       },
       "id": "ol-86695",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-25T22:54:33.808Z",
+      "completedAt": "2026-12-26T13:01:41.484Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -552777,8 +552777,8 @@
             }
           ],
           "leagueEnvironment": {
-            "matches": 159,
-            "meanTotal": 2.830188679245283,
+            "matches": 160,
+            "meanTotal": 2.825,
             "scope": "Current season same competition; source-reported completed scores"
           },
           "missing": []
@@ -553122,7 +553122,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": false,
-        "createdAt": "2026-12-25T22:54:33.808Z"
+        "createdAt": "2026-12-26T13:01:41.484Z"
       },
       "generatedByScan": true
     },
@@ -553146,13 +553146,13 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-25T22:54:32.787Z",
+          "retrievedAt": "2026-12-26T13:01:41.412Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         },
         {
           "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-          "retrievedAt": "2026-12-25T22:54:33.046Z",
+          "retrievedAt": "2026-12-26T13:01:41.166Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -553532,14 +553532,14 @@
         }
       },
       "leagueEnvironment": {
-        "matches": 159,
-        "meanTotal": 2.830188679245283,
+        "matches": 160,
+        "meanTotal": 2.825,
         "scope": "Current season same competition; source-reported completed scores"
       },
       "id": "ol-86696",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-25T22:54:34.430Z",
+      "completedAt": "2026-12-26T13:01:42.325Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -554270,8 +554270,8 @@
             }
           ],
           "leagueEnvironment": {
-            "matches": 159,
-            "meanTotal": 2.830188679245283,
+            "matches": 160,
+            "meanTotal": 2.825,
             "scope": "Current season same competition; source-reported completed scores"
           },
           "missing": []
@@ -554616,7 +554616,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-25T22:54:34.430Z"
+        "createdAt": "2026-12-26T13:01:42.325Z"
       },
       "generatedByScan": true
     },
@@ -554640,13 +554640,13 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-25T22:54:32.787Z",
+          "retrievedAt": "2026-12-26T13:01:41.412Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         },
         {
           "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-          "retrievedAt": "2026-12-25T22:54:33.046Z",
+          "retrievedAt": "2026-12-26T13:01:41.166Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -555026,14 +555026,14 @@
         }
       },
       "leagueEnvironment": {
-        "matches": 159,
-        "meanTotal": 2.830188679245283,
+        "matches": 160,
+        "meanTotal": 2.825,
         "scope": "Current season same competition; source-reported completed scores"
       },
       "id": "ol-86697",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-25T22:54:33.813Z",
+      "completedAt": "2026-12-26T13:01:41.490Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -555764,8 +555764,8 @@
             }
           ],
           "leagueEnvironment": {
-            "matches": 159,
-            "meanTotal": 2.830188679245283,
+            "matches": 160,
+            "meanTotal": 2.825,
             "scope": "Current season same competition; source-reported completed scores"
           },
           "missing": []
@@ -556110,7 +556110,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-25T22:54:33.813Z"
+        "createdAt": "2026-12-26T13:01:41.490Z"
       },
       "generatedByScan": true
     },
@@ -556134,13 +556134,13 @@
       "sources": [
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-25T22:54:32.787Z",
+          "retrievedAt": "2026-12-26T13:01:41.412Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         },
         {
           "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
-          "retrievedAt": "2026-12-25T22:54:32.846Z",
+          "retrievedAt": "2026-12-26T13:01:40.903Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -556520,14 +556520,14 @@
         }
       },
       "leagueEnvironment": {
-        "matches": 159,
-        "meanTotal": 2.830188679245283,
+        "matches": 160,
+        "meanTotal": 2.825,
         "scope": "Current season same competition; source-reported completed scores"
       },
       "id": "ol-86698",
       "frameworkVersion": "V2.0",
       "pipelineVersion": "research-v5-horizon",
-      "completedAt": "2026-12-25T22:54:33.812Z",
+      "completedAt": "2026-12-26T13:01:41.484Z",
       "researchStatus": "partial",
       "evidenceQuality": "Limited • source reported",
       "classification": {
@@ -557258,8 +557258,8 @@
             }
           ],
           "leagueEnvironment": {
-            "matches": 159,
-            "meanTotal": 2.830188679245283,
+            "matches": 160,
+            "meanTotal": 2.825,
             "scope": "Current season same competition; source-reported completed scores"
           },
           "missing": []
@@ -557604,7 +557604,7 @@
         "modelVersion": "research-v5-horizon",
         "classification": "EXPERIMENTAL_FORECAST",
         "referenceLineOnly": true,
-        "createdAt": "2026-12-25T22:54:33.812Z"
+        "createdAt": "2026-12-26T13:01:41.484Z"
       },
       "generatedByScan": true
     },
@@ -787990,34 +787990,14 @@
   ],
   "forecasts": [
     {
-      "eventId": "ol-86689",
-      "type": "total",
-      "side": "under",
-      "line": 3.5,
-      "period": "full_match",
-      "settlement": "regulation",
-      "probability": 0.7381756761914529,
-      "fairOdds": 1.354691074568326,
-      "odds": null,
-      "estimatedEV": null,
-      "calibrated": false,
-      "verdict": "RESEARCH ONLY",
-      "reason": "Score-history baseline, not a calibrated betting recommendation. Reference lines are not verified bookmaker offers.",
-      "selection": "Under 3.5 goals",
-      "modelVersion": "research-v5-horizon",
-      "classification": "EXPERIMENTAL_FORECAST",
-      "referenceLineOnly": true,
-      "createdAt": "2026-12-25T22:54:33.808Z"
-    },
-    {
       "eventId": "ol-86690",
       "type": "total",
       "side": "over",
       "line": 1.5,
       "period": "full_match",
       "settlement": "regulation",
-      "probability": 0.8659498447989094,
-      "fairOdds": 1.1548012924838849,
+      "probability": 0.8517329754904329,
+      "fairOdds": 1.1740768865079976,
       "odds": null,
       "estimatedEV": null,
       "calibrated": false,
@@ -788027,7 +788007,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-25T22:54:34.430Z"
+      "createdAt": "2026-12-26T13:01:42.325Z"
     },
     {
       "eventId": "ol-86691",
@@ -788047,7 +788027,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-25T22:54:34.430Z"
+      "createdAt": "2026-12-26T13:01:42.325Z"
     },
     {
       "eventId": "ol-86692",
@@ -788067,7 +788047,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-25T22:54:33.808Z"
+      "createdAt": "2026-12-26T13:01:41.483Z"
     },
     {
       "eventId": "ol-86693",
@@ -788087,7 +788067,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-25T22:54:33.808Z"
+      "createdAt": "2026-12-26T13:01:41.483Z"
     },
     {
       "eventId": "ol-86694",
@@ -788107,7 +788087,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-25T22:54:33.812Z"
+      "createdAt": "2026-12-26T13:01:41.488Z"
     },
     {
       "eventId": "ol-86695",
@@ -788126,7 +788106,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": false,
-      "createdAt": "2026-12-25T22:54:33.808Z"
+      "createdAt": "2026-12-26T13:01:41.484Z"
     },
     {
       "eventId": "ol-86696",
@@ -788146,7 +788126,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-25T22:54:34.430Z"
+      "createdAt": "2026-12-26T13:01:42.325Z"
     },
     {
       "eventId": "ol-86697",
@@ -788166,7 +788146,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-25T22:54:33.813Z"
+      "createdAt": "2026-12-26T13:01:41.490Z"
     },
     {
       "eventId": "ol-86698",
@@ -788186,7 +788166,7 @@
       "modelVersion": "research-v5-horizon",
       "classification": "EXPERIMENTAL_FORECAST",
       "referenceLineOnly": true,
-      "createdAt": "2026-12-25T22:54:33.812Z"
+      "createdAt": "2026-12-26T13:01:41.484Z"
     }
   ],
   "picks": [],
@@ -788220,7 +788200,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/la1/2026",
-      "retrievedAt": "2026-12-25T22:54:32.452Z"
+      "retrievedAt": "2026-12-26T13:01:40.449Z"
     },
     {
       "sport": "Football",
@@ -788228,7 +788208,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "retrievedAt": "2026-12-25T22:54:32.561Z"
+      "retrievedAt": "2026-12-26T13:01:40.593Z"
     },
     {
       "sport": "Football",
@@ -788236,15 +788216,15 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl2/2026",
-      "retrievedAt": "2026-12-25T22:54:32.578Z"
+      "retrievedAt": "2026-12-26T13:01:40.796Z"
     },
     {
       "sport": "Football",
       "league": "Premier League 2026/2027",
       "status": "connected",
-      "fixtures": 3,
+      "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-      "retrievedAt": "2026-12-25T22:54:32.787Z"
+      "retrievedAt": "2026-12-26T13:01:41.412Z"
     },
     {
       "sport": "Football",
@@ -788252,7 +788232,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
-      "retrievedAt": "2026-12-25T22:54:32.846Z"
+      "retrievedAt": "2026-12-26T13:01:40.903Z"
     },
     {
       "sport": "Football",
@@ -788260,7 +788240,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
-      "retrievedAt": "2026-12-25T22:54:32.854Z"
+      "retrievedAt": "2026-12-26T13:01:41.092Z"
     },
     {
       "sport": "Football",
@@ -788268,7 +788248,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-      "retrievedAt": "2026-12-25T22:54:33.046Z"
+      "retrievedAt": "2026-12-26T13:01:41.166Z"
     },
     {
       "sport": "Football",
@@ -788276,7 +788256,7 @@
       "status": "connected",
       "fixtures": 0,
       "url": "https://api.openligadb.de/getmatchdata/bl3/2026",
-      "retrievedAt": "2026-12-25T22:54:32.927Z"
+      "retrievedAt": "2026-12-26T13:01:41.070Z"
     }
   ],
   "sourceAudit": [
@@ -788325,7 +788305,7 @@
     }
   ],
   "frameworkExecution": "Partial deterministic implementation. No hosted AI engine; advanced research not executed.",
-  "message": "10 upcoming saved fixtures · 10 experimental forecasts · no guaranteed outcomes.",
+  "message": "9 upcoming saved fixtures · 9 experimental forecasts · no guaranteed outcomes.",
   "activeSports": [
     "Football"
   ],
