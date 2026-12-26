@@ -1984,7 +1984,7 @@
     "No ROI or accumulator performance without historical verified prices",
     "First forecast per fixture is frozen; later revisions do not replace it"
   ],
-  "generatedAt": "2026-12-26T13:01:48.664Z",
+  "generatedAt": "2026-12-26T13:30:53.823Z",
   "forecasts": [
     {
       "id": "ol-83210",
@@ -25967,6 +25967,18 @@
       "bettingSettlement": false
     },
     {
+      "eventId": "ol-86683",
+      "home": 0,
+      "away": 2,
+      "outcome": 1,
+      "scoredAt": "2026-12-26T13:01:48.641Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
       "eventId": "ol-86684",
       "home": 3,
       "away": 0,
@@ -26562,18 +26574,6 @@
       "scoredAt": "2026-12-11T23:30:10.189Z",
       "sources": [
         "https://api.openligadb.de/getmatchdata/uecl2026/2026"
-      ],
-      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
-      "bettingSettlement": false
-    },
-    {
-      "eventId": "ol-86683",
-      "home": 0,
-      "away": 2,
-      "outcome": 1,
-      "scoredAt": "2026-12-26T13:01:48.641Z",
-      "sources": [
-        "https://api.openligadb.de/getmatchdata/pl/2026"
       ],
       "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
       "bettingSettlement": false
