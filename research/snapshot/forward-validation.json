@@ -1984,7 +1984,7 @@
     "No ROI or accumulator performance without historical verified prices",
     "First forecast per fixture is frozen; later revisions do not replace it"
   ],
-  "generatedAt": "2026-12-27T13:16:10.135Z",
+  "generatedAt": "2026-12-27T13:44:21.004Z",
   "forecasts": [
     {
       "id": "ol-83210",
@@ -18703,6 +18703,132 @@
       "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
     },
     {
+      "id": "ol-86702",
+      "eventId": "ol-86702",
+      "match": "Everton FC — Manchester City",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-29T20:15:00Z",
+      "home": {
+        "id": 541,
+        "name": "Everton FC"
+      },
+      "away": {
+        "id": 4244,
+        "name": "Manchester City"
+      },
+      "recordedAt": "2026-12-27T13:16:10.060Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8107093169505226,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-27T13:16:02.770Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+          "retrievedAt": "2026-12-27T13:16:02.809Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-86704",
+      "eventId": "ol-86704",
+      "match": "Hull City — Leeds United",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-29T19:30:00Z",
+      "home": {
+        "id": 8791,
+        "name": "Hull City"
+      },
+      "away": {
+        "id": 8792,
+        "name": "Leeds United"
+      },
+      "recordedAt": "2026-12-27T13:16:10.061Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "under",
+      "line": 3.5,
+      "probability": 0.8145796657420883,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-27T13:16:02.770Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-86708",
+      "eventId": "ol-86708",
+      "match": "Tottenham Hotspur FC — Brighton & Hove Albion",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-29T19:30:00Z",
+      "home": {
+        "id": 452,
+        "name": "Tottenham Hotspur FC"
+      },
+      "away": {
+        "id": 8790,
+        "name": "Brighton & Hove Albion"
+      },
+      "recordedAt": "2026-12-27T13:16:10.062Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "under",
+      "line": 3.5,
+      "probability": 0.8892748808104894,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-27T13:16:02.770Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
       "id": "ol-87433",
       "eventId": "ol-87433",
       "match": "Como 1907 — Manchester United FC",
@@ -22355,132 +22481,6 @@
           "retrievedAt": "2026-10-21T12:21:31.885Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 1440
-        }
-      ],
-      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
-      "calibrated": false,
-      "publicationEligible": false,
-      "odds": null,
-      "estimatedEV": null,
-      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
-    },
-    {
-      "id": "ol-86702",
-      "eventId": "ol-86702",
-      "match": "Everton FC — Manchester City",
-      "sport": "Football",
-      "league": "Premier League 2026/2027",
-      "start": "2026-12-29T20:15:00Z",
-      "home": {
-        "id": 541,
-        "name": "Everton FC"
-      },
-      "away": {
-        "id": 4244,
-        "name": "Manchester City"
-      },
-      "recordedAt": "2026-12-27T13:16:10.060Z",
-      "modelVersion": "research-v5-horizon",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "probability": 0.8107093169505226,
-      "period": "full_match",
-      "settlement": "regulation",
-      "homeSample": 10,
-      "awaySample": 10,
-      "sources": [
-        {
-          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-27T13:16:02.770Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 15
-        },
-        {
-          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-          "retrievedAt": "2026-12-27T13:16:02.809Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 15
-        }
-      ],
-      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
-      "calibrated": false,
-      "publicationEligible": false,
-      "odds": null,
-      "estimatedEV": null,
-      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
-    },
-    {
-      "id": "ol-86704",
-      "eventId": "ol-86704",
-      "match": "Hull City — Leeds United",
-      "sport": "Football",
-      "league": "Premier League 2026/2027",
-      "start": "2026-12-29T19:30:00Z",
-      "home": {
-        "id": 8791,
-        "name": "Hull City"
-      },
-      "away": {
-        "id": 8792,
-        "name": "Leeds United"
-      },
-      "recordedAt": "2026-12-27T13:16:10.061Z",
-      "modelVersion": "research-v5-horizon",
-      "type": "total",
-      "side": "under",
-      "line": 3.5,
-      "probability": 0.8145796657420883,
-      "period": "full_match",
-      "settlement": "regulation",
-      "homeSample": 10,
-      "awaySample": 10,
-      "sources": [
-        {
-          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-27T13:16:02.770Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 15
-        }
-      ],
-      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
-      "calibrated": false,
-      "publicationEligible": false,
-      "odds": null,
-      "estimatedEV": null,
-      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
-    },
-    {
-      "id": "ol-86708",
-      "eventId": "ol-86708",
-      "match": "Tottenham Hotspur FC — Brighton & Hove Albion",
-      "sport": "Football",
-      "league": "Premier League 2026/2027",
-      "start": "2026-12-29T19:30:00Z",
-      "home": {
-        "id": 452,
-        "name": "Tottenham Hotspur FC"
-      },
-      "away": {
-        "id": 8790,
-        "name": "Brighton & Hove Albion"
-      },
-      "recordedAt": "2026-12-27T13:16:10.062Z",
-      "modelVersion": "research-v5-horizon",
-      "type": "total",
-      "side": "under",
-      "line": 3.5,
-      "probability": 0.8892748808104894,
-      "period": "full_match",
-      "settlement": "regulation",
-      "homeSample": 10,
-      "awaySample": 10,
-      "sources": [
-        {
-          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-27T13:16:02.770Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 15
         }
       ],
       "classification": "FORWARD_EXPERIMENTAL_FORECAST",
@@ -26165,6 +26165,78 @@
       "bettingSettlement": false
     },
     {
+      "eventId": "ol-86689",
+      "home": 2,
+      "away": 0,
+      "outcome": 1,
+      "scoredAt": "2026-12-27T13:16:10.097Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-86692",
+      "home": 0,
+      "away": 2,
+      "outcome": 1,
+      "scoredAt": "2026-12-27T13:16:10.100Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-86693",
+      "home": 0,
+      "away": 4,
+      "outcome": 0,
+      "scoredAt": "2026-12-27T13:16:10.103Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-86694",
+      "home": 1,
+      "away": 1,
+      "outcome": 1,
+      "scoredAt": "2026-12-27T13:16:10.107Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-86697",
+      "home": 1,
+      "away": 2,
+      "outcome": 1,
+      "scoredAt": "2026-12-27T13:16:10.110Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-86698",
+      "home": 1,
+      "away": 0,
+      "outcome": 0,
+      "scoredAt": "2026-12-27T13:16:10.116Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
       "eventId": "ol-87433",
       "home": 4,
       "away": 1,
@@ -26700,78 +26772,6 @@
       "scoredAt": "2026-12-11T23:30:10.189Z",
       "sources": [
         "https://api.openligadb.de/getmatchdata/uecl2026/2026"
-      ],
-      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
-      "bettingSettlement": false
-    },
-    {
-      "eventId": "ol-86689",
-      "home": 2,
-      "away": 0,
-      "outcome": 1,
-      "scoredAt": "2026-12-27T13:16:10.097Z",
-      "sources": [
-        "https://api.openligadb.de/getmatchdata/pl/2026"
-      ],
-      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
-      "bettingSettlement": false
-    },
-    {
-      "eventId": "ol-86692",
-      "home": 0,
-      "away": 2,
-      "outcome": 1,
-      "scoredAt": "2026-12-27T13:16:10.100Z",
-      "sources": [
-        "https://api.openligadb.de/getmatchdata/pl/2026"
-      ],
-      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
-      "bettingSettlement": false
-    },
-    {
-      "eventId": "ol-86693",
-      "home": 0,
-      "away": 4,
-      "outcome": 0,
-      "scoredAt": "2026-12-27T13:16:10.103Z",
-      "sources": [
-        "https://api.openligadb.de/getmatchdata/pl/2026"
-      ],
-      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
-      "bettingSettlement": false
-    },
-    {
-      "eventId": "ol-86694",
-      "home": 1,
-      "away": 1,
-      "outcome": 1,
-      "scoredAt": "2026-12-27T13:16:10.107Z",
-      "sources": [
-        "https://api.openligadb.de/getmatchdata/pl/2026"
-      ],
-      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
-      "bettingSettlement": false
-    },
-    {
-      "eventId": "ol-86697",
-      "home": 1,
-      "away": 2,
-      "outcome": 1,
-      "scoredAt": "2026-12-27T13:16:10.110Z",
-      "sources": [
-        "https://api.openligadb.de/getmatchdata/pl/2026"
-      ],
-      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
-      "bettingSettlement": false
-    },
-    {
-      "eventId": "ol-86698",
-      "home": 1,
-      "away": 0,
-      "outcome": 0,
-      "scoredAt": "2026-12-27T13:16:10.116Z",
-      "sources": [
-        "https://api.openligadb.de/getmatchdata/pl/2026"
       ],
       "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
       "bettingSettlement": false
