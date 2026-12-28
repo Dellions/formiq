@@ -1984,7 +1984,7 @@
     "No ROI or accumulator performance without historical verified prices",
     "First forecast per fixture is frozen; later revisions do not replace it"
   ],
-  "generatedAt": "2026-12-28T16:38:55.536Z",
+  "generatedAt": "2026-12-28T17:01:02.488Z",
   "forecasts": [
     {
       "id": "ol-83210",
@@ -18703,6 +18703,138 @@
       "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
     },
     {
+      "id": "ol-86699",
+      "eventId": "ol-86699",
+      "match": "Aston Villa — FC Liverpool",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-30T20:15:00Z",
+      "home": {
+        "id": 438,
+        "name": "Aston Villa"
+      },
+      "away": {
+        "id": 370,
+        "name": "FC Liverpool"
+      },
+      "recordedAt": "2026-12-28T16:38:55.491Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.7897581846047608,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-28T16:38:49.928Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+          "retrievedAt": "2026-12-28T16:38:49.962Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-86700",
+      "eventId": "ol-86700",
+      "match": "Coventry City — Brentford F.C.",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-30T19:30:00Z",
+      "home": {
+        "id": 8795,
+        "name": "Coventry City"
+      },
+      "away": {
+        "id": 5967,
+        "name": "Brentford F.C."
+      },
+      "recordedAt": "2026-12-28T16:38:55.491Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "double_chance",
+      "side": "X2",
+      "line": null,
+      "probability": 0.7929472881671391,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-28T16:38:49.928Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-86701",
+      "eventId": "ol-86701",
+      "match": "Crystal Palace FC — AFC Bournemouth",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-30T19:30:00Z",
+      "home": {
+        "id": 2489,
+        "name": "Crystal Palace FC"
+      },
+      "away": {
+        "id": 2942,
+        "name": "AFC Bournemouth"
+      },
+      "recordedAt": "2026-12-28T16:38:55.492Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8329909313881628,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-28T16:38:49.928Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
+          "retrievedAt": "2026-12-28T16:38:49.477Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
       "id": "ol-86702",
       "eventId": "ol-86702",
       "match": "Everton FC — Manchester City",
@@ -18749,6 +18881,52 @@
       "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
     },
     {
+      "id": "ol-86703",
+      "eventId": "ol-86703",
+      "match": "Fulham FC — FC Arsenal",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-30T19:30:00Z",
+      "home": {
+        "id": 549,
+        "name": "Fulham FC"
+      },
+      "away": {
+        "id": 2617,
+        "name": "FC Arsenal"
+      },
+      "recordedAt": "2026-12-28T16:38:55.492Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "double_chance",
+      "side": "X2",
+      "line": null,
+      "probability": 0.7725584750281425,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-28T16:38:49.928Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+          "retrievedAt": "2026-12-28T16:38:49.962Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
       "id": "ol-86704",
       "eventId": "ol-86704",
       "match": "Hull City — Leeds United",
@@ -18777,6 +18955,132 @@
         {
           "url": "https://api.openligadb.de/getmatchdata/pl/2026",
           "retrievedAt": "2026-12-27T13:16:02.770Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-86705",
+      "eventId": "ol-86705",
+      "match": "Ipswich Town — Chelsea FC",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-30T20:15:00Z",
+      "home": {
+        "id": 8796,
+        "name": "Ipswich Town"
+      },
+      "away": {
+        "id": 364,
+        "name": "Chelsea FC"
+      },
+      "recordedAt": "2026-12-28T16:38:55.492Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8110658997302547,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-28T16:38:49.928Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-86706",
+      "eventId": "ol-86706",
+      "match": "Manchester United FC — Sunderland",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-30T19:30:00Z",
+      "home": {
+        "id": 2556,
+        "name": "Manchester United FC"
+      },
+      "away": {
+        "id": 8794,
+        "name": "Sunderland"
+      },
+      "recordedAt": "2026-12-28T16:38:55.492Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "over",
+      "line": 1.5,
+      "probability": 0.8008517265285442,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-28T16:38:49.928Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        },
+        {
+          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+          "retrievedAt": "2026-12-28T16:38:49.962Z",
+          "classification": "SOURCE_REPORTED",
+          "cacheMaxAgeMinutes": 15
+        }
+      ],
+      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
+      "calibrated": false,
+      "publicationEligible": false,
+      "odds": null,
+      "estimatedEV": null,
+      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
+    },
+    {
+      "id": "ol-86707",
+      "eventId": "ol-86707",
+      "match": "Newcastle United FC — Nottingham Forest",
+      "sport": "Football",
+      "league": "Premier League 2026/2027",
+      "start": "2026-12-30T19:30:00Z",
+      "home": {
+        "id": 1075,
+        "name": "Newcastle United FC"
+      },
+      "away": {
+        "id": 8793,
+        "name": "Nottingham Forest"
+      },
+      "recordedAt": "2026-12-28T16:38:55.492Z",
+      "modelVersion": "research-v5-horizon",
+      "type": "total",
+      "side": "under",
+      "line": 3.5,
+      "probability": 0.7606001078328036,
+      "period": "full_match",
+      "settlement": "regulation",
+      "homeSample": 10,
+      "awaySample": 10,
+      "sources": [
+        {
+          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
+          "retrievedAt": "2026-12-28T16:38:49.928Z",
           "classification": "SOURCE_REPORTED",
           "cacheMaxAgeMinutes": 15
         }
@@ -22489,310 +22793,6 @@
       "odds": null,
       "estimatedEV": null,
       "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
-    },
-    {
-      "id": "ol-86699",
-      "eventId": "ol-86699",
-      "match": "Aston Villa — FC Liverpool",
-      "sport": "Football",
-      "league": "Premier League 2026/2027",
-      "start": "2026-12-30T20:15:00Z",
-      "home": {
-        "id": 438,
-        "name": "Aston Villa"
-      },
-      "away": {
-        "id": 370,
-        "name": "FC Liverpool"
-      },
-      "recordedAt": "2026-12-28T16:38:55.491Z",
-      "modelVersion": "research-v5-horizon",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "probability": 0.7897581846047608,
-      "period": "full_match",
-      "settlement": "regulation",
-      "homeSample": 10,
-      "awaySample": 10,
-      "sources": [
-        {
-          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-28T16:38:49.928Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 15
-        },
-        {
-          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-          "retrievedAt": "2026-12-28T16:38:49.962Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 15
-        }
-      ],
-      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
-      "calibrated": false,
-      "publicationEligible": false,
-      "odds": null,
-      "estimatedEV": null,
-      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
-    },
-    {
-      "id": "ol-86700",
-      "eventId": "ol-86700",
-      "match": "Coventry City — Brentford F.C.",
-      "sport": "Football",
-      "league": "Premier League 2026/2027",
-      "start": "2026-12-30T19:30:00Z",
-      "home": {
-        "id": 8795,
-        "name": "Coventry City"
-      },
-      "away": {
-        "id": 5967,
-        "name": "Brentford F.C."
-      },
-      "recordedAt": "2026-12-28T16:38:55.491Z",
-      "modelVersion": "research-v5-horizon",
-      "type": "double_chance",
-      "side": "X2",
-      "line": null,
-      "probability": 0.7929472881671391,
-      "period": "full_match",
-      "settlement": "regulation",
-      "homeSample": 10,
-      "awaySample": 10,
-      "sources": [
-        {
-          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-28T16:38:49.928Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 15
-        }
-      ],
-      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
-      "calibrated": false,
-      "publicationEligible": false,
-      "odds": null,
-      "estimatedEV": null,
-      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
-    },
-    {
-      "id": "ol-86701",
-      "eventId": "ol-86701",
-      "match": "Crystal Palace FC — AFC Bournemouth",
-      "sport": "Football",
-      "league": "Premier League 2026/2027",
-      "start": "2026-12-30T19:30:00Z",
-      "home": {
-        "id": 2489,
-        "name": "Crystal Palace FC"
-      },
-      "away": {
-        "id": 2942,
-        "name": "AFC Bournemouth"
-      },
-      "recordedAt": "2026-12-28T16:38:55.492Z",
-      "modelVersion": "research-v5-horizon",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "probability": 0.8329909313881628,
-      "period": "full_match",
-      "settlement": "regulation",
-      "homeSample": 10,
-      "awaySample": 10,
-      "sources": [
-        {
-          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-28T16:38:49.928Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 15
-        },
-        {
-          "url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
-          "retrievedAt": "2026-12-28T16:38:49.477Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 15
-        }
-      ],
-      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
-      "calibrated": false,
-      "publicationEligible": false,
-      "odds": null,
-      "estimatedEV": null,
-      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
-    },
-    {
-      "id": "ol-86703",
-      "eventId": "ol-86703",
-      "match": "Fulham FC — FC Arsenal",
-      "sport": "Football",
-      "league": "Premier League 2026/2027",
-      "start": "2026-12-30T19:30:00Z",
-      "home": {
-        "id": 549,
-        "name": "Fulham FC"
-      },
-      "away": {
-        "id": 2617,
-        "name": "FC Arsenal"
-      },
-      "recordedAt": "2026-12-28T16:38:55.492Z",
-      "modelVersion": "research-v5-horizon",
-      "type": "double_chance",
-      "side": "X2",
-      "line": null,
-      "probability": 0.7725584750281425,
-      "period": "full_match",
-      "settlement": "regulation",
-      "homeSample": 10,
-      "awaySample": 10,
-      "sources": [
-        {
-          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-28T16:38:49.928Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 15
-        },
-        {
-          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-          "retrievedAt": "2026-12-28T16:38:49.962Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 15
-        }
-      ],
-      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
-      "calibrated": false,
-      "publicationEligible": false,
-      "odds": null,
-      "estimatedEV": null,
-      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
-    },
-    {
-      "id": "ol-86705",
-      "eventId": "ol-86705",
-      "match": "Ipswich Town — Chelsea FC",
-      "sport": "Football",
-      "league": "Premier League 2026/2027",
-      "start": "2026-12-30T20:15:00Z",
-      "home": {
-        "id": 8796,
-        "name": "Ipswich Town"
-      },
-      "away": {
-        "id": 364,
-        "name": "Chelsea FC"
-      },
-      "recordedAt": "2026-12-28T16:38:55.492Z",
-      "modelVersion": "research-v5-horizon",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "probability": 0.8110658997302547,
-      "period": "full_match",
-      "settlement": "regulation",
-      "homeSample": 10,
-      "awaySample": 10,
-      "sources": [
-        {
-          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-28T16:38:49.928Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 15
-        }
-      ],
-      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
-      "calibrated": false,
-      "publicationEligible": false,
-      "odds": null,
-      "estimatedEV": null,
-      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
-    },
-    {
-      "id": "ol-86706",
-      "eventId": "ol-86706",
-      "match": "Manchester United FC — Sunderland",
-      "sport": "Football",
-      "league": "Premier League 2026/2027",
-      "start": "2026-12-30T19:30:00Z",
-      "home": {
-        "id": 2556,
-        "name": "Manchester United FC"
-      },
-      "away": {
-        "id": 8794,
-        "name": "Sunderland"
-      },
-      "recordedAt": "2026-12-28T16:38:55.492Z",
-      "modelVersion": "research-v5-horizon",
-      "type": "total",
-      "side": "over",
-      "line": 1.5,
-      "probability": 0.8008517265285442,
-      "period": "full_match",
-      "settlement": "regulation",
-      "homeSample": 10,
-      "awaySample": 10,
-      "sources": [
-        {
-          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-28T16:38:49.928Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 15
-        },
-        {
-          "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-          "retrievedAt": "2026-12-28T16:38:49.962Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 15
-        }
-      ],
-      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
-      "calibrated": false,
-      "publicationEligible": false,
-      "odds": null,
-      "estimatedEV": null,
-      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
-    },
-    {
-      "id": "ol-86707",
-      "eventId": "ol-86707",
-      "match": "Newcastle United FC — Nottingham Forest",
-      "sport": "Football",
-      "league": "Premier League 2026/2027",
-      "start": "2026-12-30T19:30:00Z",
-      "home": {
-        "id": 1075,
-        "name": "Newcastle United FC"
-      },
-      "away": {
-        "id": 8793,
-        "name": "Nottingham Forest"
-      },
-      "recordedAt": "2026-12-28T16:38:55.492Z",
-      "modelVersion": "research-v5-horizon",
-      "type": "total",
-      "side": "under",
-      "line": 3.5,
-      "probability": 0.7606001078328036,
-      "period": "full_match",
-      "settlement": "regulation",
-      "homeSample": 10,
-      "awaySample": 10,
-      "sources": [
-        {
-          "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-          "retrievedAt": "2026-12-28T16:38:49.928Z",
-          "classification": "SOURCE_REPORTED",
-          "cacheMaxAgeMinutes": 15
-        }
-      ],
-      "classification": "FORWARD_EXPERIMENTAL_FORECAST",
-      "calibrated": false,
-      "publicationEligible": false,
-      "odds": null,
-      "estimatedEV": null,
-      "note": "First recorded forecast per fixture; descriptive source-final scoring only, never bookmaker settlement."
     }
   ],
   "outcomes": [
@@ -26481,6 +26481,30 @@
       "bettingSettlement": false
     },
     {
+      "eventId": "ol-86690",
+      "home": 1,
+      "away": 3,
+      "outcome": 1,
+      "scoredAt": "2026-12-28T16:38:55.518Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-86691",
+      "home": 1,
+      "away": 1,
+      "outcome": 1,
+      "scoredAt": "2026-12-28T16:38:55.520Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
       "eventId": "ol-86692",
       "home": 0,
       "away": 2,
@@ -26510,6 +26534,30 @@
       "away": 1,
       "outcome": 1,
       "scoredAt": "2026-12-27T13:16:10.107Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-86695",
+      "home": 0,
+      "away": 0,
+      "outcome": 1,
+      "scoredAt": "2026-12-28T16:38:55.521Z",
+      "sources": [
+        "https://api.openligadb.de/getmatchdata/pl/2026"
+      ],
+      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
+      "bettingSettlement": false
+    },
+    {
+      "eventId": "ol-86696",
+      "home": 2,
+      "away": 0,
+      "outcome": 1,
+      "scoredAt": "2026-12-28T16:38:55.522Z",
       "sources": [
         "https://api.openligadb.de/getmatchdata/pl/2026"
       ],
@@ -27076,54 +27124,6 @@
       "scoredAt": "2026-12-11T23:30:10.189Z",
       "sources": [
         "https://api.openligadb.de/getmatchdata/uecl2026/2026"
-      ],
-      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
-      "bettingSettlement": false
-    },
-    {
-      "eventId": "ol-86690",
-      "home": 1,
-      "away": 3,
-      "outcome": 1,
-      "scoredAt": "2026-12-28T16:38:55.518Z",
-      "sources": [
-        "https://api.openligadb.de/getmatchdata/pl/2026"
-      ],
-      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
-      "bettingSettlement": false
-    },
-    {
-      "eventId": "ol-86691",
-      "home": 1,
-      "away": 1,
-      "outcome": 1,
-      "scoredAt": "2026-12-28T16:38:55.520Z",
-      "sources": [
-        "https://api.openligadb.de/getmatchdata/pl/2026"
-      ],
-      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
-      "bettingSettlement": false
-    },
-    {
-      "eventId": "ol-86695",
-      "home": 0,
-      "away": 0,
-      "outcome": 1,
-      "scoredAt": "2026-12-28T16:38:55.521Z",
-      "sources": [
-        "https://api.openligadb.de/getmatchdata/pl/2026"
-      ],
-      "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
-      "bettingSettlement": false
-    },
-    {
-      "eventId": "ol-86696",
-      "home": 2,
-      "away": 0,
-      "outcome": 1,
-      "scoredAt": "2026-12-28T16:38:55.522Z",
-      "sources": [
-        "https://api.openligadb.de/getmatchdata/pl/2026"
       ],
       "classification": "SOURCE_FINAL_RESEARCH_OUTCOME",
       "bettingSettlement": false
