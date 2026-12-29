@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:22:30.979Z",
+  "generatedAt": "2026-12-29T23:53:52.054Z",
   "status": "partial",
   "records": [
     {
@@ -171,62 +171,6 @@
       ]
     },
     {
-      "eventId": "ol-86702",
-      "match": "Everton FC — Manchester City",
-      "sport": "Football",
-      "league": "Premier League 2026/2027",
-      "start": "2026-12-29T20:15:00Z",
-      "minimumHistoryReady": true,
-      "preferredHistoryReady": true,
-      "gaps": [
-        {
-          "field": "freshPrices",
-          "severity": "blocking",
-          "reason": "No fresh fixture-linked price",
-          "adapter": null,
-          "taskId": "ol-86702:freshPrices",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "exactRules",
-          "severity": "blocking",
-          "reason": "Independent exact market/rule verification missing",
-          "adapter": null,
-          "taskId": "ol-86702:exactRules",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "fixtureConfirmation",
-          "severity": "blocking",
-          "reason": "Independent fixture confirmation missing",
-          "adapter": null,
-          "taskId": "ol-86702:fixtureConfirmation",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.opponentStrength",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-86702:advanced.opponentStrength",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.playerAvailability",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-86702:advanced.playerAvailability",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        }
-      ]
-    },
-    {
       "eventId": "ol-86703",
       "match": "Fulham FC — FC Arsenal",
       "sport": "Football",
@@ -277,53 +221,6 @@
           "reason": "Verified sport-specific input missing",
           "adapter": null,
           "taskId": "ol-86703:advanced.playerAvailability",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        }
-      ]
-    },
-    {
-      "eventId": "ol-86704",
-      "match": "Hull City — Leeds United",
-      "sport": "Football",
-      "league": "Premier League 2026/2027",
-      "start": "2026-12-29T19:30:00Z",
-      "minimumHistoryReady": true,
-      "preferredHistoryReady": true,
-      "gaps": [
-        {
-          "field": "exactRules",
-          "severity": "blocking",
-          "reason": "Independent exact market/rule verification missing",
-          "adapter": null,
-          "taskId": "ol-86704:exactRules",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "fixtureConfirmation",
-          "severity": "blocking",
-          "reason": "Independent fixture confirmation missing",
-          "adapter": null,
-          "taskId": "ol-86704:fixtureConfirmation",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.opponentStrength",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-86704:advanced.opponentStrength",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.playerAvailability",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-86704:advanced.playerAvailability",
           "status": "no_supported_adapter",
           "lastAttempt": null
         }
@@ -498,11 +395,11 @@
       ]
     },
     {
-      "eventId": "ol-86708",
-      "match": "Tottenham Hotspur FC — Brighton & Hove Albion",
+      "eventId": "ol-86714",
+      "match": "Leeds United — Everton FC",
       "sport": "Football",
       "league": "Premier League 2026/2027",
-      "start": "2026-12-29T19:30:00Z",
+      "start": "2027-01-01T20:00:00Z",
       "minimumHistoryReady": true,
       "preferredHistoryReady": true,
       "gaps": [
@@ -511,7 +408,7 @@
           "severity": "blocking",
           "reason": "No fresh fixture-linked price",
           "adapter": null,
-          "taskId": "ol-86708:freshPrices",
+          "taskId": "ol-86714:freshPrices",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -520,7 +417,7 @@
           "severity": "blocking",
           "reason": "Independent exact market/rule verification missing",
           "adapter": null,
-          "taskId": "ol-86708:exactRules",
+          "taskId": "ol-86714:exactRules",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -529,7 +426,7 @@
           "severity": "blocking",
           "reason": "Independent fixture confirmation missing",
           "adapter": null,
-          "taskId": "ol-86708:fixtureConfirmation",
+          "taskId": "ol-86714:fixtureConfirmation",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -538,7 +435,7 @@
           "severity": "research",
           "reason": "Verified sport-specific input missing",
           "adapter": null,
-          "taskId": "ol-86708:advanced.opponentStrength",
+          "taskId": "ol-86714:advanced.opponentStrength",
           "status": "no_supported_adapter",
           "lastAttempt": null
         },
@@ -547,15 +444,15 @@
           "severity": "research",
           "reason": "Verified sport-specific input missing",
           "adapter": null,
-          "taskId": "ol-86708:advanced.playerAvailability",
+          "taskId": "ol-86714:advanced.playerAvailability",
           "status": "no_supported_adapter",
           "lastAttempt": null
         }
       ]
     }
   ],
-  "fixtures": 10,
-  "withGaps": 10,
+  "fixtures": 8,
+  "withGaps": 8,
   "historyBlocking": 0,
   "historyPreferredIncomplete": 0,
   "automaticHistoryTasks": 0,
