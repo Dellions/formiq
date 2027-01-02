@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:17:56.656Z",
+  "generatedAt": "2027-01-02T00:01:33.447Z",
   "status": "partial",
   "records": [
     {
@@ -274,62 +274,6 @@
       ]
     },
     {
-      "eventId": "ol-86714",
-      "match": "Leeds United — Everton FC",
-      "sport": "Football",
-      "league": "Premier League 2026/2027",
-      "start": "2027-01-01T20:00:00Z",
-      "minimumHistoryReady": true,
-      "preferredHistoryReady": true,
-      "gaps": [
-        {
-          "field": "freshPrices",
-          "severity": "blocking",
-          "reason": "No fresh fixture-linked price",
-          "adapter": null,
-          "taskId": "ol-86714:freshPrices",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "exactRules",
-          "severity": "blocking",
-          "reason": "Independent exact market/rule verification missing",
-          "adapter": null,
-          "taskId": "ol-86714:exactRules",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "fixtureConfirmation",
-          "severity": "blocking",
-          "reason": "Independent fixture confirmation missing",
-          "adapter": null,
-          "taskId": "ol-86714:fixtureConfirmation",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.opponentStrength",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-86714:advanced.opponentStrength",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        },
-        {
-          "field": "advanced.playerAvailability",
-          "severity": "research",
-          "reason": "Verified sport-specific input missing",
-          "adapter": null,
-          "taskId": "ol-86714:advanced.playerAvailability",
-          "status": "no_supported_adapter",
-          "lastAttempt": null
-        }
-      ]
-    },
-    {
       "eventId": "ol-86715",
       "match": "FC Liverpool — Coventry City",
       "sport": "Football",
@@ -554,8 +498,8 @@
       ]
     }
   ],
-  "fixtures": 10,
-  "withGaps": 10,
+  "fixtures": 9,
+  "withGaps": 9,
   "historyBlocking": 0,
   "historyPreferredIncomplete": 0,
   "automaticHistoryTasks": 0,
