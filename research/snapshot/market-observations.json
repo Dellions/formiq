@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T00:01:33.633Z",
-  "observedAt": "2027-01-01T23:54:39.369732Z",
+  "generatedAt": "2027-01-02T13:56:23.123Z",
+  "observedAt": "2027-01-02T13:56:19.544428Z",
   "status": "research_only",
   "publicationEligible": false,
   "fixtureCount": 6,
@@ -9,92 +9,9 @@
   "unmatched": 5,
   "rows": [
     {
-      "bookmakerEventId": "display:38601",
-      "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2027-01-01T23:54:42.420872Z",
-      "home": "Brighton",
-      "away": "Man Utd",
-      "start": "2027-01-02T12:30:00Z",
-      "sportPath": "football",
-      "competitionSourceLabel": "England Premier League",
-      "mappingVerified": false,
-      "quotes": [
-        {
-          "type": "win",
-          "side": "home",
-          "odds": 1.84,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED",
-          "gaps": [
-            "No exact team, competition and kickoff match; review required",
-            "Exact settlement rules unverified",
-            "Independent price and identity verification required",
-            "Calibrated model required"
-          ],
-          "usableForBetting": false,
-          "probability": null,
-          "estimatedEV": null
-        },
-        {
-          "type": "win",
-          "side": "draw",
-          "odds": 4.21,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED",
-          "gaps": [
-            "No exact team, competition and kickoff match; review required",
-            "Unsupported market or line",
-            "Exact settlement rules unverified",
-            "Independent price and identity verification required",
-            "Calibrated model required"
-          ],
-          "usableForBetting": false,
-          "probability": null,
-          "estimatedEV": null
-        },
-        {
-          "type": "win",
-          "side": "away",
-          "odds": 4.18,
-          "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED",
-          "gaps": [
-            "No exact team, competition and kickoff match; review required",
-            "Exact settlement rules unverified",
-            "Independent price and identity verification required",
-            "Calibrated model required"
-          ],
-          "usableForBetting": false,
-          "probability": null,
-          "estimatedEV": null
-        }
-      ],
-      "classification": "RESEARCH_ONLY",
-      "calibrated": false,
-      "displayedTimezoneMinutes": 0,
-      "eventId": null,
-      "mappingStatus": "unmatched",
-      "candidateCount": 0,
-      "aliasRegistryVersion": "scoped-sports-v2",
-      "researchFixture": null,
-      "reasons": [
-        "No exact team, competition and kickoff match; review required"
-      ],
-      "publicationEligible": false
-    },
-    {
       "bookmakerEventId": "display:28028",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2027-01-01T23:54:42.420872Z",
+      "observedAt": "2027-01-02T13:56:22.462913Z",
       "home": "Arsenal",
       "away": "Ipswich Town",
       "start": "2027-01-02T15:00:00Z",
@@ -105,7 +22,7 @@
         {
           "type": "win",
           "side": "home",
-          "odds": 1.16,
+          "odds": 1.22,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -123,7 +40,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 9.07,
+          "odds": 7.54,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -142,46 +59,8 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 19.52,
+          "odds": 14.33,
           "marketLabel": "1X2",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED",
-          "gaps": [
-            "Exact settlement rules unverified",
-            "Independent price and identity verification required",
-            "Calibrated model required"
-          ],
-          "usableForBetting": false,
-          "probability": null,
-          "estimatedEV": null
-        },
-        {
-          "type": "total",
-          "side": "over",
-          "line": 3.5,
-          "odds": 2.1,
-          "marketLabel": "Over/Under",
-          "period": "full_match",
-          "settlement": "unverified",
-          "rulesVerified": false,
-          "classification": "SOURCE_OBSERVED",
-          "gaps": [
-            "Exact settlement rules unverified",
-            "Independent price and identity verification required",
-            "Calibrated model required"
-          ],
-          "usableForBetting": false,
-          "probability": null,
-          "estimatedEV": null
-        },
-        {
-          "type": "total",
-          "side": "under",
-          "line": 3.5,
-          "odds": 1.79,
-          "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
           "rulesVerified": false,
@@ -212,13 +91,13 @@
         "sources": [
           {
             "url": "https://api.openligadb.de/getmatchdata/pl/2026",
-            "retrievedAt": "2027-01-01T23:37:15.683Z",
+            "retrievedAt": "2027-01-02T13:43:45.268Z",
             "classification": "SOURCE_REPORTED",
             "cacheMaxAgeMinutes": 15
           },
           {
             "url": "https://api.openligadb.de/getmatchdata/ucl/2026",
-            "retrievedAt": "2027-01-01T23:37:15.917Z",
+            "retrievedAt": "2027-01-02T13:43:45.167Z",
             "classification": "SOURCE_REPORTED",
             "cacheMaxAgeMinutes": 15
           }
@@ -230,7 +109,7 @@
     {
       "bookmakerEventId": "display:28340",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2027-01-01T23:54:42.420872Z",
+      "observedAt": "2027-01-02T13:56:22.462913Z",
       "home": "Brentford",
       "away": "Crystal Palace",
       "start": "2027-01-02T15:00:00Z",
@@ -241,7 +120,7 @@
         {
           "type": "win",
           "side": "home",
-          "odds": 1.59,
+          "odds": 1.58,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -260,7 +139,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 4.55,
+          "odds": 4.47,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -280,7 +159,7 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 5.9,
+          "odds": 6.05,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -313,7 +192,7 @@
     {
       "bookmakerEventId": "display:36096",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2027-01-01T23:54:42.420872Z",
+      "observedAt": "2027-01-02T13:56:22.462913Z",
       "home": "Liverpool",
       "away": "Coventry City",
       "start": "2027-01-02T15:00:00Z",
@@ -324,7 +203,7 @@
         {
           "type": "win",
           "side": "home",
-          "odds": 1.24,
+          "odds": 1.25,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -343,7 +222,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 7.65,
+          "odds": 7.68,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -363,7 +242,7 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 11.92,
+          "odds": 11.5,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -383,7 +262,7 @@
           "type": "total",
           "side": "over",
           "line": 3.5,
-          "odds": 1.88,
+          "odds": 1.79,
           "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
@@ -403,7 +282,7 @@
           "type": "total",
           "side": "under",
           "line": 3.5,
-          "odds": 1.97,
+          "odds": 2.1,
           "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
@@ -436,7 +315,7 @@
     {
       "bookmakerEventId": "display:24213",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2027-01-01T23:54:42.420872Z",
+      "observedAt": "2027-01-02T13:56:22.462913Z",
       "home": "Nottingham Forest",
       "away": "Fulham",
       "start": "2027-01-02T15:00:00Z",
@@ -447,7 +326,7 @@
         {
           "type": "win",
           "side": "home",
-          "odds": 1.92,
+          "odds": 1.97,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -466,7 +345,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 3.68,
+          "odds": 3.54,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -486,7 +365,7 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 4.39,
+          "odds": 4.33,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -506,7 +385,7 @@
           "type": "total",
           "side": "over",
           "line": 2.5,
-          "odds": 2,
+          "odds": 2.1,
           "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
@@ -526,7 +405,7 @@
           "type": "total",
           "side": "under",
           "line": 2.5,
-          "odds": 1.85,
+          "odds": 1.77,
           "marketLabel": "Over/Under",
           "period": "full_match",
           "settlement": "unverified",
@@ -559,7 +438,7 @@
     {
       "bookmakerEventId": "display:22115",
       "sourceURL": "https://www.sportybet.com/ng/sport/football/",
-      "observedAt": "2027-01-01T23:54:42.420872Z",
+      "observedAt": "2027-01-02T13:56:22.462913Z",
       "home": "Sunderland AFC",
       "away": "Hull City",
       "start": "2027-01-02T15:00:00Z",
@@ -570,7 +449,7 @@
         {
           "type": "win",
           "side": "home",
-          "odds": 2.09,
+          "odds": 1.98,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -589,7 +468,7 @@
         {
           "type": "win",
           "side": "draw",
-          "odds": 3.32,
+          "odds": 3.3,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
@@ -609,7 +488,90 @@
         {
           "type": "win",
           "side": "away",
-          "odds": 4.15,
+          "odds": 4.69,
+          "marketLabel": "1X2",
+          "period": "full_match",
+          "settlement": "unverified",
+          "rulesVerified": false,
+          "classification": "SOURCE_OBSERVED",
+          "gaps": [
+            "No exact team, competition and kickoff match; review required",
+            "Exact settlement rules unverified",
+            "Independent price and identity verification required",
+            "Calibrated model required"
+          ],
+          "usableForBetting": false,
+          "probability": null,
+          "estimatedEV": null
+        }
+      ],
+      "classification": "RESEARCH_ONLY",
+      "calibrated": false,
+      "displayedTimezoneMinutes": 0,
+      "eventId": null,
+      "mappingStatus": "unmatched",
+      "candidateCount": 0,
+      "aliasRegistryVersion": "scoped-sports-v2",
+      "researchFixture": null,
+      "reasons": [
+        "No exact team, competition and kickoff match; review required"
+      ],
+      "publicationEligible": false
+    },
+    {
+      "bookmakerEventId": "display:21137",
+      "sourceURL": "https://www.sportybet.com/ng/sport/football/",
+      "observedAt": "2027-01-02T13:56:22.462913Z",
+      "home": "Bournemouth",
+      "away": "Aston Villa",
+      "start": "2027-01-02T17:30:00Z",
+      "sportPath": "football",
+      "competitionSourceLabel": "England Premier League",
+      "mappingVerified": false,
+      "quotes": [
+        {
+          "type": "win",
+          "side": "home",
+          "odds": 2.21,
+          "marketLabel": "1X2",
+          "period": "full_match",
+          "settlement": "unverified",
+          "rulesVerified": false,
+          "classification": "SOURCE_OBSERVED",
+          "gaps": [
+            "No exact team, competition and kickoff match; review required",
+            "Exact settlement rules unverified",
+            "Independent price and identity verification required",
+            "Calibrated model required"
+          ],
+          "usableForBetting": false,
+          "probability": null,
+          "estimatedEV": null
+        },
+        {
+          "type": "win",
+          "side": "draw",
+          "odds": 3.76,
+          "marketLabel": "1X2",
+          "period": "full_match",
+          "settlement": "unverified",
+          "rulesVerified": false,
+          "classification": "SOURCE_OBSERVED",
+          "gaps": [
+            "No exact team, competition and kickoff match; review required",
+            "Unsupported market or line",
+            "Exact settlement rules unverified",
+            "Independent price and identity verification required",
+            "Calibrated model required"
+          ],
+          "usableForBetting": false,
+          "probability": null,
+          "estimatedEV": null
+        },
+        {
+          "type": "win",
+          "side": "away",
+          "odds": 3.33,
           "marketLabel": "1X2",
           "period": "full_match",
           "settlement": "unverified",
